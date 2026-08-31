@@ -1,0 +1,24 @@
+{
+  "label": "TP2 : ex.0 préambule : calcul d'un âge",
+  "note": "Programme du préambule : saisit l'année actuelle puis l'année de naissance, affiche l'âge.",
+  "cases": [
+    {
+      "stdin": "2026\n2000\n",
+      "expect": [
+        26
+      ]
+    },
+    {
+      "stdin": "2026\n1999\n",
+      "expect": [
+        27
+      ]
+    },
+    {
+      "stdin": "2026\n1926\n",
+      "expect": [
+        100
+      ]
+    }
+  ]
+}

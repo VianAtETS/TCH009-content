@@ -1,0 +1,30 @@
+{
+  "label": "TP2 : ex.7 pennys vers livres, shillings et pennys",
+  "note": "1 livre = 20 shillings = 240 pennys. Affiche livres, shillings puis pennys restants, dans cet ordre.",
+  "cases": [
+    {
+      "stdin": "1000\n",
+      "expect": [
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "stdin": "239\n",
+      "expect": [
+        0,
+        19,
+        11
+      ]
+    },
+    {
+      "stdin": "240\n",
+      "expect": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

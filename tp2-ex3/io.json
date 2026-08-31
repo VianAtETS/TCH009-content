@@ -1,0 +1,24 @@
+{
+  "label": "TP2 : ex.3 loi d'Ohm",
+  "note": "Saisit la tension V puis la resistance R, affiche I = V/R. Le cas 5/2 echoue si l'etudiant a utilise une division entiere : c'est voulu.",
+  "cases": [
+    {
+      "stdin": "12\n4\n",
+      "expect": [
+        3
+      ]
+    },
+    {
+      "stdin": "5\n2\n",
+      "expect": [
+        2.5
+      ]
+    },
+    {
+      "stdin": "100\n8\n",
+      "expect": [
+        12.5
+      ]
+    }
+  ]
+}

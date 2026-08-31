@@ -1,0 +1,24 @@
+{
+  "label": "TP2 : ex.2 Watt vers calories par seconde",
+  "note": "1 W = 0,2388459 cal/s. Les entrees sont choisies pour que le resultat depasse 1, afin qu'un affichage en %.2f reste dans la tolerance.",
+  "cases": [
+    {
+      "stdin": "100\n",
+      "expect": [
+        23.88459
+      ]
+    },
+    {
+      "stdin": "250\n",
+      "expect": [
+        59.711475
+      ]
+    },
+    {
+      "stdin": "42\n",
+      "expect": [
+        10.0315278
+      ]
+    }
+  ]
+}

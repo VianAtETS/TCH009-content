@@ -1,0 +1,27 @@
+{
+  "label": "TP2 : ex.6 équipes et étudiants en surplus",
+  "note": "Saisit le nombre d'etudiants puis la taille d'equipe. Affiche le nombre d'equipes PUIS le surplus, dans cet ordre.",
+  "cases": [
+    {
+      "stdin": "30\n4\n",
+      "expect": [
+        7,
+        2
+      ]
+    },
+    {
+      "stdin": "10\n5\n",
+      "expect": [
+        2,
+        0
+      ]
+    },
+    {
+      "stdin": "7\n10\n",
+      "expect": [
+        0,
+        7
+      ]
+    }
+  ]
+}
