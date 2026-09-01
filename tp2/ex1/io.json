@@ -1,5 +1,6 @@
 {
   "label": "TP2 : ex.1 surface d'un rectangle",
+  "statement": "Version (c) de l'exercice : les deux dimensions sont saisies au\nclavier.\n\nSaisit DANS CET ORDRE la longueur puis la largeur du rectangle,\npuis affiche sa surface.",
   "note": "Teste la version (c) : la longueur puis la largeur sont saisies au clavier.",
   "cases": [
     {

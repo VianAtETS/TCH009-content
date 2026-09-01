@@ -1,5 +1,6 @@
 {
   "label": "TP2 : ex.2 Watt vers calories par seconde",
+  "statement": "Un watt correspond a 0,2388459 calorie par seconde.\n\nSaisit un nombre de watts, puis affiche la puissance equivalente\nen calories par seconde.\n\nUtilise la valeur 0,2388459 telle quelle : arrondir a 0,24\nsortirait de la tolerance du test.",
   "note": "1 W = 0,2388459 cal/s. Les entrees sont choisies pour que le resultat depasse 1, afin qu'un affichage en %.2f reste dans la tolerance.",
   "cases": [
     {

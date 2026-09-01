@@ -1,5 +1,6 @@
 {
   "label": "TP2 : ex.3 loi d'Ohm",
+  "statement": "La loi d'Ohm relie l'intensite, la tension et la resistance :\n\n    I = V / R\n\nSaisit DANS CET ORDRE la tension V (en volts) puis la resistance\nR (en ohms), puis affiche l'intensite I (en amperes).\n\nAttention au type de tes variables : une division ENTIERE donne\n2 la ou la reponse est 2,5. C'est le piege de l'exercice.",
   "note": "Saisit la tension V puis la resistance R, affiche I = V/R. Le cas 5/2 echoue si l'etudiant a utilise une division entiere : c'est voulu.",
   "cases": [
     {

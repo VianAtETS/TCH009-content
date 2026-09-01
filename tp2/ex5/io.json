@@ -1,5 +1,6 @@
 {
   "label": "TP2 : ex.5 vitesse limite en chute libre",
+  "statement": "Vitesse limite d'un objet spherique en chute libre :\n\n    V = racine( 2mg / (0,5 * rho * pi * r^2) )\n\navec g = 9,81 m/s2 et rho = 1,2 kg/m3.\n\nSaisit DANS CET ORDRE la masse m (en kg) puis le rayon r (en m),\npuis affiche la vitesse limite.\n\nsqrt() est dans math.h.",
   "note": "V = sqrt(2mg / (0.5 * rho * pi * r^2)), g = 9.81, rho = 1.2. Saisit la masse puis le rayon.",
   "cases": [
     {

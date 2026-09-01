@@ -1,5 +1,6 @@
 {
   "label": "TP2 : ex.0 préambule : calcul d'un âge",
+  "statement": "Programme du preambule.\n\nSaisit DANS CET ORDRE :\n\n    1. l'annee actuelle\n    2. l'annee de naissance de l'usager\n\npuis affiche l'age, c'est-a-dire la difference des deux.",
   "note": "Programme du préambule : saisit l'année actuelle puis l'année de naissance, affiche l'âge.",
   "cases": [
     {
