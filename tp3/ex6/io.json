@@ -87,7 +87,7 @@
       ]
     },
     {
-      "stdin": "a\n",
+      "stdin": "255\n",
       "contains": " ",
       "absent": [
         "dimanche",
