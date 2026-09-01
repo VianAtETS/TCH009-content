@@ -1,6 +1,6 @@
 {
   "label": "TP2 : ex.6 équipes et étudiants en surplus",
-  "statement": "Saisit DANS CET ORDRE un nombre d'etudiants puis une taille\nd'equipe.\n\nAffiche ENSUITE, DANS CET ORDRE :\n\n    1. le nombre d'equipes completes que l'on peut former\n    2. le nombre d'etudiants en surplus\n\nLes deux valeurs doivent apparaitre : le reste de la division\nfait partie de la reponse.",
+  "statement": "Saisit DANS CET ORDRE un nombre d'etudiants puis une taille d'equipe.\n\nAffiche ENSUITE, DANS CET ORDRE :\n\n\t1. le nombre d'equipes completes que l'on peut former\n\t2. le nombre d'etudiants en surplus\n\nLes deux valeurs doivent apparaitre.",
   "note": "Saisit le nombre d'etudiants puis la taille d'equipe. Affiche le nombre d'equipes PUIS le surplus, dans cet ordre.",
   "cases": [
     {

@@ -1,7 +1,7 @@
 {
   "label": "TP2 : ex.4 aire d'un cercle",
-  "statement": "Saisit le rayon d'un cercle, puis affiche son aire :\n\n    A = pi * r^2\n\nmath.h fournit pow() et la constante M_PI ; tu peux aussi definir\nta propre constante avec #define.",
-  "note": "A = pi * r^2. La tolerance accepte #define PI 3.1415 comme M_PI.",
+  "statement": "Saisit le rayon d'un cercle, puis affiche son aire :\n\n\tA = pi * r^2\n\nTu peux definir ta propre constante PI avec #define.",
+  "note": "A = pi * r^2. La tolerance accepte #define PI 3.1415 comme 3.14159263.14159265358979323846.",
   "cases": [
     {
       "stdin": "1\n",
