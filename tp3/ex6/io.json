@@ -18,7 +18,7 @@
       "stdin": "1\n",
       "contains": "lundi",
       "absent": [
-        "lundi",
+        "dimanche",
         "mardi",
         "mercredi",
         "jeudi",
@@ -30,8 +30,8 @@
       "stdin": "2\n",
       "contains": "mardi",
       "absent": [
+        "dimanche",
         "lundi",
-        "mardi",
         "mercredi",
         "jeudi",
         "vendredi",
@@ -57,7 +57,7 @@
         "dimanche",
         "lundi",
         "mardi",
-        "jeudi",
+        "mercredi",
         "vendredi",
         "samedi"
       ]
@@ -69,8 +69,8 @@
         "dimanche",
         "lundi",
         "mardi",
+        "mercredi",
         "jeudi",
-        "vendredi",
         "samedi"
       ]
     },
@@ -95,7 +95,8 @@
         "mardi",
         "mercredi",
         "jeudi",
-        "vendredi"
+        "vendredi",
+        "samedi"
       ]
     }
   ]
