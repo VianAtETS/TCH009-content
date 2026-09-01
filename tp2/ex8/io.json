@@ -1,6 +1,6 @@
 {
   "label": "TP2 : ex.8 nombre de Reynolds",
-  "statement": "Le nombre de Reynolds caracterise un ecoulement :\n\n\tR = V * L / v\n\nSaisit DANS CET ORDRE la vitesse V (m/s), la dimension L (m) et la viscosite v (m2/s), puis affiche la nature de l'ecoulement :\n\n\tR < 2000\t-> laminaire\n\tR > 4000\t-> turbulent\n\tsinon\t-> transitoire.",
+  "statement": "Le nombre de Reynolds caracterise un ecoulement :\n\n\tR = V * L / v\n\nSaisit DANS CET ORDRE la vitesse V (m/s), la dimension L (m) et la viscosite v (m2/s), puis affiche la nature de l'ecoulement :\n\n\tR < 2000\t-> laminaire\n\tR > 4000\t-> turbulent\n\tsinon\t\t-> transitoire.",
   "note": "R = V*L/v. Laminaire si R < 2000, turbulent si R > 4000, transitoire sinon. 'absent' interdit d'afficher les trois mots dans une invite : sans ca, un programme qui ne calcule rien passerait les trois cas.",
   "cases": [
     {

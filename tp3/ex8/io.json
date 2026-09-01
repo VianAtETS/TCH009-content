@@ -1,6 +1,6 @@
 {
   "label": "TP3 : ex.8 jour de la semaine d'une date (Mike Keith)",
-  "statement": "Saisit DANS CET ORDRE le jour, le mois et l'annee, puis\naffiche le NUMERO du jour de la semaine : 0 = dimanche,\n1 = lundi, ..., 6 = samedi.\n\nAlgorithme de Mike Keith, avec z = annee - 1 si mois < 3, et\nz = annee sinon. Toutes les divisions sont ENTIERES :\n\n  mois >= 3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400 - 2) % 7\n  mois <  3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400) % 7\n\nAffiche le numero. Le nom du jour en toutes lettres est\nfacultatif.",
+  "statement": "Saisit DANS CET ORDRE le jour, le mois et l'annee, puis affiche le NUMERO du jour de la semaine : 0 = dimanche, 1 = lundi, ..., 6 = samedi.\n\nAlgorithme de Mike Keith, avec z = annee - 1 si mois < 3, et z = annee sinon. Toutes les divisions sont ENTIERES :\n\n  mois >= 3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400 - 2) % 7 mois <  3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400) % 7.",
   "cases": [
     {
       "stdin": "25\n12\n2025\n",

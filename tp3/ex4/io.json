@@ -1,6 +1,6 @@
 {
-  "label": "TP3 : ex.4 volume de beton",
-  "statement": "Un metre cube de beton demande 350 kg de ciment, 680 kg de\nsable et 1175 kg de gravier.\n\nSaisit DANS CET ORDRE la masse disponible de ciment, de\nsable et de gravier (en kg), puis affiche le volume maximal\nde beton productible, en metres cubes.\n\nC'est le plus petit des trois rapports qui limite la\nproduction.",
+  "label": "TP3 : ex.4 volume de béton",
+  "statement": "Un mètre cube de béton demande 350 kg de ciment, 680 kg de sable et 1175 kg de gravier.\n\nSaisit DANS CET ORDRE la masse disponible de ciment, de sable et de gravier (en kg), puis affiche le volume maximal de béton productible, en metres cubes.",
   "cases": [
     {
       "stdin": "3500\n6800\n11750\n",

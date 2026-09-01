@@ -1,6 +1,6 @@
 {
-  "label": "TP3 : ex.5 egalite a trois decimales pres",
-  "statement": "Saisit DEUX nombres reels, puis affiche s'ils sont egaux a\ntrois decimales pres.\n\nAffiche le mot `egaux` ou le mot `differents`, et un seul\ndes deux : ton invite de saisie ne doit pas contenir ces\nmots.",
+  "label": "TP3 : ex.5 égalite à trois décimales près",
+  "statement": "Saisit deux nombres réels, puis affiche s'ils sont égaux à trois décimales près.",
   "cases": [
     {
       "stdin": "2.5\n2.501\n",

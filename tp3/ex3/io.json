@@ -1,6 +1,6 @@
 {
   "label": "TP3 : ex.3 nombre de Reynolds",
-  "statement": "Saisit DANS CET ORDRE la vitesse V, la dimension L et la\nviscosite v, puis affiche la nature de l'ecoulement.\n\n    R = V * L / v\n    R < 2000  -> laminaire\n    R > 4000  -> turbulent\n    sinon     -> transitoire\n\nAffiche UN SEUL de ces trois mots : ton invite de saisie ne\ndoit pas les enumerer, sinon le test ne peut pas les\ndistinguer.",
+  "statement": "Saisit DANS CET ORDRE la vitesse V, la dimension L et la viscosite v, puis affiche la nature de l'écoulement.\n\n    R = V * L / v\n    R < 2000  -> laminaire\n    R > 4000  -> turbulent\n    sinon     -> transitoire.",
   "cases": [
     {
       "stdin": "1\n0.001\n0.000001\n",

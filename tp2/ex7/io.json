@@ -1,6 +1,6 @@
 {
   "label": "TP2 : ex.7 pennys vers livres, shillings et pennys",
-  "statement": "Avant 1971, la livre britannique valait 20 shillings, et le\nshilling valait 12 pennys.\n\nSaisit un nombre de pennys, puis affiche DANS CET ORDRE :\n\n\t1. le nombre de livres\n\t2. le nombre de shillings\n\t3. le nombre de pennys restants.",
+  "statement": "Avant 1971, la livre britannique valait 20 shillings, et le shilling valait 12 pennys.\n\nSaisit un nombre de pennys, puis affiche DANS CET ORDRE :\n\n\t1. le nombre de livres\n\t2. le nombre de shillings\n\t3. le nombre de pennys restants.",
   "note": "1 livre = 20 shillings = 240 pennys. Affiche livres, shillings puis pennys restants, dans cet ordre.",
   "cases": [
     {
