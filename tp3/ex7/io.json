@@ -1,0 +1,34 @@
+{
+  "label": "TP3 : ex.7 annee bissextile",
+  "statement": "Saisit une annee strictement positive, puis affiche si elle\nest bissextile.\n\nUne annee est bissextile si elle est divisible par 400, ou\ndivisible par 4 sans l'etre par 100.\n\nAffiche le mot `bissextile` si elle l'est, et le mot\n`ordinaire` sinon. Un seul des deux : le mot `bissextile` ne\ndoit pas apparaitre pour une annee qui ne l'est pas.",
+  "cases": [
+    {
+      "stdin": "2024\n",
+      "contains": "bissextile",
+      "absent": [
+        "ordinaire"
+      ]
+    },
+    {
+      "stdin": "1900\n",
+      "contains": "ordinaire",
+      "absent": [
+        "bissextile"
+      ]
+    },
+    {
+      "stdin": "2000\n",
+      "contains": "bissextile",
+      "absent": [
+        "ordinaire"
+      ]
+    },
+    {
+      "stdin": "2023\n",
+      "contains": "ordinaire",
+      "absent": [
+        "bissextile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "label": "TP4 : ex.5 diviseurs d'un nombre",
+  "statement": "Saisit un entier, puis affiche tous ses diviseurs, DANS\nL'ORDRE CROISSANT.\n\nExemple : 6 donne 1, 2, 3, 6.",
+  "cases": [
+    {
+      "stdin": "6\n",
+      "expect": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "stdin": "12\n",
+      "expect": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        12
+      ]
+    },
+    {
+      "stdin": "7\n",
+      "expect": [
+        1,
+        7
+      ]
+    }
+  ]
+}

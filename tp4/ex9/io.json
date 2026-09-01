@@ -1,0 +1,23 @@
+{
+  "label": "TP4 : ex.9 probabilites de toutes les sommes de deux des",
+  "statement": "Reprends l'exercice 3 et estime, par simulation, la\nprobabilite de CHACUNE des sommes possibles de deux des.\n\nAffiche les onze probabilites DANS L'ORDRE des sommes, de 2\na 12, chacune avec AU MOINS TROIS DECIMALES.",
+  "tolerance": 0.15,
+  "cases": [
+    {
+      "stdin": "",
+      "expect": [
+        0.027778,
+        0.055556,
+        0.083333,
+        0.111111,
+        0.138889,
+        0.166667,
+        0.138889,
+        0.111111,
+        0.083333,
+        0.055556,
+        0.027778
+      ]
+    }
+  ]
+}

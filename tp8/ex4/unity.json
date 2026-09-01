@@ -1,0 +1,14 @@
+{
+  "label": "TP8 : ex.4 permuter",
+  "statement": "Ecrivez la fonction :\n\n    void permuter(int *entier1, int *entier2);\n\nElle echange les valeurs des deux variables de l'APPELANT. C'est tout\nl'objet de l'exercice : sans les pointeurs, une fonction ne peut pas\nmodifier les variables de celui qui l'appelle.\n\nDeclare le prototype dans fonctions.h et definis la fonction dans\nfonctions.c.",
+  "files": [
+    {
+      "name": "fonctions.h",
+      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n/* Declarez ici le prototype de permuter. */\n\n#endif /* FONCTIONS_H */\n"
+    },
+    {
+      "name": "fonctions.c",
+      "template": "#include \"fonctions.h\"\n\n"
+    }
+  ]
+}

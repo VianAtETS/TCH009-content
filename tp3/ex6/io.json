@@ -1,0 +1,42 @@
+{
+  "label": "TP3 : ex.6 jour de la semaine",
+  "statement": "Saisit un entier entre 0 et 6, puis affiche le jour\ncorrespondant : 0 = dimanche, 1 = lundi, ..., 6 = samedi.\n\nAffiche UN SEUL nom de jour : ton invite de saisie ne doit\npas les enumerer.",
+  "cases": [
+    {
+      "stdin": "0\n",
+      "contains": "dimanche",
+      "absent": [
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "3\n",
+      "contains": "mercredi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "6\n",
+      "contains": "samedi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "TP4 : ex.1 lancer cinq des",
+  "statement": "Lance cinq des a six faces et affiche les cinq valeurs\nobtenues. Le programme ne saisit rien au clavier.\n\nUtilise la fonction nb_aleatoire fournie dans l'enonce, et\nn'oublie pas srand au debut du programme.\n\nLe test verifie qu'il y a bien cinq valeurs entre 1 et 6 :\nles valeurs elles-memes sont imprevisibles.",
+  "cases": [
+    {
+      "stdin": "",
+      "in_range": [
+        1,
+        6
+      ],
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "TP10 : ex.6 cryptage de Cesar",
+  "statement": "Ecrivez les DEUX fonctions :\n\n    void cryptage_cesar(char *message_clair, int cle,\n                        char *message_crypte);\n    void decryptage_cesar(char *message_crypte, int cle,\n                          char *message_clair);\n\nLe chiffrement decale chaque lettre de `cle` positions dans\nl'alphabet, en repartant au debut apres Z. Avec une cle de 5,\n`Bonjour` devient `Gtsotzw`.\n\n(L'enonce ecrit `Gtsotz` : il y manque une lettre, `Bonjour`\nen compte sept.)\n\n    - la CASSE est conservee : une majuscule reste majuscule ;\n    - tout ce qui n'est pas une lettre ne bouge pas :\n      espaces, chiffres et ponctuation ( , . ; ? ! ).\n\nChaque fonction ecrit son resultat dans la chaine de sortie,\nterminee par '\\0'.",
+  "files": [
+    {
+      "name": "strutils.h",
+      "template": "#ifndef STRUTILS_H\n#define STRUTILS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* STRUTILS_H */\n"
+    },
+    {
+      "name": "strutils.c",
+      "template": "#include \"strutils.h\"\n\n"
+    }
+  ]
+}

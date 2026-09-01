@@ -1,0 +1,14 @@
+{
+  "label": "TP5 : ex.9 pgcd",
+  "statement": "Ecrivez la fonction :\n\n    int pgcd(int a, int b);\n\nElle retourne le plus grand commun diviseur de a et b.\npgcd(4, 6) vaut 2. L'algorithme d'Euclide fait le travail.",
+  "files": [
+    {
+      "name": "fonctions.h",
+      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* FONCTIONS_H */\n"
+    },
+    {
+      "name": "fonctions.c",
+      "template": "#include \"fonctions.h\"\n#include <math.h>\n\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "TP5 : ex.1 celcius_to_fahrenheit",
+  "statement": "Ecrivez la fonction :\n\n    double celcius_to_fahrenheit(double celcius);\n\n    F = 1.8 * C + 32\n\n(Le nom est celui de l'enonce, orthographe comprise.)",
+  "files": [
+    {
+      "name": "fonctions.h",
+      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* FONCTIONS_H */\n"
+    },
+    {
+      "name": "fonctions.c",
+      "template": "#include \"fonctions.h\"\n#include <math.h>\n\n"
+    }
+  ]
+}

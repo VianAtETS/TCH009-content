@@ -10,16 +10,108 @@ le même processus que la vérification : un `exit(0)` ou un `printf` bien plac�
 simule une réussite. C'est du feedback en libre-service, la correction reste sur ta
 machine.
 
-## Un répertoire = une entrée du menu déroulant
+## Arborescence : un dossier par TP, un sous-dossier par exercice
 
-Le nom du répertoire est l'identifiant (`[a-z0-9_-]`, 32 caractères max), et le
-**mode se déduit du fichier qu'il contient** : il n'y a pas de champ à configurer :
+```
+tp1/quiz.json                      ← quiz : la config est à la racine du TP
+tp2/ex0/io.json                    ← un sous-dossier par exercice
+tp2/ex3/io.json
+tp6/ex1/unity.json
+tp6/ex1/test_calendrier.c
+tp6/ex1/allowed_includes.txt       ← optionnel, tous modes compilés
+unity/{unity.c,unity.h,unity_internals.h}
+```
+
+À 13 laboratoires de 8 exercices, une racine plate ferait 104 dossiers et
+personne n'y retrouverait rien. Un TP dont la configuration est directement à sa
+racine — le quiz, qui n'a pas d'exercices — reste une entrée à lui seul.
+
+**L'identifiant public reste plat** : `tp6-ex1`, jamais `tp6/ex1`. Il voyage
+jusqu'au navigateur, revient dans une soumission, et est ensuite joint à un
+chemin racine côté serveur ; y autoriser une barre oblique rouvrirait la
+traversée de répertoire que la validation existe pour fermer. Le chemin réel est
+porté par le catalogue et n'est jamais reconstruit à partir du nom.
+
+Conséquence à connaître : renommer un dossier change l'identifiant, donc casse
+un lien profond `?tp=tp6-ex1`. À faire entre deux séances, pas au milieu.
+
+L'ordre du menu est **numérique à tous les niveaux** — trié comme du texte,
+`tp10` passerait avant `tp2`, et `ex10` avant `ex2`. Un nom hors convention finit
+dans un groupe « Autres », à la fin, plutôt que de s'insérer n'importe où.
+
+## Le mode se déduit du fichier de configuration
+
+Le **mode se déduit du fichier présent** : il n'y a pas de champ à configurer,
+qui serait une deuxième source de vérité à tenir d'accord avec la première.
 
 | Fichier | Mode | Ce que l'étudiant soumet |
 |---|---|---|
 | `quiz.json` | quiz | des réponses dans des champs de saisie |
 | `io.json` | io | un programme complet, avec son `main()` |
-| `test_*.c` + `unity/` à la racine | unity | des fonctions, **sans** `main()` |
+| `unity.json` + `test_*.c` | unity | un module, **sans** `main()` |
+
+Un seul de ces trois fichiers par répertoire : c'est lui qui décide du mode.
+
+## Les fichiers de la soumission
+
+`io.json` et `unity.json` acceptent tous deux une clé `files`, qui **déclare les
+fichiers que l'étudiant doit fournir** :
+
+```json
+"files": [
+  {"name": "calendrier.h", "template": "#ifndef CALENDRIER_H\n..."},
+  {"name": "calendrier.c", "template": "#include \"calendrier.h\"\n"}
+]
+```
+
+Chaque entrée devient un onglet de l'éditeur, pré-nommé et pré-rempli avec son
+`template` (optionnel).
+
+**Les noms sont imposés, et ce n'est pas de l'autoritarisme.** À partir du
+laboratoire 5, l'étudiant écrit un module et son propre `#include
+"calendrier.h"` ne résout que si le fichier porte exactement ce nom — celui du
+fichier de test aussi. Laisser l'étudiant nommer ses fichiers ajouterait une
+classe d'erreur au lieu d'une liberté. Le nom doit ressembler à `nom.c` ou
+`nom.h` ; tout le reste est ignoré, y compris ce qui tenterait de ressembler à
+un chemin.
+
+`files` absent = un seul fichier `submission.c` : la forme des laboratoires 2 à
+4, un programme complet dans un seul fichier.
+
+## `statement` : la consigne affichée à l'étudiant
+
+`io.json` et `unity.json` acceptent une clé `statement`, du texte brut affiché
+au-dessus de l'éditeur (police à chasse fixe, retours à la ligne conservés).
+
+**Elle est obligatoire dès qu'on impose un contrat que l'énoncé ne donne pas.**
+La moitié des laboratoires écrivent « une fonction qui renvoie le nombre de
+chiffres » sans nommer la fonction — or un test unity appelle par nom exact et
+ne peut pas lier sans. Il faut donc choisir un nom et une signature, et un
+contrat imposé sans être affiché est indevinable.
+
+```json
+"statement": "Écrivez la fonction :\n\n    int nb_chiffres(int nombre);\n\nElle retourne le nombre de chiffres de `nombre`. nb_chiffres(15670) vaut 5."
+```
+
+Y mettre : la signature exacte, ce que la fonction retourne, un exemple, et les
+cas limites qui seront testés. Ne pas y mettre les valeurs attendues des cas de
+test.
+
+## `solutions/` : les corrigés de référence
+
+```
+solutions/tp6/ex1/calendrier.h
+solutions/tp6/ex1/calendrier.c
+```
+
+Une solution correcte par exercice, qui sert à **prouver que le test est juste**.
+Un test faux envoie un étudiant chercher un bug qui n'existe pas ; c'est pire
+que pas de test du tout. Le script de validation compile chaque solution contre
+son test et exige qu'elle passe.
+
+`solutions/` n'est **jamais** une entrée du catalogue (aucun fichier de
+configuration à ce niveau) et n'est **jamais** monté dans le bac à sable : seul
+le répertoire de l'exercice et `unity/` le sont.
 
 Après avoir poussé ici, publier :
 
@@ -90,6 +182,28 @@ Trois règles en écrivant des cas :
 3. **Choisir au moins un cas qui punit une erreur classique.** `5 / 2` dans
    l'exercice 3 échoue avec une division entière, ce qui est exactement la leçon.
 
+Pour un programme qui **tire au hasard**, la sortie n'a pas de valeur attendue,
+seulement des bornes :
+
+```json
+{"stdin": "", "in_range": [1, 6], "count": 5}
+```
+
+« au moins 5 des nombres affichés tombent entre 1 et 6 ». **Au moins, et pas
+tous** : une invite comme « Lancer 100 fois » ajoute un 100 que « tous » ferait
+échouer sur un programme correct.
+
+Beaucoup d'exercices aléatoires n'en ont pas besoin. La moyenne d'un million de
+lancers ou la probabilité d'obtenir 7 se testent avec `expect` et une
+`tolerance` généreuse — l'erreur d'échantillonnage à 10⁶ tirages est de l'ordre
+de 0,5 %. On n'utilise `in_range` que quand la valeur elle-même est
+imprévisible.
+
+*Figer le seed du générateur a été essayé et écarté* : c'est techniquement
+possible (une définition locale de `time()` dans l'édition de liens suffit), mais
+les valeurs attendues deviendraient la séquence exacte de la glibc du bac à
+sable, et un programme correct qui appelle `rand()` une fois de plus échouerait.
+
 Pour une sortie textuelle plutôt que numérique :
 
 ```json
@@ -105,11 +219,32 @@ En cas d'échec, l'étudiant voit le numéro du cas, **ses entrées** et **sa pr
 sortie** : jamais la valeur attendue, qui l'inviterait à coder un `printf` de
 constantes.
 
-## `test_*.c` : tests Unity
+## `unity.json` + `test_*.c` : tests de module
 
-Pour les laboratoires où l'étudiant écrit des **fonctions**. Placer les sources
-Unity (`unity.c`, `unity.h`, `unity_internals.h`) dans `unity/` à la racine de ce
-dépôt ; le fichier de test fournit `main()`, `setUp()` et `tearDown()`.
+C'est le mode des laboratoires 5 à 10, où l'étudiant écrit un **module** —
+`calendrier.h` + `calendrier.c` — dont l'énoncé dicte les prototypes.
+`unity.json` porte le `label` et la clé `files` ; le ou les `test_*.c` à côté
+fournissent `main()`, `setUp()` et `tearDown()`.
+
+Les sources Unity (v2.6.1, MIT) sont dans `unity/` à la racine de ce dépôt.
+
+**Les assertions sur `double` fonctionnent** — le juge compile avec
+`-DUNITY_INCLUDE_DOUBLE`. Ça vaut d'être su : Unity 2.6 définit
+`UNITY_EXCLUDE_DOUBLE` par défaut, et sans cette macro
+`TEST_ASSERT_DOUBLE_WITHIN` compile quand même mais **échoue toujours**. Un test
+de calcul aurait donc annoncé un bug inexistant sur une solution correcte. Si tu
+compiles un test à la main pour le mettre au point, n'oublie pas la macro, sinon
+tu déboguerais un faux échec.
+
+Pour toute valeur flottante, utilise `TEST_ASSERT_DOUBLE_WITHIN` (ou
+`TEST_ASSERT_FLOAT_WITHIN`) avec une tolérance, jamais `TEST_ASSERT_EQUAL`.
+
+Le fichier de test peut écrire `#include "calendrier.h"` : le bac à sable compile
+avec `-I` sur le répertoire des sources de l'étudiant, donc c'est **son** en-tête
+qui est inclus. C'est ce qui permet de tester une interface que l'étudiant a
+écrite lui-même.
+
+Voir `tp6/ex1/` pour un exemple complet.
 
 Les noms de test doivent tenir dans `[A-Za-z0-9_]` et 64 caractères : ce sont eux
 que l'étudiant voit quand ils échouent, donc autant les écrire pour lui :
@@ -122,7 +257,46 @@ liste ; son absence désactive la vérification.
 
 ## Contenu actuel
 
-| Entrée | Mode | Source |
-|---|---|---|
-| `tp1` | quiz | `TCH009-lab1.pdf`, 40 réponses sur 6 exercices |
-| `tp2-ex0` … `tp2-ex8` | io | `TCH009-lab2.pdf`, préambule + exercices 1 à 8 |
+**72 exercices, tous prouves** : chacun a un corrige de reference dans
+`solutions/` qui passe son propre test dans le vrai juge.
+
+| Entree | Mode | Exercices | Source |
+|---|---|---|---|
+| `tp1` | quiz | 40 questions | labo 1, conversions |
+| `tp2/ex0` a `ex8` | io | 9 | labo 2, premiers programmes |
+| `tp3/ex1` a `ex8` | io | 8 | labo 3, conditionnelles |
+| `tp4/ex1` a `ex10` | io | 10 | labo 4, boucles et aleatoire |
+| `tp5/ex1` a `ex11` | unity | 11 | labo 5, module `fonctions` |
+| `tp6/ex1` a `ex4` | unity | 4 | labo 6, module `calendrier` |
+| `tp7/ex2` a `ex7` | unity | 6 | labo 7, module `tableaux` |
+| `tp8/ex4` `ex5` `ex6` | unity + io | 3 | labo 8, pointeurs |
+| `tp9/ex1` a `ex7` | unity | 7 | labo 9, matrices |
+| `tp10/ex0` a `ex6` | io + unity | 7 | labo 10, module `strutils` |
+| `devoir/*` | unity | 6 | devoir AnalyseurGPS, module `matrac_lib` |
+
+### Ce qui n'est PAS publie, et pourquoi
+
+**Labo 7, etape 1** et **labo 8, questions 1, 2, 3, 7 et 8** : ces exercices
+affichent des ADRESSES memoire (`%p`), differentes a chaque execution, ou
+demandent d'observer un comportement sans resultat attendu. La question 7 du
+labo 8 retourne meme l'adresse d'une variable locale -- l'enonce dit lui-meme
+que c'est une mauvaise idee, et c'est un comportement indefini. Rien de tout
+cela ne se verifie automatiquement, et pretendre le contraire produirait des
+verdicts arbitraires.
+
+**Le programme principal du devoir** (menu, chargement CSV, affichage) n'est pas
+teste : le chargement est deja fourni implemente dans le squelette, et le menu
+est une boucle d'interaction. Les six fonctions de calcul, elles, le sont toutes.
+
+### Deux erreurs d'enonce trouvees en ecrivant les tests
+
+- **Labo 10, question 6** : l'enonce donne `Bonjour` chiffre avec la cle 5 comme
+  `Gtsotz`. Il manque une lettre : `Bonjour` en compte sept, le resultat est
+  `Gtsotzw`. La consigne affichee a l'etudiant le signale.
+- **Devoir** : l'annexe additionne une distance en kilometres et un ecart
+  d'altitude en metres sous la meme racine. La convention retenue -- altitude
+  convertie en kilometres, pente exprimee en pourcentage -- est ecrite dans les
+  consignes de `distance_totale` et `pente_maximale`.
+
+Les deux ont ete trouvees par le validateur, pas a la relecture : un corrige de
+reference correct qui echoue est le seul signal fiable qu'un test est faux.

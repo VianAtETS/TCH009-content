@@ -1,0 +1,14 @@
+{
+  "label": "TP6 : ex.4 diff_dates",
+  "statement": "Ajoutez au module calendrier la fonction :\n\n    int diff_dates(int jour1, int mois1, int annee1,\n                   int jour2, int mois2, int annee2);\n\n        Nombre de jours separant les deux dates, TOUJOURS POSITIF :\n        les dates peuvent arriver dans n'importe quel ordre.\n        ERREUR si l'une des deux dates n'est pas valide.\n\nLe module conserve les fonctions des exercices 1 a 3.",
+  "files": [
+    {
+      "name": "calendrier.h",
+      "template": "#ifndef CALENDRIER_H\n#define CALENDRIER_H\n\n#define VRAI    1\n#define FAUX    0\n#define ERREUR -1\n\nint est_bissextile(int annee);\nint jour_mois(int mois, int annee);\nint est_date_valide(int jour, int mois, int annee);\nint comparer_dates(int jour1, int mois1, int annee1,\n                   int jour2, int mois2, int annee2);\n\n/* Ajoutez ici le prototype de diff_dates. */\n\n#endif /* CALENDRIER_H */\n"
+    },
+    {
+      "name": "calendrier.c",
+      "template": "#include \"calendrier.h\"\n\n/* Le module s'enrichit a chaque exercice : garde les fonctions\n   deja ecrites et ajoute la nouvelle en dessous. */\n"
+    }
+  ]
+}

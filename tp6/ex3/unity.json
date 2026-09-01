@@ -1,0 +1,14 @@
+{
+  "label": "TP6 : ex.3 comparer_dates",
+  "statement": "Ajoutez au module calendrier la fonction :\n\n    int comparer_dates(int jour1, int mois1, int annee1,\n                       int jour2, int mois2, int annee2);\n\n        0        si les deux dates sont identiques\n        > 0      si la 1re date est posterieure a la 2e\n        < 0      si la 1re date est anterieure a la 2e\n        ERREUR   si l'une des deux dates n'est pas valide\n\nSeul le SIGNE est verifie, pas la valeur exacte.\nLe module conserve les fonctions des exercices 1 et 2.",
+  "files": [
+    {
+      "name": "calendrier.h",
+      "template": "#ifndef CALENDRIER_H\n#define CALENDRIER_H\n\n#define VRAI    1\n#define FAUX    0\n#define ERREUR -1\n\nint est_bissextile(int annee);\nint jour_mois(int mois, int annee);\nint est_date_valide(int jour, int mois, int annee);\n\n/* Ajoutez ici le prototype de comparer_dates. */\n\n#endif /* CALENDRIER_H */\n"
+    },
+    {
+      "name": "calendrier.c",
+      "template": "#include \"calendrier.h\"\n\n/* Le module s'enrichit a chaque exercice : garde les fonctions\n   deja ecrites et ajoute la nouvelle en dessous. */\n"
+    }
+  ]
+}
