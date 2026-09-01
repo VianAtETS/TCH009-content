@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-09-18",
   "label": "TP2 : ex.4 aire d'un cercle",
   "statement": "Saisit le rayon d'un cercle, puis affiche son aire :\n\n\tA = pi * r^2\n\nTu peux definir ta propre constante PI avec #define.",
   "note": "A = pi * r^2. La tolerance accepte #define PI 3.1415 comme 3.14159263.14159265358979323846.",

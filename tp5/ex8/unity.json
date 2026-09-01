@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-09",
   "label": "TP5 : ex.8 arc_tan",
   "statement": "Ecrivez la fonction :\n\n    double arc_tan(double x);\n\nElle calcule l'arc tangente de x (x dans [-1, 1]) par la\nserie de Taylor, EN SOMMANT EXACTEMENT 100 TERMES :\n\n    arctan(x) = x - x^3/3 + x^5/5 - x^7/7 + ...\n                ... + (-1)^(n-1) * x^(2n-1) / (2n-1)\n\nLe test verifie la somme tronquee au 100e terme, pas la\nvaleur exacte de l'arc tangente : c'est bien ce que l'enonce\ndemande, et en x = 1 la difference est visible.",
   "files": [

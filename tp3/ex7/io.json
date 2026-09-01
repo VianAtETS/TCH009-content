@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-09-25",
   "label": "TP3 : ex.7 année bissextile",
   "statement": "Saisit une année strictement positive, puis affiche si elle est bissextile.\n\nUne année est bissextile si elle est divisible par 400, ou divisible par 4 sans l'être par 100.",
   "cases": [

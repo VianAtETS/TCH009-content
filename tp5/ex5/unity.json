@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-09",
   "label": "TP5 : ex.5 chiffre_a_position",
   "statement": "Ecrivez la fonction :\n\n    int chiffre_a_position(int nombre, int position);\n\nElle retourne le chiffre situe a la position donnee, EN\nPARTANT DE LA GAUCHE, la premiere position portant le\nnumero 1.\n\nExemple de l'enonce : chiffre_a_position(15670, 3) vaut 6.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-02",
   "label": "TP4 : ex.10 produit de Wallis",
   "statement": "Calcule pi a l'aide du produit de Wallis, limite a 10 000\ntermes, puis affiche sa valeur.\n\n    pi/2 = (2/1)(2/3)(4/3)(4/5)(6/5)(6/7)...\n\nAttention : le produit converge vers pi/2, pas vers pi.\nAffiche pi avec au moins quatre decimales.",
   "tolerance": 0.005,

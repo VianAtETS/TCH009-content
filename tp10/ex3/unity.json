@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-11-13",
   "label": "TP10 : ex.3 str_comparer",
   "statement": "Ecrivez la fonction :\n\n    int str_comparer(char *str1, char *str2);\n\n    retourne 0             si les deux chaines sont identiques\n    retourne une valeur > 0 si str1 est APRES str2\n    retourne une valeur < 0 si str1 est AVANT str2\n\nSeul le SIGNE compte, pas la valeur exacte. L'ordre est\ncelui des codes ASCII.\n\nL'enonce INTERDIT d'utiliser la fonction equivalente de\nstring.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.",
   "files": [

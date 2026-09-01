@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-09-25",
   "label": "TP3 : ex.2 le plus grand de deux entiers",
   "statement": "Saisit DEUX entiers, puis affiche le plus grand des deux.",
   "cases": [

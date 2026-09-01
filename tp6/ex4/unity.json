@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-16",
   "label": "TP6 : ex.4 diff_dates",
   "statement": "Ajoutez au module calendrier la fonction :\n\n    int diff_dates(int jour1, int mois1, int annee1,\n                   int jour2, int mois2, int annee2);\n\n        Nombre de jours separant les deux dates, TOUJOURS POSITIF :\n        les dates peuvent arriver dans n'importe quel ordre.\n        ERREUR si l'une des deux dates n'est pas valide.\n\nLe module conserve les fonctions des exercices 1 a 3.",
   "files": [

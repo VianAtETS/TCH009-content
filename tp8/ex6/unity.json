@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-30",
   "label": "TP8 : ex.6 division_entiere",
   "statement": "Ecrivez la fonction :\n\n    void division_entiere(int numerateur, int diviseur,\n                          int *quotient, int *reste);\n\nElle fournit a l'appelant le quotient ET le reste de la\ndivision entiere, par l'intermediaire des deux pointeurs.\nC'est tout l'objet de l'exercice : une fonction ne peut\nretourner qu'une seule valeur, les pointeurs en fournissent\ndeux.\n\nCAS DU DIVISEUR NUL, impose ici parce que l'enonce n'en dit\nrien : si diviseur vaut 0, mets *quotient et *reste a 0 et\nne fais aucune division.\n\nL'enonce ne donne pas de prototype : celui ci-dessus est\ndonc impose, sans quoi le test ne pourrait pas appeler ta\nfonction.",
   "files": [

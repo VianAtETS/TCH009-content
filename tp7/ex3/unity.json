@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-23",
   "label": "TP7 : ex.3 remplir_aleatoire",
   "statement": "Ecrivez la fonction :\n\n    void remplir_aleatoire(int tableau[], int nb_elements);\n\nElle remplit les nb_elements premieres cases du tableau avec\ndes valeurs tirees au hasard entre 0 et 100.\n\nElle ne doit RIEN ecrire au-dela de nb_elements cases, et ne\nrien faire du tout si nb_elements est nul ou negatif. C'est\nce que le test verifie avec une sentinelle placee juste\napres la zone.",
   "files": [

@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-23",
   "label": "TP7 : ex.6 copier_tableau",
   "statement": "Ecrivez la fonction :\n\n    int copier_tableau(int tab_source[], int nb_elts_source,\n                       int tab_dest[], int max_elts_dest);\n\nElle copie les nb_elts_source premieres cases de la source\nvers la destination.\n\n    - verifie D'ABORD que la copie est possible ;\n    - retourne une valeur vraie si elle a eu lieu, fausse\n      sinon, et n'ecrit alors rien dans la destination ;\n    - si la destination est plus grande que le nombre de\n      cases copiees, met des ZEROS dans les cases en trop.",
   "files": [

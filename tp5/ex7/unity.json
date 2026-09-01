@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-09",
   "label": "TP5 : ex.7 est_palindrome",
   "statement": "L'enonce parle d'un programme ; ici c'est une FONCTION, pour\nqu'elle soit testable :\n\n    int est_palindrome(int nombre);\n\nElle retourne une valeur vraie si le nombre se lit de la\nmeme facon dans les deux sens, fausse sinon.\n\n123321 et 3474743 sont des palindromes.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

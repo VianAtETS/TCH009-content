@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-02",
   "label": "TP4 : ex.8 saisie validee entre 1 et 100",
   "statement": "Saisit un entier et verifie qu'il se trouve dans\nl'intervalle [1, 100]. Tant que la valeur lue est hors de\nl'intervalle, affiche un message d'erreur et redemande la\nsaisie. Affiche ensuite la valeur retenue.",
   "cases": [

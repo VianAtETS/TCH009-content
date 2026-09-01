@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-10-09",
   "label": "TP5 : ex.9 pgcd",
   "statement": "Ecrivez la fonction :\n\n    int pgcd(int a, int b);\n\nElle retourne le plus grand commun diviseur de a et b.\npgcd(4, 6) vaut 2. L'algorithme d'Euclide fait le travail.",
   "files": [

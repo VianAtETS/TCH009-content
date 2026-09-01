@@ -250,6 +250,40 @@ Les noms de test doivent tenir dans `[A-Za-z0-9_]` et 64 caractères : ce sont e
 que l'étudiant voit quand ils échouent, donc autant les écrire pour lui :
 `test_pop_pile_vide` plutôt que `test_3b`.
 
+## `available_from` : ouverture differee
+
+Present dans les trois modes, a la racine de l'objet :
+
+```json
+{"available_from": "2025-09-11", "label": "TP1 : ..."}
+```
+
+Le catalogue **omet** une entree dont la date est dans le futur : elle n'apparait
+pas dans le menu et un lien profond `?tp=tp5-ex1` ne resout pas. La date est
+comparee au jour courant du serveur (fuseau du serveur), l'entree ouvre a 00:00.
+
+Absence de la cle = ouvert tout de suite. C'est ce qui rend la cle sans risque :
+un exercice ajoute en cours de session est visible sans qu'on y pense.
+
+Un TP s'ouvre d'un bloc : tous ses exercices portent la meme date. Calendrier
+A2025, un TP par semaine a partir du jeudi 11 septembre :
+
+| Entree | Ouverture | | Entree | Ouverture |
+|---|---|---|---|---|
+| `tp1` | 2025-09-11 | | `tp6` | 2025-10-16 |
+| `tp2` | 2025-09-18 | | `tp7` | 2025-10-23 |
+| `tp3` | 2025-09-25 | | `tp8` | 2025-10-30 |
+| `tp4` | 2025-10-02 | | `tp9` | 2025-11-06 |
+| `tp5` | 2025-10-09 | | `tp10` | 2025-11-13 |
+| | | | `devoir` | 2025-11-20 |
+
+Decaler un TP = editer ses fichiers de configuration, pousser, republier.
+
+Rien n'est planifie cote serveur : le worker republie son catalogue au
+changement de jour, donc une ouverture de minuit prend effet sans redemarrage.
+Un decalage pousse en cours de journee, lui, demande la republication habituelle
+(`--tags tests`) -- sinon il n'est vu qu'au lendemain.
+
 ## `allowed_includes.txt` : optionnel, tous modes compilés
 
 Un en-tête par ligne. Sa présence limite les `#include` du fichier soumis à cette

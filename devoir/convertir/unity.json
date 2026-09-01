@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-11-20",
   "label": "Devoir : convertir_en_radian",
   "statement": "Ecrivez la fonction :\n\n    double convertir_en_radian(double angle);\n\nElle convertit un angle donne en DEGRES vers des RADIANS.\n\nUtilise la constante PI de matrac_lib.h (3.14159), pas M_PI.",
   "files": [

@@ -1,4 +1,5 @@
 {
+  "available_from": "2025-11-13",
   "label": "TP10 : ex.2 str_copie",
   "statement": "Ecrivez la fonction :\n\n    int str_copie(char *destination, char *source, int taille_max);\n\nElle copie source dans destination. taille_max est la taille\nTOTALE de destination, '\\0' compris.\n\n    retourne une valeur vraie si la copie a tenu ;\n    retourne une valeur fausse en cas de depassement, et\n    n'ecrit alors RIEN au-dela de taille_max.\n\nL'enonce INTERDIT d'utiliser la fonction equivalente de\nstring.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.",
   "files": [
