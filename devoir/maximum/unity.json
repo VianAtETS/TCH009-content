@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-11-20",
+  "available_from": "2026-11-20",
   "label": "Devoir : maximum_tableau",
   "statement": "Ecrivez la fonction :\n\n    int maximum_tableau(double tableau[], int taille, double* maximum);\n\nElle place la plus grande valeur du tableau dans *maximum.\n\n    retourne 1 si le resultat est valide ;\n    retourne 0 si taille <= 0, et fixe alors *maximum a 0.",
   "files": [

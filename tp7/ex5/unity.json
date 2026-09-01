@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-23",
+  "available_from": "2026-10-23",
   "label": "TP7 : ex.5 rechercher_element",
   "statement": "L'enonce te demande d'ecrire toi-meme le prototype. Pour que\nle test puisse appeler ta fonction, il est FIXE ICI :\n\n    int rechercher_element(int tableau[], int nb_elts,\n                           int elt_a_trouver);\n\nElle retourne l'INDICE de la premiere occurrence de\nelt_a_trouver dans le tableau, ou -1 si l'element n'y est\npas.\n\nPremiere occurrence : si l'element apparait plusieurs fois,\nc'est le plus petit indice qui est retourne.",
   "files": [

@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-30",
+  "available_from": "2026-10-30",
   "label": "TP8 : ex.5 min_max_saisie",
   "statement": "Ecrivez la fonction :\n\n    void min_max_saisie(int nb_valeurs, int *minimum,\n                        int *maximum);\n\nElle demande a l'usager de saisir nb_valeurs entiers, et\nfournit a l'appelant le plus petit et le plus grand par\nl'intermediaire des deux pointeurs.\n\nTon main saisit D'ABORD le nombre de valeurs, appelle la\nfonction, puis affiche le MINIMUM PUIS le MAXIMUM, dans cet\nordre.\n\nCet exercice est teste en soumettant le programme complet :\nla fonction lit au clavier, elle ne peut donc pas etre\nappelee isolement.",
   "cases": [

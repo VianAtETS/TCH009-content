@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-02",
+  "available_from": "2026-10-02",
   "label": "TP4 : ex.7 division sans / ni %",
   "statement": "Saisit DEUX entiers positifs n et m, DANS CET ORDRE, puis\naffiche le quotient n/m PUIS le reste n%m, dans cet ordre.\n\nContrainte de l'exercice : tu ne dois utiliser NI l'operateur\nde division NI l'operateur modulo. Une soustraction repetee\nsuffit.",
   "cases": [

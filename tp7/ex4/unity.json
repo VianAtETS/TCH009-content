@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-23",
+  "available_from": "2026-10-23",
   "label": "TP7 : ex.4 compter_occurences",
   "statement": "Ecrivez la fonction :\n\n    int compter_occurences(int tableau[], int nb_elts,\n                           int elt_a_trouver);\n\nElle retourne le nombre de fois que elt_a_trouver apparait\nparmi les nb_elts premieres cases du tableau.",
   "files": [

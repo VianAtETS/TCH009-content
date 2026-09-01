@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-09-18",
+  "available_from": "2026-09-18",
   "label": "TP2 : ex.3 loi d'Ohm",
   "statement": "La loi d'Ohm relie l'intensité, la tension et la resistance :\n\n\tI = V / R\n\nSaisit DANS CET ORDRE la tension V (en volts) puis la resistance R (en ohms), puis affiche l'intensité I (en ampères).",
   "note": "Saisit la tension V puis la resistance R, affiche I = V/R. Le cas 5/2 échoue si l'étudiant a utilisé une division entière : c'est voulu.",

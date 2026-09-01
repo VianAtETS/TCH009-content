@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-09-25",
+  "available_from": "2026-09-25",
   "label": "TP3 : ex.6 jour de la semaine",
   "statement": "Saisit un entier entre 0 et 6, puis affiche le jour correspondant :\n0 = dimanche, 1 = lundi, ..., 6 = samedi.",
   "cases": [

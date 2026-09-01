@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-02",
+  "available_from": "2026-10-02",
   "label": "TP4 : ex.5 diviseurs d'un nombre",
   "statement": "Saisit un entier, puis affiche tous ses diviseurs, DANS\nL'ORDRE CROISSANT.\n\nExemple : 6 donne 1, 2, 3, 6.",
   "cases": [

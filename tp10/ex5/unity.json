@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-11-13",
+  "available_from": "2026-11-13",
   "label": "TP10 : ex.5 generer_mot_de_passe",
   "statement": "Ecrivez la fonction :\n\n    void generer_mot_de_passe(char *dest, int nb_caracteres);\n\nElle remplit dest avec nb_caracteres caracteres tires au\nhasard, puis termine la chaine par '\\0'.\n\nLes caracteres autorises sont : les lettres majuscules, les\nlettres minuscules, les chiffres, et les symboles dont le\ncode ASCII va de 33 a 47.\n\nLe mot de passe etant aleatoire, le test verifie ses\nPROPRIETES : sa longueur, son '\\0' final, et le fait que\ntous ses caracteres soient autorises.",
   "files": [

@@ -255,7 +255,7 @@ que l'étudiant voit quand ils échouent, donc autant les écrire pour lui :
 Present dans les trois modes, a la racine de l'objet :
 
 ```json
-{"available_from": "2025-09-11", "label": "TP1 : ..."}
+{"available_from": "2026-09-11", "label": "TP1 : ..."}
 ```
 
 Le catalogue **omet** une entree dont la date est dans le futur : elle n'apparait
@@ -266,16 +266,16 @@ Absence de la cle = ouvert tout de suite. C'est ce qui rend la cle sans risque :
 un exercice ajoute en cours de session est visible sans qu'on y pense.
 
 Un TP s'ouvre d'un bloc : tous ses exercices portent la meme date. Calendrier
-A2025, un TP par semaine a partir du jeudi 11 septembre :
+A2026, un TP par semaine a partir du jeudi 11 septembre :
 
 | Entree | Ouverture | | Entree | Ouverture |
 |---|---|---|---|---|
-| `tp1` | 2025-09-11 | | `tp6` | 2025-10-16 |
-| `tp2` | 2025-09-18 | | `tp7` | 2025-10-23 |
-| `tp3` | 2025-09-25 | | `tp8` | 2025-10-30 |
-| `tp4` | 2025-10-02 | | `tp9` | 2025-11-06 |
-| `tp5` | 2025-10-09 | | `tp10` | 2025-11-13 |
-| | | | `devoir` | 2025-11-20 |
+| `tp1` | 2026-09-11 | | `tp6` | 2026-10-16 |
+| `tp2` | 2026-09-18 | | `tp7` | 2026-10-23 |
+| `tp3` | 2026-09-25 | | `tp8` | 2026-10-30 |
+| `tp4` | 2026-10-02 | | `tp9` | 2026-11-06 |
+| `tp5` | 2026-10-09 | | `tp10` | 2026-11-13 |
+| | | | `devoir` | 2026-11-20 |
 
 Decaler un TP = editer ses fichiers de configuration, pousser, republier.
 

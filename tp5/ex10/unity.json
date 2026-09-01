@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-09",
+  "available_from": "2026-10-09",
   "label": "TP5 : ex.10 factorielle",
   "statement": "Ecrivez la fonction :\n\n    long factorielle(int n);\n\n    n! = 1 x 2 x 3 x ... x n,  et 0! = 1\n\nLe type de retour est `long` et non `int` : 13! depasse deja\nla capacite d'un int 32 bits.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

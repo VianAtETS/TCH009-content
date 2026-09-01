@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-11-13",
+  "available_from": "2026-11-13",
   "label": "TP10 : ex.1 str_taille",
   "statement": "Ecrivez la fonction :\n\n    int str_taille(char *chaine);\n\nElle retourne le nombre de caracteres de la chaine, SANS\ncompter le '\\0' final.\n\nL'enonce INTERDIT d'utiliser la fonction equivalente de\nstring.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.",
   "files": [

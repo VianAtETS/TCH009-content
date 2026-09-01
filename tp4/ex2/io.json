@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-02",
+  "available_from": "2026-10-02",
   "label": "TP4 : ex.2 moyenne d'un million de lancers",
   "statement": "Lance un de a six faces un million de fois et affiche la\nmoyenne des lancers. Affiche aussi un point d'etape apres\nchaque tranche de 100 000 essais.\n\nLa moyenne theorique est 3,5. Le test l'accepte a quelques\npour cent pres, puisqu'elle depend du hasard.",
   "tolerance": 0.02,

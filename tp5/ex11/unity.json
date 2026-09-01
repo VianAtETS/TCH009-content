@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-09",
+  "available_from": "2026-10-09",
   "label": "TP5 : ex.11 nombres_parfaits",
   "statement": "L'enonce parle d'un affichage ; ici la fonction REMPLIT un\ntableau, pour qu'elle soit testable :\n\n    int nombres_parfaits(int n, int resultats[]);\n\nElle place dans resultats[] tous les nombres parfaits\ninferieurs ou egaux a n, dans l'ordre croissant, et retourne\ncombien elle en a trouve.\n\nUn nombre est parfait si la somme de ses diviseurs stricts\nvaut le nombre lui-meme : 6 = 1 + 2 + 3.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

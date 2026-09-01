@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-23",
+  "available_from": "2026-10-23",
   "label": "TP7 : ex.2 nb_aleatoire",
   "statement": "Ecrivez la fonction :\n\n    int nb_aleatoire(int min, int max);\n\nElle retourne un entier tire au hasard dans l'intervalle\n[min, max], BORNES COMPRISES.\n\nLe tirage etant aleatoire, le test verifie les PROPRIETES :\nmille appels restent tous dans l'intervalle, et les deux\nbornes finissent par sortir.",
   "files": [

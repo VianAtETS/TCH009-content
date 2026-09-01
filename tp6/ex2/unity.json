@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-10-16",
+  "available_from": "2026-10-16",
   "label": "TP6 : ex.2 jour_mois et est_date_valide",
   "statement": "Ajoutez au module calendrier deux fonctions.\n\n    int jour_mois(int mois, int annee);\n        Nombre de jours du mois donne, en tenant compte des annees\n        bissextiles. Retourne ERREUR si le mois n'est pas dans [1, 12].\n\n    int est_date_valide(int jour, int mois, int annee);\n        Valeur vraie si la date existe, fausse sinon.\n\nLe module garde est_bissextile de l'exercice 1 : declare les trois\nprototypes dans calendrier.h et definis-les dans calendrier.c.",
   "files": [

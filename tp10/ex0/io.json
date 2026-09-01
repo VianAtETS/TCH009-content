@@ -1,5 +1,5 @@
 {
-  "available_from": "2025-11-13",
+  "available_from": "2026-11-13",
   "label": "TP10 : ex.0 saluer une personne",
   "statement": "Le programme saisit TROIS lignes, dans cet ordre :\n\n    1. la salutation : `M.`, `Mme`, ou `aucune`\n    2. le prenom\n    3. le nom, qui peut contenir des espaces\n\nIl affiche ensuite exactement :\n\n    Bonjour <salutation> <prenom> <nom>.\n\navec une seule espace entre les elements. Quand la\nsalutation est `aucune`, elle est simplement omise :\n`Bonjour Alex Martin.`\n\nLe nom pouvant contenir des espaces, scanf(\"%s\") ne\nsuffit pas : utilise fgets.",
   "cases": [
