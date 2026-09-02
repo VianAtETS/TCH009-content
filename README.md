@@ -317,7 +317,7 @@ liste ; son absence désactive la vérification.
 
 ## Contenu actuel
 
-**72 exercices, tous prouves** : chacun a un corrige de reference dans
+**73 exercices publiables** : chacun a un corrigé de référence dans
 `solutions/` qui passe son propre test dans le vrai juge.
 
 | Entree | Mode | Exercices | Source |
@@ -333,6 +333,7 @@ liste ; son absence désactive la vérification.
 | `tp9/ex1` a `ex7` | unity | 7 | labo 9, matrices |
 | `tp10/ex0` a `ex6` | io + unity | 7 | labo 10, module `strutils` |
 | `devoir/*` | unity | 6 | devoir AnalyseurGPS, module `matrac_lib` |
+| `bonus/bonus-1` | io | 1 | défi rapide, puissance d'un treuil (niveau TP2) |
 
 ### Ce qui n'est PAS publie, et pourquoi
 
