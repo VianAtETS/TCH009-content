@@ -78,6 +78,32 @@ un chemin.
 `files` absent = un seul fichier `submission.c` : la forme des laboratoires 2 à
 4, un programme complet dans un seul fichier.
 
+## `learning` : objectifs pédagogiques du catalogue
+
+Chaque configuration publiable porte aussi un bloc `learning`, consommé par
+ctester pour annoncer clairement ce que l'exercice fait pratiquer. Il est une
+projection publique à liste blanche : ne pas y placer de note d'auteur, de
+solution, de seed ou de valeur attendue.
+
+```json
+"learning": {
+  "skills": ["variables", "arithmetic-operators"],
+  "context": "electrical",
+  "difficulty": "foundation"
+}
+```
+
+Les compétences sont des identifiants stables; elles peuvent être multiples,
+mais les quatre plus centrales suffisent. Les contextes autorisés sont
+`mechanical`, `electrical`, `automated-production`, `aerospace`, `logistics`,
+`computing` et `general-engineering`; les difficultés sont `intro`,
+`foundation`, `intermediate` et `advanced`. Le contexte explique l'utilité du
+problème, il ne doit jamais rendre une variante plus difficile sur le plan du C.
+
+Les corrigés de `solutions/` n'ont pas leur propre bloc : cette configuration
+est attachée à l'exercice du juge, qui est l'unique source de vérité publiée.
+Le corrigé continue seulement à prouver que cet exercice est correctement testé.
+
 ## `statement` : la consigne affichée à l'étudiant
 
 `io.json` et `unity.json` acceptent une clé `statement`, du texte brut affiché

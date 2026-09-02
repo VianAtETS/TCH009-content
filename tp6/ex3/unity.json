@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-16",
+  "learning": {"skills": ["functions", "return-values", "conditions", "boolean-logic"], "context": "general-engineering", "difficulty": "intermediate"},
   "label": "TP6 : ex.3 comparer_dates",
   "statement": "Ajoutez au module calendrier la fonction :\n\n    int comparer_dates(int jour1, int mois1, int annee1,\n                       int jour2, int mois2, int annee2);\n\n        0        si les deux dates sont identiques\n        > 0      si la 1re date est posterieure a la 2e\n        < 0      si la 1re date est anterieure a la 2e\n        ERREUR   si l'une des deux dates n'est pas valide\n\nSeul le SIGNE est verifie, pas la valeur exacte.\nLe module conserve les fonctions des exercices 1 et 2.",
   "files": [

@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-09",
+  "learning": {"skills": ["functions", "return-values", "while", "arithmetic-operators"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP5 : ex.6 somme_chiffres",
   "statement": "Ecrivez la fonction :\n\n    int somme_chiffres(int nombre);\n\nElle retourne la somme des chiffres de `nombre`.\nsomme_chiffres(15670) vaut 19.\n\nL'enonce demande de la construire A PARTIR des fonctions des\nexercices 4 et 5, dont voici les signatures :\n\n    int nb_chiffres(int nombre);\n    int chiffre_a_position(int nombre, int position);\n\nDeclare les trois dans fonctions.h.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

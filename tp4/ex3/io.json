@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-02",
+  "learning": {"skills": ["for", "conditions", "arithmetic-operators"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP4 : ex.3 probabilite d'obtenir 7 avec deux des",
   "statement": "Estime, par simulation, la probabilite que la somme de deux\ndes a six faces vaille 7.\n\nAffiche la probabilite sous forme d'un nombre entre 0 et 1,\navec AU MOINS TROIS DECIMALES. La valeur theorique est\n6/36, soit environ 0,1667.",
   "tolerance": 0.05,

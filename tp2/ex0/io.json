@@ -1,5 +1,6 @@
 {
   "available_from": "2026-09-18",
+  "learning": {"skills": ["variables", "types", "arithmetic-operators", "scanf"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP2 : ex.0 préambule : calcul d'un âge",
   "statement": "Programme du préambule.\n\nSaisit DANS CET ORDRE :\n\n\t1. l'année actuelle\n\t2. l'année de naissance de l'usager\n\nPuis affiche l'âge, c'est-à-dire la difference des deux.",
   "note": "Programme du préambule : saisit l'année actuelle puis l'année de naissance, affiche l'âge.",

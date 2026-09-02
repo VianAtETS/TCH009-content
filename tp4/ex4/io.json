@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-02",
+  "learning": {"skills": ["for", "arithmetic-operators", "variables"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP4 : ex.4 produit des entiers d'un intervalle",
   "statement": "Saisit DEUX entiers m et n, DANS CET ORDRE, puis affiche le\nproduit de tous les entiers de l'intervalle [m, n].\n\nExemple : 3 et 6 donnent 360, soit 3 x 4 x 5 x 6.",
   "cases": [

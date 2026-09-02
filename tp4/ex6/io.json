@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-02",
+  "learning": {"skills": ["while", "arithmetic-operators", "variables"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP4 : ex.6 nombre de chiffres",
   "statement": "Saisit un entier positif, puis affiche combien de chiffres\nil comporte.\n\nExemple : 15670 comporte 5 chiffres.",
   "cases": [

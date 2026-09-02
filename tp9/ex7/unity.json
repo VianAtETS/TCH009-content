@@ -1,5 +1,6 @@
 {
   "available_from": "2026-11-06",
+  "learning": {"skills": ["arrays-2d", "functions", "for", "arithmetic-operators"], "context": "aerospace", "difficulty": "advanced"},
   "label": "TP9 : ex.7 distance minimale entre des points",
   "statement": "Ecrivez la fonction :\n\n    int distance_minimale(int points[][2], int nb_points);\n\nChaque point est une ligne du tableau : points[i][0] est son\nabscisse, points[i][1] son ordonnee. La fonction retourne la\nplus petite distance euclidienne entre deux points distincts\ndu tableau.\n\n    d = racine((x1-x2)^2 + (y1-y2)^2)\n\nLe type de retour est int, ce qui est une bizarrerie de\nl'enonce. Les jeux d'essai sont construits pour que la\ndistance minimale tombe sur un ENTIER EXACT : arrondi ou\ntroncature donnent alors le meme resultat.",
   "files": [

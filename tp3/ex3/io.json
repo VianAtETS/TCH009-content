@@ -1,5 +1,6 @@
 {
   "available_from": "2026-09-25",
+  "learning": {"skills": ["conditions", "arithmetic-operators", "variables"], "context": "mechanical", "difficulty": "foundation"},
   "label": "TP3 : ex.3 nombre de Reynolds",
   "statement": "Saisit DANS CET ORDRE la vitesse V, la dimension L et la viscosite v, puis affiche la nature de l'écoulement.\n\n    R = V * L / v\n    R < 2000  -> laminaire\n    R > 4000  -> turbulent\n    sinon     -> transitoire.",
   "cases": [

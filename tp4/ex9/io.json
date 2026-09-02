@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-02",
+  "learning": {"skills": ["for", "conditions", "arrays-1d"], "context": "general-engineering", "difficulty": "intermediate"},
   "label": "TP4 : ex.9 probabilites de toutes les sommes de deux des",
   "statement": "Reprends l'exercice 3 et estime, par simulation, la\nprobabilite de CHACUNE des sommes possibles de deux des.\n\nAffiche les onze probabilites DANS L'ORDRE des sommes, de 2\na 12, chacune avec AU MOINS TROIS DECIMALES.",
   "tolerance": 0.15,

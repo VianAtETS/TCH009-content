@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-09",
+  "learning": {"skills": ["functions", "parameters", "return-values", "libraries"], "context": "general-engineering", "difficulty": "intermediate"},
   "label": "TP5 : ex.2 log_b",
   "statement": "Ecrivez la fonction :\n\n    double log_b(double n, double b);\n\nElle retourne le logarithme de n dans la base b :\n\n    log_b(n) = log(n) / log(b)\n\nmath.h fournit log(), le logarithme neperien.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

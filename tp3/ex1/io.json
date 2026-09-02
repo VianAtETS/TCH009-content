@@ -1,5 +1,6 @@
 {
   "available_from": "2026-09-25",
+  "learning": {"skills": ["conditions", "variables", "scanf"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP3 : ex.1 le plus petit de deux entiers",
   "statement": "Saisit DEUX entiers, puis affiche le plus petit des deux.",
   "cases": [

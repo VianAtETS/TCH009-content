@@ -1,5 +1,6 @@
 {
   "available_from": "2026-09-25",
+  "learning": {"skills": ["conditions", "arithmetic-operators", "types"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP3 : ex.5 égalite à trois décimales près",
   "statement": "Saisit deux nombres réels, puis affiche s'ils sont égaux à trois décimales près.",
   "cases": [

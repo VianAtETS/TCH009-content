@@ -1,5 +1,6 @@
 {
   "available_from": "2026-09-11",
+  "learning": {"skills": ["number-systems", "binary-hexadecimal"], "context": "computing", "difficulty": "intro"},
   "label": "TP1 : encodage binaire, hexadécimal et entiers signés",
   "questions": [
     {"id": "e1-23",  "group": "Exercice 1 : décimal vers binaire (8 bits)", "label": "23",  "type": "bin8", "answer": "00010111"},

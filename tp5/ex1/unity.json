@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-09",
+  "learning": {"skills": ["functions", "parameters", "return-values", "arithmetic-operators"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP5 : ex.1 celcius_to_fahrenheit",
   "statement": "Ecrivez la fonction :\n\n    double celcius_to_fahrenheit(double celcius);\n\n    F = 1.8 * C + 32\n\n(Le nom est celui de l'enonce, orthographe comprise.)",
   "files": [

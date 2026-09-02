@@ -1,5 +1,6 @@
 {
   "available_from": "2026-11-06",
+  "learning": {"skills": ["arrays-2d", "functions", "for", "arrays-1d"], "context": "general-engineering", "difficulty": "intermediate"},
   "label": "TP9 : ex.6 transposee d'une matrice",
   "statement": "Ecrivez la fonction :\n\n    void calculer_transposee(double mat[][TAILLE_MAX],\n                             double transposee[][TAILLE_MAX],\n                             int nb_lignes, int nb_colonnes);\n\nLa transposee echange lignes et colonnes : la case [i][j] de\nla matrice devient la case [j][i] de la transposee.\n\nnb_lignes et nb_colonnes decrivent la matrice D'ORIGINE.\n\nTAILLE_MAX vaut 100 et se declare dans fonctions.h : c'est elle\nqui fixe le nombre de colonnes dans le prototype, et sans elle le\nfichier de test ne compile pas.",
   "files": [

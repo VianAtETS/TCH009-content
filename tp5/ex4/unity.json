@@ -1,5 +1,6 @@
 {
   "available_from": "2026-10-09",
+  "learning": {"skills": ["functions", "return-values", "while", "arithmetic-operators"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP5 : ex.4 nb_chiffres",
   "statement": "Ecrivez la fonction :\n\n    int nb_chiffres(int nombre);\n\nElle retourne le nombre de chiffres de `nombre`.\nnb_chiffres(15670) vaut 5, et nb_chiffres(0) vaut 1.\n\nL'enonce ne donne pas de prototype pour cette fonction : celui\nci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas\nl'appeler.",
   "files": [

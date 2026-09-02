@@ -1,5 +1,6 @@
 {
   "available_from": "2026-11-20",
+  "learning": {"skills": ["functions", "arrays-1d", "for", "arithmetic-operators"], "context": "aerospace", "difficulty": "advanced"},
   "label": "Devoir : distance_totale",
   "statement": "Ecrivez la fonction :\n\n    double distance_totale(double tab_latitudes[],\n                           double tab_longitudes[],\n                           double tab_altitudes[],\n                           int taille, int debut, int fin);\n\nElle somme la longueur des segments entre les indices debut\net fin, en suivant la trace. Retourne 0 si un des deux\nindices est invalide (< 0 ou >= taille).\n\nDistance entre deux points, par trigonometrie spherique :\n\n    d = R * 2 * asin(sqrt( sin2((phiA-phiB)/2)\n        + cos(phiA)*cos(phiB)*sin2((lambdaA-lambdaB)/2) ))\n\npuis Pythagore avec l'ecart d'altitude.\n\nLes constantes PI (3.14159) et RAYON_TERRE (6366 km) sont celles de\nmatrac_lib.h : utilise-les, pas M_PI.\n\nUNITES, et elles sont imposees ici parce que l'enonce ne tranche pas :\n  - distance_totale retourne des KILOMETRES ;\n  - les altitudes sont en METRES ;\n  - dans le theoreme de Pythagore, convertis donc l'ecart d'altitude\n    en kilometres (division par 1000) avant de l'ajouter.\n",
   "files": [
