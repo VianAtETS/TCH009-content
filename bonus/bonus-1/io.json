@@ -1,15 +1,35 @@
 {
   "label": "Bonus : Puissance d'un treuil",
   "learning": {
-    "skills": ["variables", "types", "arithmetic-operators", "scanf"],
+    "skills": [
+      "variables",
+      "types",
+      "arithmetic-operators",
+      "scanf"
+    ],
     "context": "mechanical",
     "difficulty": "foundation"
   },
-  "statement": "Une charge tirée par un treuil subit une force F (newtons) et avance a une vitesse v (metres par seconde).\n\nSaisis F puis v, chacun sur sa propre ligne. Affiche ensuite la puissance mecanique P en watts :\n\n\tP = F * v\n\nExemple : pour F = 250 et v = 1.2, affiche 300.\n\nTu peux afficher un texte autour du resultat; le nombre doit etre correct.",
-  "note": "Mini-defi de niveau TP2 : lecture de deux reels et produit. Aucun available_from : il est toujours disponible.",
+  "statement": "Une charge tirée par un treuil subit une force (newtons) et avance à une vitesse (mètres par seconde).\n\nCalcule la puissance mécanique en Watts.\n\n\tP = F * v.",
+  "note": "Mini-défi de niveau TP2 : lecture de deux réels et produit. Aucun available_from : il est toujours disponible.",
   "cases": [
-    {"stdin": "250\n1.2\n", "expect": [300]},
-    {"stdin": "800\n0.75\n", "expect": [600]},
-    {"stdin": "125.5\n2.4\n", "expect": [301.2]}
+    {
+      "stdin": "250\n1.2\n",
+      "expect": [
+        300
+      ]
+    },
+    {
+      "stdin": "800\n0.75\n",
+      "expect": [
+        600
+      ]
+    },
+    {
+      "stdin": "125.5\n2.4\n",
+      "expect": [
+        301.2
+      ]
+    }
   ]
 }
