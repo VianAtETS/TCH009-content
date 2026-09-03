@@ -1,5 +1,4 @@
 {
-  "available_from": "2026-09-18",
   "learning": {"skills": ["variables", "types", "arithmetic-operators", "scanf"], "context": "general-engineering", "difficulty": "foundation"},
   "label": "TP2 : ex.6 équipes et étudiants en surplus",
   "statement": "Saisit DANS CET ORDRE un nombre d'etudiants puis une taille d'equipe.\n\nAffiche ENSUITE, DANS CET ORDRE :\n\n\t1. le nombre d'equipes completes que l'on peut former\n\t2. le nombre d'etudiants en surplus\n\nLes deux valeurs doivent apparaitre.",
