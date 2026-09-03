@@ -1,6 +1,15 @@
 {
-  "available_from": "2026-11-20",
-  "learning": {"skills": ["functions", "parameters", "return-values", "arithmetic-operators"], "context": "aerospace", "difficulty": "intermediate"},
+  "available_from": "2026-10-16",
+  "learning": {
+    "skills": [
+      "functions",
+      "parameters",
+      "return-values",
+      "arithmetic-operators"
+    ],
+    "context": "aerospace",
+    "difficulty": "intermediate"
+  },
   "label": "Devoir : convertir_en_radian",
   "statement": "Ecrivez la fonction :\n\n    double convertir_en_radian(double angle);\n\nElle convertit un angle donne en DEGRES vers des RADIANS.\n\nUtilise la constante PI de matrac_lib.h (3.14159), pas M_PI.",
   "files": [

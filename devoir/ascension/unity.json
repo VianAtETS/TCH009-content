@@ -1,6 +1,15 @@
 {
-  "available_from": "2026-11-20",
-  "learning": {"skills": ["functions", "arrays-1d", "for", "arithmetic-operators"], "context": "aerospace", "difficulty": "advanced"},
+  "available_from": "2026-10-16",
+  "learning": {
+    "skills": [
+      "functions",
+      "arrays-1d",
+      "for",
+      "arithmetic-operators"
+    ],
+    "context": "aerospace",
+    "difficulty": "advanced"
+  },
   "label": "Devoir : ascension",
   "statement": "Ecrivez la fonction :\n\n    double ascension(double tab_altitudes[], int taille);\n\nElle retourne le total des MONTEES le long de la trace, en\nmetres : la somme des gains d'altitude de chaque segment.\nLes segments en descente sont ignores.\n\nRetourne 0 si taille <= 0.",
   "files": [

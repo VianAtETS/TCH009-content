@@ -1,6 +1,15 @@
 {
-  "available_from": "2026-11-20",
-  "learning": {"skills": ["functions", "arrays-1d", "for", "arithmetic-operators"], "context": "aerospace", "difficulty": "advanced"},
+  "available_from": "2026-10-16",
+  "learning": {
+    "skills": [
+      "functions",
+      "arrays-1d",
+      "for",
+      "arithmetic-operators"
+    ],
+    "context": "aerospace",
+    "difficulty": "advanced"
+  },
   "label": "Devoir : pente_maximale",
   "statement": "Ecrivez la fonction :\n\n    double pente_maximale(double tab_latitudes[],\n                          double tab_longitudes[],\n                          double tab_altitudes[],\n                          int taille, int taille_fenetre);\n\nLa pente au point i est calculee par moyenne mobile, sur\ntaille_fenetre segments DE CHAQUE COTE du point :\n\n    dh = altitude[i + fenetre] - altitude[i - fenetre]\n    dd = distance_totale(..., i - fenetre, i + fenetre)\n    pente(i) = dh / dd * 100      (en POURCENTAGE)\n\nLa fonction retourne la plus grande pente rencontree.\nLes points trop pres des bords n'ont pas de pente definie.\n\n    retourne 0 si taille_fenetre <= 0 ;\n    retourne 0 s'il n'y a pas assez de points ;\n    pente nulle si la distance entre les deux points est\n    nulle, pour eviter une division par zero.\n\nUNITES : distance_totale rend des KILOMETRES et les\naltitudes sont en METRES. Convertis donc la distance en\nmetres (x 1000) avant le rapport, sinon le pourcentage n'en\nest pas un.\n\nLes constantes PI (3.14159) et RAYON_TERRE (6366 km) sont celles de\nmatrac_lib.h : utilise-les, pas M_PI.\n\nUNITES, et elles sont imposees ici parce que l'enonce ne tranche pas :\n  - distance_totale retourne des KILOMETRES ;\n  - les altitudes sont en METRES ;\n  - dans le theoreme de Pythagore, convertis donc l'ecart d'altitude\n    en kilometres (division par 1000) avant de l'ajouter.\n",
   "files": [

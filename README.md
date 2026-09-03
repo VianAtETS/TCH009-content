@@ -301,7 +301,7 @@ A2026, un TP par semaine a partir du jeudi 11 septembre :
 | `tp3` | 2026-09-25 | | `tp8` | 2026-10-30 |
 | `tp4` | 2026-10-02 | | `tp9` | 2026-11-06 |
 | `tp5` | 2026-10-09 | | `tp10` | 2026-11-13 |
-| | | | `devoir` | 2026-11-20 |
+| | | | `devoir` | 2026-10-16 |
 
 Decaler un TP = editer ses fichiers de configuration, pousser, republier.
 
