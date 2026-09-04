@@ -1,5 +1,6 @@
 {
   "label": "Bonus : Puissance d'un treuil",
+  "related_tp": "tp2",
   "learning": {
     "skills": [
       "variables",
