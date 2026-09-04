@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "devoir",
+  "title": "Devoir",
+  "items": [
+    "devoir-ascension",
+    "devoir-convertir",
+    "devoir-distance",
+    "devoir-maximum",
+    "devoir-minimum",
+    "devoir-pente"
+  ],
+  "release": {
+    "state": "available"
+  }
+}

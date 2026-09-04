@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "skills": [
+    "arithmetic-operators",
+    "arrays-1d",
+    "arrays-2d",
+    "binary-hexadecimal",
+    "boolean-logic",
+    "conditions",
+    "do-while",
+    "for",
+    "functions",
+    "libraries",
+    "number-systems",
+    "parameters",
+    "pointers",
+    "printf",
+    "return-values",
+    "scanf",
+    "strings",
+    "switch",
+    "types",
+    "variables",
+    "while"
+  ]
+}

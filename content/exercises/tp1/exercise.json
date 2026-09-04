@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tp1",
+  "title": "TP1 : encodage binaire, hexadécimal et entiers signés",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

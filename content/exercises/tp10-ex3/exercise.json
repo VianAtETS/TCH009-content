@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp10-ex3",
+  "title": "TP10 : ex.3 str_comparer",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-13T00:00:00-04:00"
+  },
+  "skills": [
+    "strings",
+    "pointers",
+    "functions",
+    "conditions"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ]
+}

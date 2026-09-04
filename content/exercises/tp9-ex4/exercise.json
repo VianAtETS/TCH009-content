@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex4",
+  "title": "TP9 : ex.4 addition de deux matrices",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T00:00:00-04:00"
+  },
+  "skills": [
+    "arrays-2d",
+    "functions",
+    "for",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

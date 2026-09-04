@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "devoir-maximum",
+  "title": "Devoir : maximum_tableau",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "arrays-1d",
+    "pointers",
+    "conditions"
+  ],
+  "difficulty": "advanced",
+  "contexts": [
+    "aerospace"
+  ]
+}

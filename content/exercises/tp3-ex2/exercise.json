@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp3-ex2",
+  "title": "TP3 : ex.2 le plus grand de deux entiers",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-25T00:00:00-04:00"
+  },
+  "skills": [
+    "conditions",
+    "variables",
+    "scanf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ]
+}

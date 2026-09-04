@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp2-ex4",
+  "title": "TP2 : ex.4 aire d'un cercle",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators",
+    "libraries"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "mechanical"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp7-ex7",
+  "title": "TP7 : ex.7 renverser_tableau",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "arrays-1d",
+    "for",
+    "return-values"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

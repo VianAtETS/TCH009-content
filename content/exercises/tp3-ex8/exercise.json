@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp3-ex8",
+  "title": "TP3 : ex.8 jour de la semaine d'une date (Mike Keith)",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-25T00:00:00-04:00"
+  },
+  "skills": [
+    "conditions",
+    "arithmetic-operators",
+    "variables"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

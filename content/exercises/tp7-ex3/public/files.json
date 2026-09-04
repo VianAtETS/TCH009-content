@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "name": "tableaux.h",
+      "template": "#ifndef TABLEAUX_H\n#define TABLEAUX_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* TABLEAUX_H */\n"
+    },
+    {
+      "name": "tableaux.c",
+      "template": "#include \"tableaux.h\"\n#include <stdlib.h>\n\n"
+    }
+  ]
+}

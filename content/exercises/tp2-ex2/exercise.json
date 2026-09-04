@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp2-ex2",
+  "title": "TP2 : ex.2 Watt vers calories par seconde",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators",
+    "printf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "electrical"
+  ]
+}

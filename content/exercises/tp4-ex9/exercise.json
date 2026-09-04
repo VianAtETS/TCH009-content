@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp4-ex9",
+  "title": "TP4 : ex.9 probabilites de toutes les sommes de deux des",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-02T00:00:00-04:00"
+  },
+  "skills": [
+    "for",
+    "conditions",
+    "arrays-1d"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

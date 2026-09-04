@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "name": "strutils.h",
+      "template": "#ifndef STRUTILS_H\n#define STRUTILS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* STRUTILS_H */\n"
+    },
+    {
+      "name": "strutils.c",
+      "template": "#include \"strutils.h\"\n\n"
+    }
+  ]
+}

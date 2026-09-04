@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "stdin": "0\n",
+      "contains": "dimanche",
+      "absent": [
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "1\n",
+      "contains": "lundi",
+      "absent": [
+        "dimanche",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "2\n",
+      "contains": "mardi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "3\n",
+      "contains": "mercredi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "4\n",
+      "contains": "jeudi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "5\n",
+      "contains": "vendredi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "samedi"
+      ]
+    },
+    {
+      "stdin": "6\n",
+      "contains": "samedi",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi"
+      ]
+    },
+    {
+      "stdin": "255\n",
+      "contains": " ",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    }
+  ]
+}

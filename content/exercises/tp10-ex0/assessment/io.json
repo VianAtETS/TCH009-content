@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "stdin": "M.\nAlex\nMartin\n",
+      "contains": "M. Alex Martin"
+    },
+    {
+      "stdin": "Mme\nJulie\nTremblay\n",
+      "contains": "Mme Julie Tremblay"
+    },
+    {
+      "stdin": "aucune\nAlex\nMartin\n",
+      "contains": "Bonjour Alex Martin",
+      "absent": [
+        "aucune"
+      ]
+    },
+    {
+      "stdin": "M.\nJohanie\nDufour Duquette St Germain\n",
+      "contains": "Johanie Dufour Duquette St Germain"
+    }
+  ]
+}

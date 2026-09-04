@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "tp10",
+  "title": "TP 10",
+  "items": [
+    "tp10-ex0",
+    "tp10-ex1",
+    "tp10-ex2",
+    "tp10-ex3",
+    "tp10-ex4",
+    "tp10-ex5",
+    "tp10-ex6"
+  ],
+  "release": {
+    "state": "available"
+  }
+}

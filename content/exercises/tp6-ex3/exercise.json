@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp6-ex3",
+  "title": "TP6 : ex.3 comparer_dates",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "return-values",
+    "conditions",
+    "boolean-logic"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

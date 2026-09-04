@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "devoir-convertir",
+  "title": "Devoir : convertir_en_radian",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "aerospace"
+  ]
+}

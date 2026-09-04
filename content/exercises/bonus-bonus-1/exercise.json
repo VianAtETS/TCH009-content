@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "bonus-bonus-1",
+  "title": "Bonus : Puissance d'un treuil",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators",
+    "scanf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "mechanical"
+  ]
+}

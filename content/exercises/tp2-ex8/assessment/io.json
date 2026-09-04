@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "stdin": "1\n0.001\n0.000001\n",
+      "contains": "laminaire",
+      "absent": [
+        "turbulent",
+        "transitoire"
+      ]
+    },
+    {
+      "stdin": "10\n1\n0.000001\n",
+      "contains": "turbulent",
+      "absent": [
+        "laminaire",
+        "transitoire"
+      ]
+    },
+    {
+      "stdin": "3\n0.001\n0.000001\n",
+      "contains": "transitoire",
+      "absent": [
+        "laminaire",
+        "turbulent"
+      ]
+    }
+  ]
+}

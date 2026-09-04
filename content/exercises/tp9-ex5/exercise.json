@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex5",
+  "title": "TP9 : ex.5 egalite de deux matrices",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T00:00:00-04:00"
+  },
+  "skills": [
+    "arrays-2d",
+    "functions",
+    "for",
+    "conditions"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

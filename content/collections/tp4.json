@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp4",
+  "title": "TP 4",
+  "items": [
+    "tp4-ex1",
+    "tp4-ex2",
+    "tp4-ex3",
+    "tp4-ex4",
+    "tp4-ex5",
+    "tp4-ex6",
+    "tp4-ex7",
+    "tp4-ex8",
+    "tp4-ex9",
+    "tp4-ex10"
+  ],
+  "release": {
+    "state": "available"
+  }
+}

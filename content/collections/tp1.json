@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "tp1",
+  "title": "TP 1",
+  "items": [
+    "tp1"
+  ],
+  "release": {
+    "state": "available"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp8-ex4",
+  "title": "TP8 : ex.4 permuter",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-30T00:00:00-04:00"
+  },
+  "skills": [
+    "pointers",
+    "functions",
+    "parameters"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ]
+}
