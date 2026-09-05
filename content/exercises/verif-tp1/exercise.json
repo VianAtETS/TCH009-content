@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "verif-tp1",
-  "title": "Vérification : lire un octet",
+  "title": "Lire un octet",
   "summary": "Vérifie que tu sais te servir des conversions du TP 1, pas seulement les refaire.",
   "verification": true,
   "release": {
