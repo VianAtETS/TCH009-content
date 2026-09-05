@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "verif-tp2",
+  "title": "Vérification : prédire ce qu'un programme affiche",
+  "summary": "Lis quatre programmes et dis ce qu'ils affichent, sans les compiler.",
+  "verification": true,
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators",
+    "printf",
+    "scanf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

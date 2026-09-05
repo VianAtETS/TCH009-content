@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "verif-tp2-debogage",
+  "title": "Vérification : corriger un programme qui ment",
+  "summary": "Un programme qui compile, s'exécute, et donne la mauvaise réponse. Trouve pourquoi.",
+  "verification": true,
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ]
+}

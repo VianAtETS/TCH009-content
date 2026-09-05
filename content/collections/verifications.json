@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "verifications",
+  "title": "Vérifications",
+  "description": "Des activités distinctes de la pratique : elles ne rapportent aucun XP et ne sont pas une note. Ce sont elles, et elles seules, qui font bouger la maîtrise vérifiée de « Mes progrès ».",
+  "items": [
+    "verif-tp1",
+    "verif-tp2",
+    "verif-tp2-debogage"
+  ],
+  "release": {
+    "state": "available"
+  }
+}

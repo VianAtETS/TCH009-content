@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "id": "etat-nonsigne",
+      "group": "Le registre ETAT (11010010)",
+      "label": "sa valeur si l'octet n'est PAS signé",
+      "type": "int",
+      "answer": "210"
+    },
+    {
+      "id": "etat-signe",
+      "group": "Le registre ETAT (11010010)",
+      "label": "sa valeur si l'octet EST signé (complément à deux, 8 bits)",
+      "type": "int",
+      "answer": "-46"
+    },
+    {
+      "id": "etat-hex",
+      "group": "Le registre ETAT (11010010)",
+      "label": "son écriture hexadécimale, sur 2 chiffres",
+      "type": "hex8",
+      "answer": "D2"
+    },
+    {
+      "id": "seuil-dec",
+      "group": "Le registre SEUIL (0x2F)",
+      "label": "sa valeur en décimal",
+      "type": "int",
+      "answer": "47"
+    },
+    {
+      "id": "seuil-bin",
+      "group": "Le registre SEUIL (0x2F)",
+      "label": "son écriture binaire, sur 8 bits",
+      "type": "bin8",
+      "answer": "00101111"
+    },
+    {
+      "id": "borne-haute",
+      "group": "Ce qu'un octet peut contenir",
+      "label": "la plus GRANDE valeur qu'un octet non signé peut contenir",
+      "type": "int",
+      "answer": "255"
+    },
+    {
+      "id": "borne-basse",
+      "group": "Ce qu'un octet peut contenir",
+      "label": "la plus PETITE valeur qu'un octet signé peut contenir",
+      "type": "int",
+      "answer": "-128"
+    }
+  ]
+}

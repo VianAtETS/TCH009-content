@@ -1,0 +1,46 @@
+{
+  "questions": [
+    {
+      "id": "a-1",
+      "group": "Programme A",
+      "label": "la 1re ligne affichée",
+      "type": "int",
+      "answer": "3"
+    },
+    {
+      "id": "a-2",
+      "group": "Programme A",
+      "label": "la 2e ligne affichée",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "a-3",
+      "group": "Programme A",
+      "label": "la 3e ligne affichée",
+      "type": "int",
+      "answer": "35"
+    },
+    {
+      "id": "b-1",
+      "group": "Programme B",
+      "label": "la ligne affichée",
+      "type": "int",
+      "answer": "200"
+    },
+    {
+      "id": "c-1",
+      "group": "Programme C (entrée « 3 8 »)",
+      "label": "la ligne affichée",
+      "type": "int",
+      "answer": "-5"
+    },
+    {
+      "id": "d-1",
+      "group": "Programme D",
+      "label": "la ligne affichée",
+      "type": "int",
+      "answer": "66"
+    }
+  ]
+}
