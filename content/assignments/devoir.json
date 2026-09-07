@@ -5,7 +5,8 @@
   "description": "Six fonctions d'analyse, puis le programme qui les utilise. En équipe de 3 ou 4, une seule remise pour l'équipe. Le plagiat par un membre vaut zéro pour toute l'équipe.",
   "team": {
     "min": 3,
-    "max": 4
+    "max": 4,
+    "count": 12
   },
   "deadline": "2026-12-05T23:59:00-05:00",
   "items": [
