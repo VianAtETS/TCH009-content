@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "devoir",
+  "title": "Devoir — Analyseur de trace GPS",
+  "description": "Six fonctions d'analyse, puis le programme qui les utilise. En équipe de 3 ou 4, une seule remise pour l'équipe. Le plagiat par un membre vaut zéro pour toute l'équipe.",
+  "team": {
+    "min": 3,
+    "max": 4
+  },
+  "deadline": "2026-12-05T23:59:00-05:00",
+  "items": [
+    "devoir-convertir",
+    "devoir-distance",
+    "devoir-ascension",
+    "devoir-maximum",
+    "devoir-minimum",
+    "devoir-pente",
+    "devoir-programme"
+  ],
+  "handin": {
+    "root": "Devoir-TCH009",
+    "files": [
+      {
+        "name": "main.c",
+        "exercise_id": "devoir-programme",
+        "file": "main.c"
+      },
+      {
+        "name": "matrac_lib.c",
+        "exercise_id": "devoir-programme",
+        "file": "matrac_lib.c"
+      }
+    ]
+  },
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T00:00:00-04:00"
+  }
+}

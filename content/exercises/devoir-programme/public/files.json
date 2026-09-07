@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "name": "matrac_lib.h",
+      "template": "#ifndef MATRAC_LIB_H\n#define MATRAC_LIB_H\n\n/* Auteur: David Marche -- NE PAS MODIFIER CE FICHIER. */\n\n#define PI  3.14159\n#define RAYON_TERRE 6366     /* rayon de la Terre, en km */\n\nint    lire_donnees_gps(char nom_fichier[], double tab_latitudes[],\n                        double tab_longitudes[], double tab_altitudes[],\n                        int taille_max);\ndouble convertir_en_radian(double angle);\ndouble distance_totale(double tab_latitudes[], double tab_longitudes[],\n                       double tab_altitudes[], int taille, int debut, int fin);\ndouble ascension_totale(double tab_altitudes[], int taille, int debut, int fin);\ndouble altitude_maximum(double tab_altitudes[], int taille, int debut, int fin);\ndouble altitude_minimum(double tab_altitudes[], int taille, int debut, int fin);\ndouble pente_maximum(double tab_latitudes[], double tab_longitudes[],\n                     double tab_altitudes[], int taille, int debut, int fin);\n\n#endif /* MATRAC_LIB_H */\n"
+    },
+    {
+      "name": "matrac_lib.c",
+      "template": "#include \"matrac_lib.h\"\n#include <stdio.h>\n#include <math.h>\n\n/* Reunissez ici les six fonctions travaillees dans les exercices precedents,\n   plus lire_donnees_gps. C'est CE fichier qui part dans le ZIP de remise. */\n"
+    },
+    {
+      "name": "main.c",
+      "template": "#define _CRT_SECURE_NO_WARNINGS\n\n#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n#include <math.h>\n#include \"matrac_lib.h\"\n\n/* Les constantes de config.h, recopiees ici : CTester ne compile que les\n   fichiers declares par l'exercice. */\n#define CHARGER    1\n#define AFFICHER   2\n#define ANALYSER   3\n#define CALCULER   4\n#define QUITTER    5\n\n#define LONGUEUR_MAX_NOM_FICHIER   100\n#define NB_MAX_POINT             10000\n#define LONGUEUR_MAX_LIGNE        1000\n\n/* Le menu du projet, recopie ici pour la meme raison. Il DOIT afficher ses\n   cinq options numerotees 1 a 5, dans l'ordre. */\nint menu(void)\n{\n    int choix = 0;\n    printf(\"1. Charger une trace\n\");\n    printf(\"2. Afficher la trace\n\");\n    printf(\"3. Analyser la trace\n\");\n    printf(\"4. Calculer sur un intervalle\n\");\n    printf(\"5. Quitter\n\");\n    printf(\"Votre choix : \");\n    if (scanf(\"%d\", &choix) != 1) return QUITTER;\n    return choix;\n}\n\nint main(void)\n{\n    /* A completer : la boucle du menu, charger(), afficher(), analyser() et\n       calculer(), comme dans l'enonce du devoir. */\n    return 0;\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "devoir-programme",
+  "title": "Devoir : le programme complet",
+  "summary": "Assembler main.c et matrac_lib.c -- c'est ce qui est remis.",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "arrays-1d",
+    "while",
+    "switch",
+    "printf",
+    "scanf"
+  ],
+  "difficulty": "advanced",
+  "contexts": [
+    "aerospace"
+  ]
+}

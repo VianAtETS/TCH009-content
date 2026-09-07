@@ -8,7 +8,8 @@
     "devoir-distance",
     "devoir-maximum",
     "devoir-minimum",
-    "devoir-pente"
+    "devoir-pente",
+    "devoir-programme"
   ],
   "release": {
     "state": "available"
