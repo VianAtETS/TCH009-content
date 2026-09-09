@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "id": "tp6-ex4",
-  "title": "Ex.4 diff_dates",
+  "id": "tp5-ex4",
+  "title": "Ex.4 nb_chiffres",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
+    "available_from": "2026-10-09T00:00:00-04:00"
   },
   "skills": [
     "functions",
     "return-values",
-    "for",
-    "conditions"
+    "while",
+    "arithmetic-operators"
   ],
-  "difficulty": "advanced",
+  "difficulty": "foundation",
   "contexts": [
     "general-engineering"
   ]

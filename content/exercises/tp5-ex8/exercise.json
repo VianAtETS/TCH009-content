@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
   "id": "tp5-ex8",
-  "title": "Ex.8 arc_tan",
+  "title": "Ex.8 saisie validee entre 1 et 100",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
-    "for",
-    "arithmetic-operators"
+    "do-while",
+    "conditions",
+    "scanf"
   ],
-  "difficulty": "advanced",
+  "difficulty": "foundation",
   "contexts": [
     "general-engineering"
   ]

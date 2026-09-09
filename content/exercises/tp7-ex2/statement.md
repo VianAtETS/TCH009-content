@@ -1,10 +1,11 @@
-Ecrivez la fonction :
+Ajoutez au module calendrier deux fonctions.
 
-    int nb_aleatoire(int min, int max);
+    int jour_mois(int mois, int annee);
+        Nombre de jours du mois donne, en tenant compte des annees
+        bissextiles. Retourne ERREUR si le mois n'est pas dans [1, 12].
 
-Elle retourne un entier tire au hasard dans l'intervalle
-[min, max], BORNES COMPRISES.
+    int est_date_valide(int jour, int mois, int annee);
+        Valeur vraie si la date existe, fausse sinon.
 
-Le tirage etant aleatoire, le test verifie les PROPRIETES :
-mille appels restent tous dans l'intervalle, et les deux
-bornes finissent par sortir.
+Le module garde est_bissextile de l'exercice 1 : declare les trois
+prototypes dans calendrier.h et definis-les dans calendrier.c.

@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "tableaux.h",
-      "template": "#ifndef TABLEAUX_H\n#define TABLEAUX_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* TABLEAUX_H */\n"
+      "name": "calendrier.h",
+      "template": "#ifndef CALENDRIER_H\n#define CALENDRIER_H\n\n#define VRAI    1\n#define FAUX    0\n#define ERREUR -1\n\nint est_bissextile(int annee);\n\n/* Ajoutez ici les prototypes de jour_mois et est_date_valide. */\n\n#endif /* CALENDRIER_H */\n"
     },
     {
-      "name": "tableaux.c",
-      "template": "#include \"tableaux.h\"\n#include <stdlib.h>\n\n"
+      "name": "calendrier.c",
+      "template": "#include \"calendrier.h\"\n\n/* Le module s'enrichit a chaque exercice : garde les fonctions\n   deja ecrites et ajoute la nouvelle en dessous. */\n"
     }
   ]
 }

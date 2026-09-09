@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "id": "tp6-ex2",
-  "title": "Ex.2 jour_mois et est_date_valide",
+  "id": "tp5-ex2",
+  "title": "Ex.2 log_b",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
+    "available_from": "2026-10-09T00:00:00-04:00"
   },
   "skills": [
     "functions",
+    "parameters",
     "return-values",
-    "conditions",
     "libraries"
   ],
   "difficulty": "intermediate",

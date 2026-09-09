@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "id": "tp10-ex5",
-  "title": "Ex.5 generer_mot_de_passe",
+  "id": "tp8-ex5",
+  "title": "Ex.5 min_max_saisie",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-11-13T00:00:00-04:00"
+    "available_from": "2026-10-30T00:00:00-04:00"
   },
   "skills": [
-    "strings",
-    "arrays-1d",
+    "pointers",
     "functions",
-    "for"
+    "parameters",
+    "conditions"
   ],
   "difficulty": "intermediate",
   "contexts": [
-    "computing"
+    "general-engineering"
   ]
 }

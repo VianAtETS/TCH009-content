@@ -1,10 +1,10 @@
-Ajoutez au module calendrier la fonction :
+Ecrivez la fonction :
 
-    int diff_dates(int jour1, int mois1, int annee1,
-                   int jour2, int mois2, int annee2);
+    int nb_chiffres(int nombre);
 
-        Nombre de jours separant les deux dates, TOUJOURS POSITIF :
-        les dates peuvent arriver dans n'importe quel ordre.
-        ERREUR si l'une des deux dates n'est pas valide.
+Elle retourne le nombre de chiffres de `nombre`.
+nb_chiffres(15670) vaut 5, et nb_chiffres(0) vaut 1.
 
-Le module conserve les fonctions des exercices 1 a 3.
+L'enonce ne donne pas de prototype pour cette fonction : celui
+ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
+l'appeler.

@@ -1,20 +1,18 @@
-Ecrivez les DEUX fonctions :
+Ecrivez la fonction :
 
-    void cryptage_cesar(char *message_clair, int cle,
-                        char *message_crypte);
-    void decryptage_cesar(char *message_crypte, int cle,
-                          char *message_clair);
+    void division_entiere(int numerateur, int diviseur,
+                          int *quotient, int *reste);
 
-Le chiffrement decale chaque lettre de `cle` positions dans
-l'alphabet, en repartant au debut apres Z. Avec une cle de 5,
-`Bonjour` devient `Gtsotzw`.
+Elle fournit a l'appelant le quotient ET le reste de la
+division entiere, par l'intermediaire des deux pointeurs.
+C'est tout l'objet de l'exercice : une fonction ne peut
+retourner qu'une seule valeur, les pointeurs en fournissent
+deux.
 
-(L'enonce ecrit `Gtsotz` : il y manque une lettre, `Bonjour`
-en compte sept.)
+CAS DU DIVISEUR NUL, impose ici parce que l'enonce n'en dit
+rien : si diviseur vaut 0, mets *quotient et *reste a 0 et
+ne fais aucune division.
 
-    - la CASSE est conservee : une majuscule reste majuscule ;
-    - tout ce qui n'est pas une lettre ne bouge pas :
-      espaces, chiffres et ponctuation ( , . ; ? ! ).
-
-Chaque fonction ecrit son resultat dans la chaine de sortie,
-terminee par '\0'.
+L'enonce ne donne pas de prototype : celui ci-dessus est
+donc impose, sans quoi le test ne pourrait pas appeler ta
+fonction.

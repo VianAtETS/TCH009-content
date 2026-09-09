@@ -1,11 +1,13 @@
-Ajoutez au module calendrier deux fonctions.
+Ecrivez la fonction :
 
-    int jour_mois(int mois, int annee);
-        Nombre de jours du mois donne, en tenant compte des annees
-        bissextiles. Retourne ERREUR si le mois n'est pas dans [1, 12].
+    double log_b(double n, double b);
 
-    int est_date_valide(int jour, int mois, int annee);
-        Valeur vraie si la date existe, fausse sinon.
+Elle retourne le logarithme de n dans la base b :
 
-Le module garde est_bissextile de l'exercice 1 : declare les trois
-prototypes dans calendrier.h et definis-les dans calendrier.c.
+    log_b(n) = log(n) / log(b)
+
+math.h fournit log(), le logarithme neperien.
+
+L'enonce ne donne pas de prototype pour cette fonction : celui
+ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
+l'appeler.

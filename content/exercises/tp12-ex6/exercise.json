@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp10-ex6",
+  "title": "Ex.6 cryptage de Cesar",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-13T00:00:00-04:00"
+  },
+  "skills": [
+    "strings",
+    "functions",
+    "conditions",
+    "arithmetic-operators"
+  ],
+  "difficulty": "advanced",
+  "contexts": [
+    "computing"
+  ]
+}

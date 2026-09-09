@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "calendrier.h",
-      "template": "#ifndef CALENDRIER_H\n#define CALENDRIER_H\n\n#define VRAI    1\n#define FAUX    0\n#define ERREUR -1\n\nint est_bissextile(int annee);\nint jour_mois(int mois, int annee);\nint est_date_valide(int jour, int mois, int annee);\nint comparer_dates(int jour1, int mois1, int annee1,\n                   int jour2, int mois2, int annee2);\n\n/* Ajoutez ici le prototype de diff_dates. */\n\n#endif /* CALENDRIER_H */\n"
+      "name": "fonctions.h",
+      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* FONCTIONS_H */\n"
     },
     {
-      "name": "calendrier.c",
-      "template": "#include \"calendrier.h\"\n\n/* Le module s'enrichit a chaque exercice : garde les fonctions\n   deja ecrites et ajoute la nouvelle en dessous. */\n"
+      "name": "fonctions.c",
+      "template": "#include \"fonctions.h\"\n#include <math.h>\n\n"
     }
   ]
 }

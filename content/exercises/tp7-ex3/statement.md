@@ -1,11 +1,12 @@
-Ecrivez la fonction :
+Ajoutez au module calendrier la fonction :
 
-    void remplir_aleatoire(int tableau[], int nb_elements);
+    int comparer_dates(int jour1, int mois1, int annee1,
+                       int jour2, int mois2, int annee2);
 
-Elle remplit les nb_elements premieres cases du tableau avec
-des valeurs tirees au hasard entre 0 et 100.
+        0        si les deux dates sont identiques
+        > 0      si la 1re date est posterieure a la 2e
+        < 0      si la 1re date est anterieure a la 2e
+        ERREUR   si l'une des deux dates n'est pas valide
 
-Elle ne doit RIEN ecrire au-dela de nb_elements cases, et ne
-rien faire du tout si nb_elements est nul ou negatif. C'est
-ce que le test verifie avec une sentinelle placee juste
-apres la zone.
+Seul le SIGNE est verifie, pas la valeur exacte.
+Le module conserve les fonctions des exercices 1 et 2.

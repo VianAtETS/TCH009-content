@@ -1,15 +1,13 @@
 Ecrivez la fonction :
 
-    int distance_minimale(int points[][2], int nb_points);
+    int renverser_tableau(int tableau[], int nb_elets);
 
-Chaque point est une ligne du tableau : points[i][0] est son
-abscisse, points[i][1] son ordonnee. La fonction retourne la
-plus petite distance euclidienne entre deux points distincts
-du tableau.
+Elle inverse l'ordre des nb_elets premieres cases : le
+premier element est echange avec le dernier, le deuxieme
+avec l'avant-dernier, et ainsi de suite.
 
-    d = racine((x1-x2)^2 + (y1-y2)^2)
+Le tableau est modifie SUR PLACE. La fonction retourne une
+valeur vraie.
 
-Le type de retour est int, ce qui est une bizarrerie de
-l'enonce. Les jeux d'essai sont construits pour que la
-distance minimale tombe sur un ENTIER EXACT : arrondi ou
-troncature donnent alors le meme resultat.
+(Le nom du parametre `nb_elets` est celui de l'enonce,
+coquille comprise.)

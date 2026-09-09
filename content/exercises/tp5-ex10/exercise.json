@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
   "id": "tp5-ex10",
-  "title": "Ex.10 factorielle",
+  "title": "Ex.10 produit de Wallis",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
     "for",
-    "arithmetic-operators"
+    "arithmetic-operators",
+    "types"
   ],
   "difficulty": "intermediate",
   "contexts": [

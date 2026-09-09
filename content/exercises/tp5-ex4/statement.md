@@ -1,10 +1,4 @@
-Ecrivez la fonction :
+Saisit DEUX entiers m et n, DANS CET ORDRE, puis affiche le
+produit de tous les entiers de l'intervalle [m, n].
 
-    int nb_chiffres(int nombre);
-
-Elle retourne le nombre de chiffres de `nombre`.
-nb_chiffres(15670) vaut 5, et nb_chiffres(0) vaut 1.
-
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Exemple : 3 et 6 donnent 360, soit 3 x 4 x 5 x 6.

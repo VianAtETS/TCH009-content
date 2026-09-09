@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "id": "tp9-ex6",
-  "title": "Ex.6 transposee d'une matrice",
+  "id": "tp7-ex6",
+  "title": "Ex.6 copier_tableau",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-11-06T00:00:00-04:00"
+    "available_from": "2026-10-23T00:00:00-04:00"
   },
   "skills": [
-    "arrays-2d",
     "functions",
+    "arrays-1d",
     "for",
-    "arrays-1d"
+    "return-values"
   ],
   "difficulty": "intermediate",
   "contexts": [

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp5-ex5",
+  "title": "Ex.5 chiffre_a_position",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-09T00:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "return-values",
+    "arithmetic-operators",
+    "while"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

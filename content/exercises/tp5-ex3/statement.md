@@ -1,16 +1,6 @@
-Ecrivez la fonction :
+Estime, par simulation, la probabilite que la somme de deux
+des a six faces vaille 7.
 
-    int jour_semaine(int jour, int mois, int annee);
-
-Elle retourne le NUMERO du jour de la semaine :
-0 = dimanche, 1 = lundi, ..., 6 = samedi.
-
-Algorithme de Mike Keith, avec z = annee - 1 si mois < 3, et
-z = annee sinon. Toutes les divisions sont ENTIERES :
-
-  mois >= 3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400 - 2) % 7
-  mois <  3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400) % 7
-
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Affiche la probabilite sous forme d'un nombre entre 0 et 1,
+avec AU MOINS TROIS DECIMALES. La valeur theorique est
+6/36, soit environ 0,1667.

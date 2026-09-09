@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "fonctions.h",
-      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n#define TAILLE_MAX 100\n\n/* Declarez ici le prototype demande par l'exercice. */\n\n#endif /* FONCTIONS_H */\n"
+      "name": "tableaux.h",
+      "template": "#ifndef TABLEAUX_H\n#define TABLEAUX_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* TABLEAUX_H */\n"
     },
     {
-      "name": "fonctions.c",
-      "template": "#include \"fonctions.h\"\n#include <math.h>\n\n"
+      "name": "tableaux.c",
+      "template": "#include \"tableaux.h\"\n#include <stdlib.h>\n\n"
     }
   ]
 }

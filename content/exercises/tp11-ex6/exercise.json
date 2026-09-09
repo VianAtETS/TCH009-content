@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex6",
+  "title": "Ex.6 transposee d'une matrice",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T00:00:00-04:00"
+  },
+  "skills": [
+    "arrays-2d",
+    "functions",
+    "for",
+    "arrays-1d"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

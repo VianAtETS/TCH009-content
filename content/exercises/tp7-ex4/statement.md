@@ -1,7 +1,10 @@
-Ecrivez la fonction :
+Ajoutez au module calendrier la fonction :
 
-    int compter_occurences(int tableau[], int nb_elts,
-                           int elt_a_trouver);
+    int diff_dates(int jour1, int mois1, int annee1,
+                   int jour2, int mois2, int annee2);
 
-Elle retourne le nombre de fois que elt_a_trouver apparait
-parmi les nb_elts premieres cases du tableau.
+        Nombre de jours separant les deux dates, TOUJOURS POSITIF :
+        les dates peuvent arriver dans n'importe quel ordre.
+        ERREUR si l'une des deux dates n'est pas valide.
+
+Le module conserve les fonctions des exercices 1 a 3.

@@ -1,13 +1,6 @@
-L'enonce parle d'un programme ; ici c'est une FONCTION, pour
-qu'elle soit testable :
+Saisit DEUX entiers positifs n et m, DANS CET ORDRE, puis
+affiche le quotient n/m PUIS le reste n%m, dans cet ordre.
 
-    int est_palindrome(int nombre);
-
-Elle retourne une valeur vraie si le nombre se lit de la
-meme facon dans les deux sens, fausse sinon.
-
-123321 et 3474743 sont des palindromes.
-
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Contrainte de l'exercice : tu ne dois utiliser NI l'operateur
+de division NI l'operateur modulo. Une soustraction repetee
+suffit.

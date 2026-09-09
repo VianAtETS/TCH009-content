@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "id": "tp7-ex4",
-  "title": "Ex.4 compter_occurences",
+  "id": "tp6-ex4",
+  "title": "Ex.4 diff_dates",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-23T00:00:00-04:00"
+    "available_from": "2026-10-16T00:00:00-04:00"
   },
   "skills": [
     "functions",
-    "arrays-1d",
+    "return-values",
     "for",
     "conditions"
   ],
-  "difficulty": "foundation",
+  "difficulty": "advanced",
   "contexts": [
-    "automated-production"
+    "general-engineering"
   ]
 }

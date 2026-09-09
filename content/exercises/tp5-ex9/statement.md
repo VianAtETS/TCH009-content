@@ -1,6 +1,5 @@
-Ecrivez la fonction :
+Reprends l'exercice 3 et estime, par simulation, la
+probabilite de CHACUNE des sommes possibles de deux des.
 
-    int pgcd(int a, int b);
-
-Elle retourne le plus grand commun diviseur de a et b.
-pgcd(4, 6) vaut 2. L'algorithme d'Euclide fait le travail.
+Affiche les onze probabilites DANS L'ORDRE des sommes, de 2
+a 12, chacune avec AU MOINS TROIS DECIMALES.

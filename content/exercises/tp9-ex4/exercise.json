@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "id": "tp9-ex4",
-  "title": "Ex.4 addition de deux matrices",
+  "id": "tp7-ex4",
+  "title": "Ex.4 compter_occurences",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-11-06T00:00:00-04:00"
+    "available_from": "2026-10-23T00:00:00-04:00"
   },
   "skills": [
-    "arrays-2d",
     "functions",
+    "arrays-1d",
     "for",
-    "arithmetic-operators"
+    "conditions"
   ],
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "contexts": [
-    "general-engineering"
+    "automated-production"
   ]
 }

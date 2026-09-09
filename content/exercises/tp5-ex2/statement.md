@@ -1,13 +1,6 @@
-Ecrivez la fonction :
+Lance un de a six faces un million de fois et affiche la
+moyenne des lancers. Affiche aussi un point d'etape apres
+chaque tranche de 100 000 essais.
 
-    double log_b(double n, double b);
-
-Elle retourne le logarithme de n dans la base b :
-
-    log_b(n) = log(n) / log(b)
-
-math.h fournit log(), le logarithme neperien.
-
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+La moyenne theorique est 3,5. Le test l'accepte a quelques
+pour cent pres, puisqu'elle depend du hasard.

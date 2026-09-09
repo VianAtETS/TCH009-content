@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "id": "tp7-ex3",
-  "title": "Ex.3 remplir_aleatoire",
+  "id": "tp6-ex3",
+  "title": "Ex.3 comparer_dates",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-23T00:00:00-04:00"
+    "available_from": "2026-10-16T00:00:00-04:00"
   },
   "skills": [
     "functions",
-    "arrays-1d",
-    "for",
-    "libraries"
+    "return-values",
+    "conditions",
+    "boolean-logic"
   ],
-  "difficulty": "foundation",
+  "difficulty": "intermediate",
   "contexts": [
     "general-engineering"
   ]

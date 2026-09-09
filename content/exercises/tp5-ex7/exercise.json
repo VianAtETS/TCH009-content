@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
   "id": "tp5-ex7",
-  "title": "Ex.7 est_palindrome",
+  "title": "Ex.7 division sans / ni %",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
     "while",
-    "conditions"
+    "arithmetic-operators",
+    "variables"
   ],
   "difficulty": "intermediate",
   "contexts": [
-    "general-engineering"
+    "computing"
   ]
 }

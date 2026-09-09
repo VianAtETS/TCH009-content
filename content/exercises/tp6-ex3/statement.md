@@ -1,12 +1,16 @@
-Ajoutez au module calendrier la fonction :
+Ecrivez la fonction :
 
-    int comparer_dates(int jour1, int mois1, int annee1,
-                       int jour2, int mois2, int annee2);
+    int jour_semaine(int jour, int mois, int annee);
 
-        0        si les deux dates sont identiques
-        > 0      si la 1re date est posterieure a la 2e
-        < 0      si la 1re date est anterieure a la 2e
-        ERREUR   si l'une des deux dates n'est pas valide
+Elle retourne le NUMERO du jour de la semaine :
+0 = dimanche, 1 = lundi, ..., 6 = samedi.
 
-Seul le SIGNE est verifie, pas la valeur exacte.
-Le module conserve les fonctions des exercices 1 et 2.
+Algorithme de Mike Keith, avec z = annee - 1 si mois < 3, et
+z = annee sinon. Toutes les divisions sont ENTIERES :
+
+  mois >= 3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400 - 2) % 7
+  mois <  3 : (23*m/9 + d + 4 + y + z/4 - z/100 + z/400) % 7
+
+L'enonce ne donne pas de prototype pour cette fonction : celui
+ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
+l'appeler.

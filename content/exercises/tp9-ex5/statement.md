@@ -1,12 +1,12 @@
-Ecrivez la fonction :
+L'enonce te demande d'ecrire toi-meme le prototype. Pour que
+le test puisse appeler ta fonction, il est FIXE ICI :
 
-    int sont_egales(double mat1[][TAILLE_MAX],
-                    double mat2[][TAILLE_MAX],
-                    int nb_lignes, int nb_colonnes);
+    int rechercher_element(int tableau[], int nb_elts,
+                           int elt_a_trouver);
 
-Elle retourne une valeur vraie si les deux matrices sont
-egales case a case, et une valeur fausse sinon.
+Elle retourne l'INDICE de la premiere occurrence de
+elt_a_trouver dans le tableau, ou -1 si l'element n'y est
+pas.
 
-TAILLE_MAX vaut 100 et se declare dans fonctions.h : c'est elle
-qui fixe le nombre de colonnes dans le prototype, et sans elle le
-fichier de test ne compile pas.
+Premiere occurrence : si l'element apparait plusieurs fois,
+c'est le plus petit indice qui est retourne.

@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
   "id": "tp5-ex6",
-  "title": "Ex.6 somme_chiffres",
+  "title": "Ex.6 nombre de chiffres",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
     "while",
-    "arithmetic-operators"
+    "arithmetic-operators",
+    "variables"
   ],
   "difficulty": "foundation",
   "contexts": [

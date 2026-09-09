@@ -1,18 +1,17 @@
 {
   "schema_version": 1,
   "id": "tp5-ex3",
-  "title": "Ex.3 jour_semaine",
+  "title": "Ex.3 probabilite d'obtenir 7 avec deux des",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "parameters",
-    "return-values",
-    "conditions"
+    "for",
+    "conditions",
+    "arithmetic-operators"
   ],
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "contexts": [
     "general-engineering"
   ]

@@ -1,14 +1,13 @@
 Ecrivez la fonction :
 
-    void calculer_transposee(double mat[][TAILLE_MAX],
-                             double transposee[][TAILLE_MAX],
-                             int nb_lignes, int nb_colonnes);
+    int copier_tableau(int tab_source[], int nb_elts_source,
+                       int tab_dest[], int max_elts_dest);
 
-La transposee echange lignes et colonnes : la case [i][j] de
-la matrice devient la case [j][i] de la transposee.
+Elle copie les nb_elts_source premieres cases de la source
+vers la destination.
 
-nb_lignes et nb_colonnes decrivent la matrice D'ORIGINE.
-
-TAILLE_MAX vaut 100 et se declare dans fonctions.h : c'est elle
-qui fixe le nombre de colonnes dans le prototype, et sans elle le
-fichier de test ne compile pas.
+    - verifie D'ABORD que la copie est possible ;
+    - retourne une valeur vraie si elle a eu lieu, fausse
+      sinon, et n'ecrit alors rien dans la destination ;
+    - si la destination est plus grande que le nombre de
+      cases copiees, met des ZEROS dans les cases en trop.

@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
   "id": "tp5-ex4",
-  "title": "Ex.4 nb_chiffres",
+  "title": "Ex.4 produit des entiers d'un intervalle",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
-    "while",
-    "arithmetic-operators"
+    "for",
+    "arithmetic-operators",
+    "variables"
   ],
   "difficulty": "foundation",
   "contexts": [

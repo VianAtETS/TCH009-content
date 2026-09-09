@@ -1,12 +1,7 @@
-Ecrivez la fonction :
+Calcule pi a l'aide du produit de Wallis, limite a 10 000
+termes, puis affiche sa valeur.
 
-    long factorielle(int n);
+    pi/2 = (2/1)(2/3)(4/3)(4/5)(6/5)(6/7)...
 
-    n! = 1 x 2 x 3 x ... x n,  et 0! = 1
-
-Le type de retour est `long` et non `int` : 13! depasse deja
-la capacite d'un int 32 bits.
-
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Attention : le produit converge vers pi/2, pas vers pi.
+Affiche pi avec au moins quatre decimales.

@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "id": "tp9-ex2",
-  "title": "Ex.2 somme de la diagonale",
+  "id": "tp7-ex2",
+  "title": "Ex.2 nb_aleatoire",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-11-06T00:00:00-04:00"
+    "available_from": "2026-10-23T00:00:00-04:00"
   },
   "skills": [
-    "arrays-2d",
     "functions",
-    "for",
+    "return-values",
+    "libraries",
     "arithmetic-operators"
   ],
   "difficulty": "foundation",

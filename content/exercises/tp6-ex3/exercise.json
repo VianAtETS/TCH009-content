@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "id": "tp6-ex3",
-  "title": "Ex.3 comparer_dates",
+  "id": "tp5-ex3",
+  "title": "Ex.3 jour_semaine",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
+    "available_from": "2026-10-09T00:00:00-04:00"
   },
   "skills": [
     "functions",
+    "parameters",
     "return-values",
-    "conditions",
-    "boolean-logic"
+    "conditions"
   ],
   "difficulty": "intermediate",
   "contexts": [

@@ -1,7 +1,8 @@
-Ecrivez la fonction :
+Lance cinq des a six faces et affiche les cinq valeurs
+obtenues. Le programme ne saisit rien au clavier.
 
-    double celcius_to_fahrenheit(double celcius);
+Utilise la fonction nb_aleatoire fournie dans l'enonce, et
+n'oublie pas srand au debut du programme.
 
-    F = 1.8 * C + 32
-
-(Le nom est celui de l'enonce, orthographe comprise.)
+Le test verifie qu'il y a bien cinq valeurs entre 1 et 6 :
+les valeurs elles-memes sont imprevisibles.

@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
   "id": "tp5-ex9",
-  "title": "Ex.9 pgcd",
+  "title": "Ex.9 probabilites de toutes les sommes de deux des",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
+    "available_from": "2026-10-02T00:00:00-04:00"
   },
   "skills": [
-    "functions",
-    "return-values",
-    "while",
-    "conditions"
+    "for",
+    "conditions",
+    "arrays-1d"
   ],
   "difficulty": "intermediate",
   "contexts": [
-    "computing"
+    "general-engineering"
   ]
 }

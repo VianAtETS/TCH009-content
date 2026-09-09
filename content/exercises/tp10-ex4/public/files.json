@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "strutils.h",
-      "template": "#ifndef STRUTILS_H\n#define STRUTILS_H\n\n/* Declarez ici le ou les prototypes de l'exercice. */\n\n#endif /* STRUTILS_H */\n"
+      "name": "fonctions.h",
+      "template": "#ifndef FONCTIONS_H\n#define FONCTIONS_H\n\n/* Declarez ici le prototype de permuter. */\n\n#endif /* FONCTIONS_H */\n"
     },
     {
-      "name": "strutils.c",
-      "template": "#include \"strutils.h\"\n\n"
+      "name": "fonctions.c",
+      "template": "#include \"fonctions.h\"\n\n"
     }
   ]
 }
