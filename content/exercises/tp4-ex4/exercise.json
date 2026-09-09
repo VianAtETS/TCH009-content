@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp4-ex4",
-  "title": "TP4 : ex.4 produit des entiers d'un intervalle",
+  "title": "Ex.4 produit des entiers d'un intervalle",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-02T00:00:00-04:00"

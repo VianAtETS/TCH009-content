@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp4-ex8",
-  "title": "TP4 : ex.8 saisie validee entre 1 et 100",
+  "title": "Ex.8 saisie validee entre 1 et 100",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-02T00:00:00-04:00"

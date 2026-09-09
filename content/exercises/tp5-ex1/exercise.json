@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp5-ex1",
-  "title": "TP5 : ex.1 celcius_to_fahrenheit",
+  "title": "Ex.1 celcius_to_fahrenheit",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-09T00:00:00-04:00"

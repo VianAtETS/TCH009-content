@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp6-ex1",
-  "title": "TP6 : ex.1 est_bissextile",
+  "title": "Ex.1 est_bissextile",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-16T00:00:00-04:00"

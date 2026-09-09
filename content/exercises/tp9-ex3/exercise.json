@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp9-ex3",
-  "title": "TP9 : ex.3 compter les occurrences",
+  "title": "Ex.3 compter les occurrences",
   "release": {
     "state": "scheduled",
     "available_from": "2026-11-06T00:00:00-04:00"

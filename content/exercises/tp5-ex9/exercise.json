@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp5-ex9",
-  "title": "TP5 : ex.9 pgcd",
+  "title": "Ex.9 pgcd",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-09T00:00:00-04:00"

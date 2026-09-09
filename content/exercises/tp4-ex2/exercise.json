@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp4-ex2",
-  "title": "TP4 : ex.2 moyenne d'un million de lancers",
+  "title": "Ex.2 moyenne d'un million de lancers",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-02T00:00:00-04:00"
