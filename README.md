@@ -26,14 +26,14 @@ unity/{unity.c,unity.h,unity_internals.h}
 personne n'y retrouverait rien. Un TP dont la configuration est directement à sa
 racine — le quiz, qui n'a pas d'exercices — reste une entrée à lui seul.
 
-**L'identifiant public reste plat** : `tp6-ex1`, jamais `tp6/ex1`. Il voyage
+**L'identifiant public reste plat** : `tp7-ex1`, jamais `tp6/ex1`. Il voyage
 jusqu'au navigateur, revient dans une soumission, et est ensuite joint à un
 chemin racine côté serveur ; y autoriser une barre oblique rouvrirait la
 traversée de répertoire que la validation existe pour fermer. Le chemin réel est
 porté par le catalogue et n'est jamais reconstruit à partir du nom.
 
 Conséquence à connaître : renommer un dossier change l'identifiant, donc casse
-un lien profond `?tp=tp6-ex1`. À faire entre deux séances, pas au milieu.
+un lien profond `?tp=tp7-ex1`. À faire entre deux séances, pas au milieu.
 
 L'ordre du menu est **numérique à tous les niveaux** — trié comme du texte,
 `tp10` passerait avant `tp2`, et `ex10` avant `ex2`. Un nom hors convention finit
@@ -285,7 +285,7 @@ Present dans les trois modes, a la racine de l'objet :
 ```
 
 Le catalogue **omet** une entree dont la date est dans le futur : elle n'apparait
-pas dans le menu et un lien profond `?tp=tp5-ex1` ne resout pas. La date est
+pas dans le menu et un lien profond `?tp=tp6-ex1` ne resout pas. La date est
 comparee au jour courant du serveur (fuseau du serveur), l'entree ouvre a 00:00.
 
 Absence de la cle = ouvert tout de suite. C'est ce qui rend la cle sans risque :
