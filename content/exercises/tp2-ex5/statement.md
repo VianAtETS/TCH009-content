@@ -6,7 +6,7 @@ V = racine( 2mg / (0,5 * rho * pi * r^2) )
 
 avec `g` = `9,81 m/s^2` et `rho` = `1,2 kg/m^3`.
 
-Saisissez ****dans cet ordre**** la `masse m` (en kg) puis le `rayon r` (en m), puis affichez la `vitesse limite`.
+Saisissez ***dans cet ordre*** la `masse m` (en kg) puis le `rayon r` (en m), puis affichez la `vitesse limite`.
 
 La fonction `sqrt()` est dans `math.h` :
 
