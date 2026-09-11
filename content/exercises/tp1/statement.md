@@ -12,7 +12,7 @@ Convertir les valeurs binaires en décimal.
 
 ## Exercice 4
 
-Convertir les valeurs binaires en hexadécimal
+Convertir les valeurs binaires en hexadécimal.
 
 ## Exercice 5
 
