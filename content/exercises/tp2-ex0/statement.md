@@ -23,7 +23,7 @@ int main(void) {
     printf("Veuillez saisir votre annee de naissance : ");
     scanf("%d", &annee_naissance);
 
-    // Calcul de l'age
+    // Calcul de l'âge
     int age = annee_actuelle - annee_naissance;
 
     printf("Au cas ou vous l'auriez oublie, vous avez : %d ans.\n", age);
