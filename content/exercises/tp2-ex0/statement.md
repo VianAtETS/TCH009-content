@@ -1,7 +1,6 @@
 ## Préambule
 
-Saisissez le code affiché dans l'énoncé (vous ne pouvez pas et ne devez
-pas faire de copier-coller).
+Saisissez le code affiché dans l'énoncé (vous ne devez pas faire de copier-coller).
 
 ```c
 /* ********************************************
@@ -15,7 +14,20 @@ Description : Programme qui calcule l'âge de l'utilisateur
 #include <stdlib.h> // pour EXIT_SUCCESS
 
 int main(void) {
-	// Le reste du code ici...
+	int annee_actuelle;  // Année de la date d'aujourd'hui
+    int annee_naissance; // Année de naissance de l'usager
+
+    printf("Veuillez saisir l'annee actuelle : ");
+    scanf("%d", &annee_actuelle);
+
+    printf("Veuillez saisir votre annee de naissance : ");
+    scanf("%d", &annee_naissance);
+
+    // Calcul de l'age
+    int age = annee_actuelle - annee_naissance;
+
+    printf("Au cas ou vous l'auriez oublie, vous avez : %d ans.\n", age);
+
 
 	return EXIT_SUCCESS;
 }
