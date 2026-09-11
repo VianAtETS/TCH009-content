@@ -12,6 +12,7 @@
     "scanf"
   ],
   "difficulty": "foundation",
+  "bonus": true,
   "contexts": [
     "mechanical"
   ]
