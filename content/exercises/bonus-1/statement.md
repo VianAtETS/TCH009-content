@@ -4,4 +4,4 @@ Une charge tirée par un treuil subit une force `F` (newtons) et avance à une v
 
 Calcule la puissance mécanique `P` en Watts.
 
-* *Rappel* : `P = F * v`
+* *Rappel* : $P = F * v$

@@ -1,6 +1,6 @@
 `Vitesse limite` d'un objet spherique en chute libre :
 
-* *Rappel* : `V = racine( 2*m*g / (0,5 * rho * pi * r^2 ))`
+* *Rappel* : $V = racine( 2*m*g / (0,5 * rho * pi * r^2 ))$
 
 avec `g` = `9,81 m/s^2` et `rho` = `1,2 kg/m^3`.
 
