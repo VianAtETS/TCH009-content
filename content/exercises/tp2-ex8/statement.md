@@ -1,9 +1,13 @@
-Le nombre de Reynolds caracterise un ecoulement :
+Le nombre de Reynolds caracterise un écoulement :
 
-	R = V * L / v
+```
+R = V * L / v
+```
 
-Saisit **dans cet ordre** la vitesse V (m/s), la dimension L (m) et la viscosite v (m2/s), puis affiche la nature de l'ecoulement :
+Saisissez **dans cet ordre** la `vitesse V` (m/s), la `dimension L` (m) et la `viscosité v` (m^2/s), puis affichez la nature de l'écoulement :
 
-	R < 2000	-> laminaire
-	R > 4000	-> turbulent
-	sinon		-> transitoire.
+```
+R < 2000	-> laminaire
+R > 4000	-> turbulent
+sinon		-> transitoire.
+```
