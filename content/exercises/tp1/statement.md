@@ -1,23 +1,23 @@
 ## Exercice 1
 
-Convertir les valeurs décimales suivantes en représentation binaire sur 8 bits. Décrivez votre démarche.
+Convertir les valeurs décimales en représentation binaire sur 8 bits.
 
 ## Exercice 2
 
-Convertir les valeurs décimales suivantes en représentation hexadécimale. Décrivez votre démarche.
+Convertir les valeurs décimales en représentation hexadécimale.
 
 ## Exercice 3
 
-Convertir les valeurs binaires suivantes en décimal.
+Convertir les valeurs binaires en décimal.
 
 ## Exercice 4
 
-Convertir les valeurs binaires suivantes en hexadécimal
+Convertir les valeurs binaires en hexadécimal
 
 ## Exercice 5
 
-Convertir les valeurs décimales suivantes en représentation signe–valeur et complément à 2 sur 8 bits. Décrivez votre démarche.
+Convertir les valeurs décimales en représentation signe–valeur et complément à 2 sur 8 bits.
 
 ## Exercice 6
 
-Convertir en décimal les valeurs suivantes selon les types d’encodage suivants : binaire, signe–valeur et complément à 2. Décrivez votre démarche.
+Convertir en décimal les valeurs selon les types d’encodage suivants : binaire, signe–valeur et complément à 2.
