@@ -1,5 +1,7 @@
-Saisit le rayon d'un cercle, puis affiche son aire :
+Saisissez le `rayon` d'un cercle, puis affichez son `aire` :
 
-	A = pi * r^2
+```
+A = pi * r^2
+```
 
-Tu peux definir ta propre constante PI avec #define.
+Vous pouvez definir votre propre constante `PI` avec `#define`.

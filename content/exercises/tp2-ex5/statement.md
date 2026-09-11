@@ -1,9 +1,20 @@
-Vitesse limite d'un objet spherique en chute libre :
+`Vitesse limite` d'un objet spherique en chute libre :
 
-	V = racine( 2mg / (0,5 * rho * pi * r^2) )
+```
+V = racine( 2mg / (0,5 * rho * pi * r^2) )
+```
 
-avec g = 9,81 m/s2 et rho = 1,2 kg/m^3.
+avec `g` = `9,81 m/s^2` et `rho` = `1,2 kg/m^3`.
 
-Saisit DANS CET ORDRE la masse m (en kg) puis le rayon r (en m), puis affiche la vitesse limite.
+Saisissez **dans cet ordre** la `masse m` (en kg) puis le `rayon r` (en m), puis affichez la `vitesse limite`.
 
-sqrt() est dans math.h.
+La fonction `sqrt()` est dans `math.h` :
+
+```c
+#include <math.h>
+#include <stdio.h>
+
+int main(void) {
+	printf("%f", sqrt(2));
+}
+```
