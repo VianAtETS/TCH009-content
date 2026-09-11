@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp1",
-  "title": "TP1 : encodage binaire, hexadécimal et entiers signés",
+  "title": "Encodage binaire, hexadécimal et entiers signés",
   "release": {
     "state": "available"
   },
