@@ -1,4 +1,4 @@
-Saisit **dans cet ordre** le jour, le mois et l'annee, puis affiche le NUMERO du jour de la semaine : 0 = dimanche, 1 = lundi, ..., 6 = samedi.
+Saisit ***dans cet ordre*** le jour, le mois et l'annee, puis affiche le NUMERO du jour de la semaine : 0 = dimanche, 1 = lundi, ..., 6 = samedi.
 
 Algorithme de Mike Keith, avec z = annee - 1 si mois < 3, et z = annee sinon. Toutes les divisions sont ENTIERES :
 

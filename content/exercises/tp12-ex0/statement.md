@@ -1,4 +1,4 @@
-Le programme saisit TROIS lignes, **dans cet ordre** :
+Le programme saisit TROIS lignes, ***dans cet ordre*** :
 
     1. la salutation : `M.`, `Mme`, ou `aucune`
     2. le prenom

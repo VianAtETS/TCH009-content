@@ -1,3 +1,3 @@
 Un mètre cube de béton demande 350 kg de ciment, 680 kg de sable et 1175 kg de gravier.
 
-Saisit **dans cet ordre** la masse disponible de ciment, de sable et de gravier (en kg), puis affiche le volume maximal de béton productible, en metres cubes.
+Saisit ***dans cet ordre*** la masse disponible de ciment, de sable et de gravier (en kg), puis affiche le volume maximal de béton productible, en metres cubes.
