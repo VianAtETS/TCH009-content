@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp12-ex1",
-  "title": "Ex.1 str_taille",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-11-13T00:00:00-04:00"
-  },
-  "skills": [
-    "strings",
-    "functions",
-    "while",
-    "return-values"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "computing"
-  ]
+    "schema_version": 1,
+    "id": "tp12-ex1",
+    "title": "Ex.1 str_taille",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-05T13:26:39-04:00"
+    },
+    "skills": [
+        "strings",
+        "functions",
+        "while",
+        "return-values"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "computing"
+    ]
 }

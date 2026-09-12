@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp9-ex3",
-  "title": "Ex.3 remplir_aleatoire",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-23T00:00:00-04:00"
-  },
-  "skills": [
-    "functions",
-    "arrays-1d",
-    "for",
-    "libraries"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp9-ex3",
+    "title": "Ex.3 remplir_aleatoire",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-16T13:26:39-04:00"
+    },
+    "skills": [
+        "functions",
+        "arrays-1d",
+        "for",
+        "libraries"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

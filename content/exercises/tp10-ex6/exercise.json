@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp10-ex6",
-  "title": "Ex.6 division_entiere",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-30T00:00:00-04:00"
-  },
-  "skills": [
-    "pointers",
-    "functions",
-    "parameters",
-    "arithmetic-operators"
-  ],
-  "difficulty": "intermediate",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp10-ex6",
+    "title": "Ex.6 division_entiere",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-23T13:26:39-04:00"
+    },
+    "skills": [
+        "pointers",
+        "functions",
+        "parameters",
+        "arithmetic-operators"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "general-engineering"
+    ]
 }

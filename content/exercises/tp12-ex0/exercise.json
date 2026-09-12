@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp12-ex0",
-  "title": "Ex.0 saluer une personne",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-11-13T00:00:00-04:00"
-  },
-  "skills": [
-    "strings",
-    "scanf",
-    "printf",
-    "conditions"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp12-ex0",
+    "title": "Ex.0 saluer une personne",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-05T13:26:39-04:00"
+    },
+    "skills": [
+        "strings",
+        "scanf",
+        "printf",
+        "conditions"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

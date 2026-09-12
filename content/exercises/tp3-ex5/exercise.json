@@ -1,18 +1,18 @@
 {
-  "schema_version": 1,
-  "id": "tp3-ex5",
-  "title": "Ex.5 égalite à trois décimales près",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-09-25T00:00:00-04:00"
-  },
-  "skills": [
-    "conditions",
-    "arithmetic-operators",
-    "types"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp3-ex5",
+    "title": "Ex.5 égalite à trois décimales près",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-09-18T13:26:39-04:00"
+    },
+    "skills": [
+        "conditions",
+        "arithmetic-operators",
+        "types"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

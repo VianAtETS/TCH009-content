@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp6-ex10",
-  "title": "Ex.10 factorielle",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
-  },
-  "skills": [
-    "functions",
-    "return-values",
-    "for",
-    "arithmetic-operators"
-  ],
-  "difficulty": "intermediate",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp6-ex10",
+    "title": "Ex.10 factorielle",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-02T13:26:39-04:00"
+    },
+    "skills": [
+        "functions",
+        "return-values",
+        "for",
+        "arithmetic-operators"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "general-engineering"
+    ]
 }

@@ -1,18 +1,18 @@
 {
-  "schema_version": 1,
-  "id": "tp5-ex7",
-  "title": "Ex.7 division sans / ni %",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-02T00:00:00-04:00"
-  },
-  "skills": [
-    "while",
-    "arithmetic-operators",
-    "variables"
-  ],
-  "difficulty": "intermediate",
-  "contexts": [
-    "computing"
-  ]
+    "schema_version": 1,
+    "id": "tp5-ex7",
+    "title": "Ex.7 division sans / ni %",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-09-25T13:26:39-04:00"
+    },
+    "skills": [
+        "while",
+        "arithmetic-operators",
+        "variables"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "computing"
+    ]
 }

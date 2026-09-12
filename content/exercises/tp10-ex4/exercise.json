@@ -1,18 +1,18 @@
 {
-  "schema_version": 1,
-  "id": "tp10-ex4",
-  "title": "Ex.4 permuter",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-30T00:00:00-04:00"
-  },
-  "skills": [
-    "pointers",
-    "functions",
-    "parameters"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp10-ex4",
+    "title": "Ex.4 permuter",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-23T13:26:39-04:00"
+    },
+    "skills": [
+        "pointers",
+        "functions",
+        "parameters"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

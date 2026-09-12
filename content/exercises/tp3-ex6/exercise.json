@@ -1,18 +1,18 @@
 {
-  "schema_version": 1,
-  "id": "tp3-ex6",
-  "title": "Ex.6 jour de la semaine",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-09-25T00:00:00-04:00"
-  },
-  "skills": [
-    "switch",
-    "conditions",
-    "variables"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp3-ex6",
+    "title": "Ex.6 jour de la semaine",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-09-18T13:26:39-04:00"
+    },
+    "skills": [
+        "switch",
+        "conditions",
+        "variables"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp7-ex2",
-  "title": "Ex.2 jour_mois et est_date_valide",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
-  },
-  "skills": [
-    "functions",
-    "return-values",
-    "conditions",
-    "libraries"
-  ],
-  "difficulty": "intermediate",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp7-ex2",
+    "title": "Ex.2 jour_mois et est_date_valide",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-09T13:26:39-04:00"
+    },
+    "skills": [
+        "functions",
+        "return-values",
+        "conditions",
+        "libraries"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "general-engineering"
+    ]
 }

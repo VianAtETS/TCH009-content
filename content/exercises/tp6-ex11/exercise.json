@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp6-ex11",
-  "title": "Ex.11 nombres_parfaits",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-09T00:00:00-04:00"
-  },
-  "skills": [
-    "functions",
-    "arrays-1d",
-    "for",
-    "conditions"
-  ],
-  "difficulty": "advanced",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp6-ex11",
+    "title": "Ex.11 nombres_parfaits",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-02T13:26:39-04:00"
+    },
+    "skills": [
+        "functions",
+        "arrays-1d",
+        "for",
+        "conditions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
 }

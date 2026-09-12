@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp7-ex1",
-  "title": "Ex.1 est_bissextile",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
-  },
-  "skills": [
-    "functions",
-    "return-values",
-    "conditions",
-    "boolean-logic"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "general-engineering"
-  ]
+    "schema_version": 1,
+    "id": "tp7-ex1",
+    "title": "Ex.1 est_bissextile",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-09T13:26:39-04:00"
+    },
+    "skills": [
+        "functions",
+        "return-values",
+        "conditions",
+        "boolean-logic"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

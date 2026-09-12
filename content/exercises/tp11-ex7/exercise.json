@@ -1,19 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp11-ex7",
-  "title": "Ex.7 distance minimale entre des points",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-11-06T00:00:00-04:00"
-  },
-  "skills": [
-    "arrays-2d",
-    "functions",
-    "for",
-    "arithmetic-operators"
-  ],
-  "difficulty": "advanced",
-  "contexts": [
-    "aerospace"
-  ]
+    "schema_version": 1,
+    "id": "tp11-ex7",
+    "title": "Ex.7 distance minimale entre des points",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-29T13:26:39-04:00"
+    },
+    "skills": [
+        "arrays-2d",
+        "functions",
+        "for",
+        "arithmetic-operators"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "aerospace"
+    ]
 }
