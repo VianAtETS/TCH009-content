@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
-  "id": "tp5",
-  "title": "TP 5",
+  "id": "tp4",
+  "title": "TP 4",
   "items": [
-    "tp6-ex1",
-    "tp6-ex2",
-    "tp6-ex3",
-    "tp6-ex4",
-    "tp6-ex5",
-    "tp6-ex6",
-    "tp6-ex7",
-    "tp6-ex8",
-    "tp6-ex9",
-    "tp6-ex10",
-    "tp6-ex11"
+    "tp5-ex1",
+    "tp5-ex2",
+    "tp5-ex3",
+    "tp5-ex4",
+    "tp5-ex5",
+    "tp5-ex6",
+    "tp5-ex7",
+    "tp5-ex8",
+    "tp5-ex9",
+    "tp5-ex10"
   ],
   "release": {
     "state": "available"

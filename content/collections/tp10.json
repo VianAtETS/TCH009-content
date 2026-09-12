@@ -1,15 +1,11 @@
 {
   "schema_version": 1,
-  "id": "tp10",
-  "title": "TP 10",
+  "id": "tp8",
+  "title": "TP 8",
   "items": [
-    "tp12-ex0",
-    "tp12-ex1",
-    "tp12-ex2",
-    "tp12-ex3",
-    "tp12-ex4",
-    "tp12-ex5",
-    "tp12-ex6"
+    "tp10-ex4",
+    "tp10-ex5",
+    "tp10-ex6"
   ],
   "release": {
     "state": "available"
