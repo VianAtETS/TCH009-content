@@ -1,6 +1,6 @@
-## Préambule
+== Préambule
 
-Saisissez le code affiché dans l'énoncé (vous ne devez pas faire de copier-coller).
+Réécrivez le code affiché ci-dessous puis vérifiez que votre programme compile, s'exécute et valide la vérification quand vous cliquez sur le bouton "`TESTER`" dans le coin de la page.
 
 ```c
 /* ********************************************
@@ -28,9 +28,8 @@ int main(void) {
 
     printf("Au cas ou vous l'auriez oublie, vous avez : %d ans.\n", age);
 
-
 	return EXIT_SUCCESS;
 }
 ```
 
-Vérifiez que votre programme compile, s'exécute et valide la vérification quand vous cliquez sur le bouton "`TESTER`" dans le coin de la page.
+_Les caractères accentués ne sont pas utilisés dans les printf, car ils ne font pas partie de la table ASCII standard._
