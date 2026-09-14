@@ -1,3 +1,5 @@
+#import "@local/ctester:1.0.0": *
+
 == Préambule
 
 Réécrivez le code affiché ci-dessous puis vérifiez que votre programme compile, s'exécute et valide la vérification quand vous cliquez sur le bouton "`TESTER`" dans le coin de la page.
