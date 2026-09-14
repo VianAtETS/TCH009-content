@@ -2,7 +2,7 @@
 
 `Vitesse limite` d'un objet spherique en chute libre :
 
-- *Rappel* : $V = sqrt(2 times m times g / (0,5 times rho times pi times r^2 ))$
+- *Rappel* : $V = sqrt(2 dot m dot g / (0,5 dot rho dot pi dot r^2 ))$
 
 avec `g` = `9,81 m/s²` et `rho` = `1,2 kg/m³`.
 
