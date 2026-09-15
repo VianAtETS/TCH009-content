@@ -12,6 +12,7 @@
     "printf"
   ],
   "difficulty": "foundation",
+  "bonus": true,
   "contexts": [
     "general-engineering"
   ]

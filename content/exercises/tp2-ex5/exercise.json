@@ -12,6 +12,7 @@
     "libraries"
   ],
   "difficulty": "foundation",
+  "bonus": true,
   "contexts": [
     "mechanical"
   ]
