@@ -10,7 +10,7 @@ Saisissez _*dans cet ordre*_ la `masse m` (en kg) puis le `rayon r` (en m), puis
 
 La fonction `sqrt()` est dans `math.h` :
 
-#recopier(```c
+#retype(```c
 #include <math.h>
 #include <stdio.h>
 

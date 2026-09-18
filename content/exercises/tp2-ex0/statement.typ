@@ -4,7 +4,7 @@
 
 Réécrivez le code affiché ci-dessous puis vérifiez que votre programme compile, s'exécute et valide la vérification quand vous cliquez sur le bouton "`TESTER`" dans le coin de la page.
 
-#recopier(```c
+#retype(```c
 /* ********************************************
 Fichier : main.c (exercice0 - TP2)
 Auteur : <Votre nom>
