@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp4-bonus",
+  "title": "Bonus : nature d'un caractère",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-25T13:26:39-04:00"
+  },
+  "skills": [
+    "conditions",
+    "boolean-logic",
+    "types",
+    "scanf"
+  ],
+  "difficulty": "foundation",
+  "bonus": true,
+  "contexts": [
+    "computing"
+  ]
+}

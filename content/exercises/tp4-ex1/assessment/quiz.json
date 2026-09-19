@@ -1,0 +1,173 @@
+{
+  "label": "Conversions",
+  "questions": [
+    {
+      "id": "e1-41",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "41",
+      "type": "bin8",
+      "answer": "00101001"
+    },
+    {
+      "id": "e1-137",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "137",
+      "type": "bin8",
+      "answer": "10001001"
+    },
+    {
+      "id": "e1-200",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "200",
+      "type": "bin8",
+      "answer": "11001000"
+    },
+    {
+      "id": "e1-7",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "7",
+      "type": "bin8",
+      "answer": "00000111"
+    },
+    {
+      "id": "e1-96",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "96",
+      "type": "bin8",
+      "answer": "01100000"
+    },
+    {
+      "id": "e1-254",
+      "group": "Exercice 1 : décimal vers binaire (8 bits)",
+      "label": "254",
+      "type": "bin8",
+      "answer": "11111110"
+    },
+    {
+      "id": "e2-41",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "41",
+      "type": "hex8",
+      "answer": "29"
+    },
+    {
+      "id": "e2-137",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "137",
+      "type": "hex8",
+      "answer": "89"
+    },
+    {
+      "id": "e2-200",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "200",
+      "type": "hex8",
+      "answer": "C8"
+    },
+    {
+      "id": "e2-7",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "7",
+      "type": "hex8",
+      "answer": "07"
+    },
+    {
+      "id": "e2-96",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "96",
+      "type": "hex8",
+      "answer": "60"
+    },
+    {
+      "id": "e2-254",
+      "group": "Exercice 2 : décimal vers hexadécimal",
+      "label": "254",
+      "type": "hex8",
+      "answer": "FE"
+    },
+    {
+      "id": "e3-m58-sv",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-58 en signe-valeur",
+      "type": "bin8",
+      "answer": "10111010"
+    },
+    {
+      "id": "e3-m58-c1",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-58 en complément à 1",
+      "type": "bin8",
+      "answer": "11000101"
+    },
+    {
+      "id": "e3-m58-c2",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-58 en complément à 2",
+      "type": "bin8",
+      "answer": "11000110"
+    },
+    {
+      "id": "e3-m100-sv",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-100 en signe-valeur",
+      "type": "bin8",
+      "answer": "11100100"
+    },
+    {
+      "id": "e3-m100-c1",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-100 en complément à 1",
+      "type": "bin8",
+      "answer": "10011011"
+    },
+    {
+      "id": "e3-m100-c2",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-100 en complément à 2",
+      "type": "bin8",
+      "answer": "10011100"
+    },
+    {
+      "id": "e3-75-sv",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "75 en signe-valeur",
+      "type": "bin8",
+      "answer": "01001011"
+    },
+    {
+      "id": "e3-75-c1",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "75 en complément à 1",
+      "type": "bin8",
+      "answer": "01001011"
+    },
+    {
+      "id": "e3-75-c2",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "75 en complément à 2",
+      "type": "bin8",
+      "answer": "01001011"
+    },
+    {
+      "id": "e3-m1-sv",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-1 en signe-valeur",
+      "type": "bin8",
+      "answer": "10000001"
+    },
+    {
+      "id": "e3-m1-c1",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-1 en complément à 1",
+      "type": "bin8",
+      "answer": "11111110"
+    },
+    {
+      "id": "e3-m1-c2",
+      "group": "Exercice 3 : décimal vers signe-valeur, complément à 1 et complément à 2 (8 bits)",
+      "label": "-1 en complément à 2",
+      "type": "bin8",
+      "answer": "11111111"
+    }
+  ]
+}

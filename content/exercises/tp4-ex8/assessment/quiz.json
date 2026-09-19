@@ -1,0 +1,89 @@
+{
+  "label": "Bit à bit",
+  "questions": [
+    {
+      "id": "b1",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "12 & 10",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "b2",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "12 | 10",
+      "type": "int",
+      "answer": "14"
+    },
+    {
+      "id": "b3",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "12 ^ 10",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "b4",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "~5",
+      "type": "int",
+      "answer": "-6"
+    },
+    {
+      "id": "b5",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "5 << 2",
+      "type": "int",
+      "answer": "20"
+    },
+    {
+      "id": "b6",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "40 >> 3",
+      "type": "int",
+      "answer": "5"
+    },
+    {
+      "id": "b7",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "(1 << 4) | 1",
+      "type": "int",
+      "answer": "17"
+    },
+    {
+      "id": "b8",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "7 & ~3",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "b9",
+      "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
+      "label": "l'entier dont le seul bit à 1 est le bit 5 (celui qui vaut 2⁵)",
+      "type": "int",
+      "answer": "32"
+    },
+    {
+      "id": "b10",
+      "group": "Exercice 2 : masques sur 8 bits",
+      "label": "0b10110010 & 0b01111000",
+      "type": "bin8",
+      "answer": "00110000"
+    },
+    {
+      "id": "b11",
+      "group": "Exercice 2 : masques sur 8 bits",
+      "label": "0b10110010 | 0b01111000",
+      "type": "bin8",
+      "answer": "11111010"
+    },
+    {
+      "id": "b12",
+      "group": "Exercice 2 : masques sur 8 bits",
+      "label": "0b10110010 ^ 0b01111000",
+      "type": "bin8",
+      "answer": "11001010"
+    }
+  ]
+}

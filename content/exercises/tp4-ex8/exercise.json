@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp4-ex8",
+  "title": "Ex.8 opérations bit à bit",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-25T13:26:39-04:00"
+  },
+  "skills": [
+    "binary-hexadecimal",
+    "boolean-logic",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

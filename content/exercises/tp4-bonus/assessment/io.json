@@ -1,0 +1,77 @@
+{
+  "max_source_chars": 800,
+  "cases": [
+    {
+      "stdin": "A\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "Q\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "Z\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "z\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "m\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "a\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "7\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "$\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "[\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    }
+  ]
+}

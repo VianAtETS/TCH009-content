@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "stdin": "2002\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "1991\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "1221\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "3\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "2026\n",
+      "contains": "pas palindrome"
+    },
+    {
+      "stdin": "1000\n",
+      "contains": "pas palindrome"
+    },
+    {
+      "stdin": "2020\n",
+      "contains": "pas palindrome"
+    },
+    {
+      "stdin": "12\n",
+      "contains": "pas palindrome"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tolerance": 0.01,
+  "cases": [
+    {
+      "stdin": "10.00\n3\n",
+      "expect": [
+        34.49
+      ],
+      "contains": "prix total"
+    },
+    {
+      "stdin": "2.50\n4\n",
+      "expect": [
+        11.5
+      ],
+      "contains": "prix total"
+    },
+    {
+      "stdin": "19.99\n1\n",
+      "expect": [
+        22.98
+      ],
+      "contains": "prix total"
+    },
+    {
+      "stdin": "0.99\n12\n",
+      "expect": [
+        13.66
+      ],
+      "contains": "prix total"
+    },
+    {
+      "stdin": "149.95\n2\n",
+      "expect": [
+        344.81
+      ],
+      "contains": "prix total"
+    }
+  ]
+}

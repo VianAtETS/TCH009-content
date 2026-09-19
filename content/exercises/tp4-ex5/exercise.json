@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp4-ex5",
+  "title": "Ex.5 taille minimale d'un manège",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-25T13:26:39-04:00"
+  },
+  "skills": [
+    "conditions",
+    "boolean-logic",
+    "scanf",
+    "variables"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ]
+}

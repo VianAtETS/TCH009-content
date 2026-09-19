@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "stdin": "170\n",
+      "contains": "peut entrer dans le manège",
+      "absent": [
+        "ne peut pas entrer dans le manège",
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "160\n",
+      "contains": "peut entrer dans le manège",
+      "absent": [
+        "ne peut pas entrer dans le manège",
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "200\n",
+      "contains": "peut entrer dans le manège",
+      "absent": [
+        "ne peut pas entrer dans le manège",
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "159\n",
+      "contains": "ne peut pas entrer dans le manège",
+      "absent": [
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "201\n",
+      "contains": "ne peut pas entrer dans le manège",
+      "absent": [
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "0\n",
+      "contains": "ne peut pas entrer dans le manège",
+      "absent": [
+        "ne fait pas de sens"
+      ]
+    },
+    {
+      "stdin": "-10\n",
+      "contains": "ne fait pas de sens",
+      "absent": [
+        "entrer"
+      ]
+    },
+    {
+      "stdin": "-175\n",
+      "contains": "ne fait pas de sens",
+      "absent": [
+        "entrer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "label": "IEEE 754",
+  "questions": [
+    {
+      "id": "f1-signe",
+      "group": "Nombre 1 : -12,625",
+      "label": "Signe (1 bit)",
+      "type": "bin",
+      "answer": "1"
+    },
+    {
+      "id": "f1-exposant",
+      "group": "Nombre 1 : -12,625",
+      "label": "Exposant biaisé (8 bits)",
+      "type": "bin8",
+      "answer": "10000010"
+    },
+    {
+      "id": "f1-mantisse",
+      "group": "Nombre 1 : -12,625",
+      "label": "Mantisse (23 bits)",
+      "type": "bin",
+      "answer": "100101"
+    },
+    {
+      "id": "f2-signe",
+      "group": "Nombre 2 : 0,15625",
+      "label": "Signe (1 bit)",
+      "type": "bin",
+      "answer": "0"
+    },
+    {
+      "id": "f2-exposant",
+      "group": "Nombre 2 : 0,15625",
+      "label": "Exposant biaisé (8 bits)",
+      "type": "bin8",
+      "answer": "01111100"
+    },
+    {
+      "id": "f2-mantisse",
+      "group": "Nombre 2 : 0,15625",
+      "label": "Mantisse (23 bits)",
+      "type": "bin",
+      "answer": "01"
+    }
+  ]
+}

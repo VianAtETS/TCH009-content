@@ -1,0 +1,75 @@
+{
+  "label": "Questions de C",
+  "questions": [
+    {
+      "id": "c1",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int a = 7 / 2 * 2;   → a",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "c2",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int b = 7 % 3 + 10 % 4;   → b",
+      "type": "int",
+      "answer": "3"
+    },
+    {
+      "id": "c3",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int c = (int)(3.99 * 2);   → c",
+      "type": "int",
+      "answer": "7"
+    },
+    {
+      "id": "c4",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int x = 5; int d = x++; d = d + ++x;   → d",
+      "type": "int",
+      "answer": "12"
+    },
+    {
+      "id": "c5",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int e = (4 > 2) + (3 == 3) + (1 != 1);   → e",
+      "type": "int",
+      "answer": "2"
+    },
+    {
+      "id": "c6",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int f = 10; f += 3; f *= 2; f -= 6;   → f",
+      "type": "int",
+      "answer": "20"
+    },
+    {
+      "id": "c7",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "char ch = 'A'; int g = ch + 2;   → g",
+      "type": "int",
+      "answer": "67"
+    },
+    {
+      "id": "c8",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int h = (17 / 5) * (17 % 5);   → h",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "c9",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int i = 0; if (i = 3) i = i + 1;   → i",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "c10",
+      "group": "Que vaut la variable après ces lignes ?",
+      "label": "int j = 5; j = j / 2.0;   → j",
+      "type": "int",
+      "answer": "2"
+    }
+  ]
+}
