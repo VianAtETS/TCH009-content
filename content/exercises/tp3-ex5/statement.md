@@ -1,1 +1,1 @@
-Saisit deux nombres réels, puis affiche s'ils sont égaux à trois décimales près.
+Saisit deux nombres réels (`double`), puis affiche `egaux` si leur écart (en valeur absolue) est inférieur à 0.001, sinon `differents`.

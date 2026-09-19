@@ -1,4 +1,4 @@
-Saisissez le `rayon` d'un cercle, puis affichez son `aire` :
+Saisissez le `rayon` d'un cercle (nombre **réel**, `double`), puis affichez son `aire` :
 
 * *Rappel* : $A = pi * r^2$
 

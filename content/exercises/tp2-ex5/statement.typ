@@ -4,7 +4,9 @@
 
 - *Rappel* : $V = sqrt(2 dot m dot g / (0,5 dot rho dot pi dot r^2 ))$
 
-avec `g` = `9,81 m/s²` et `rho` = `1,2 kg/m³`.
+avec `g` = `9,81 m/s²` et `rho` = `1,2 kg/m³` (en C, le séparateur décimal est le point : `9.81`, `1.2`, `0.5`).
+
+La masse et le rayon sont des nombres *réels* (`double`).
 
 Saisissez _*dans cet ordre*_ la `masse m` (en kg) puis le `rayon r` (en m), puis affichez la `vitesse limite`.
 

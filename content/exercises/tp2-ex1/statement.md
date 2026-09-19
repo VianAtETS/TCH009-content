@@ -4,6 +4,6 @@ La `longueur` et la `largeur` du rectangle ainsi que la `surface` calculée sero
 
 Assurez-vous que le résultat du calcul est affiché dans la console.
 
-Les deux dimensions sont saisies au clavier.
+Les deux dimensions sont saisies au clavier : ce sont des nombres **entiers** (`int`).
 
 Saisissez la longueur puis la largeur du rectangle, puis affichez sa surface.

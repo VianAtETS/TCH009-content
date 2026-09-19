@@ -85,8 +85,19 @@
       ]
     },
     {
+      "stdin": "7\n",
+      "absent": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ]
+    },
+    {
       "stdin": "255\n",
-      "contains": " ",
       "absent": [
         "dimanche",
         "lundi",

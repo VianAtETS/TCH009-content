@@ -37,6 +37,13 @@ static void test_distance_minimale_points_confondus(void)
     TEST_ASSERT_EQUAL_INT(0, distance_minimale(p, 3));
 }
 
+/* The closest pair is neither the first point nor two neighbours. */
+static void test_distance_minimale_paire_quelconque(void)
+{
+    int p[4][2] = {{0, 0}, {20, 0}, {9, 9}, {20, 5}};
+    TEST_ASSERT_EQUAL_INT(5, distance_minimale(p, 4));
+}
+
 int main(void)
 {
     UNITY_BEGIN();
@@ -44,5 +51,6 @@ int main(void)
     RUN_TEST(test_distance_minimale_axes);
     RUN_TEST(test_distance_minimale_deux_points_seulement);
     RUN_TEST(test_distance_minimale_points_confondus);
+    RUN_TEST(test_distance_minimale_paire_quelconque);
     return UNITY_END();
 }

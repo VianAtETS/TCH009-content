@@ -6,7 +6,8 @@ Ecrivez la fonction :
 Elle copie les nb_elts_source premieres cases de la source
 vers la destination.
 
-    - verifie D'ABORD que la copie est possible ;
+    - verifie D'ABORD que la copie est possible, c'est-a-dire
+      que nb_elts_source <= max_elts_dest ;
     - retourne une valeur vraie si elle a eu lieu, fausse
       sinon, et n'ecrit alors rien dans la destination ;
     - si la destination est plus grande que le nombre de

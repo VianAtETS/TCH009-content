@@ -13,4 +13,5 @@ salutation est `aucune`, elle est simplement omise :
 `Bonjour Alex Martin.`
 
 Le nom pouvant contenir des espaces, scanf("%s") ne
-suffit pas : utilise fgets.
+suffit pas : utilise fgets. Attention, fgets conserve le
+`'\n'` de fin de ligne : retire-le avant d'afficher.

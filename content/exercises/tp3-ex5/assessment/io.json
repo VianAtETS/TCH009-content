@@ -1,17 +1,24 @@
 {
   "cases": [
     {
-      "stdin": "2.5\n2.501\n",
+      "stdin": "2.5\n2.5004\n",
       "contains": "egaux",
       "absent": [
         "differents"
       ]
     },
     {
-      "stdin": "2.5\n2.6\n",
+      "stdin": "2.5\n2.502\n",
       "contains": "differents",
       "absent": [
         "egaux"
+      ]
+    },
+    {
+      "stdin": "-1.2345\n-1.2341\n",
+      "contains": "egaux",
+      "absent": [
+        "differents"
       ]
     },
     {
