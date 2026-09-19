@@ -10,8 +10,7 @@
     "variables",
     "types",
     "arithmetic-operators",
-    "boolean-logic",
-    "binary-hexadecimal"
+    "boolean-logic"
   ],
   "difficulty": "foundation",
   "contexts": [

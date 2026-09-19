@@ -53,23 +53,23 @@
     {
       "id": "c8",
       "group": "Que vaut la variable après ces lignes ?",
-      "label": "int h = (6 & 3) | (1 << 2);   → h",
+      "label": "int h = (17 / 5) * (17 % 5);   → h",
       "type": "int",
       "answer": "6"
     },
     {
       "id": "c9",
       "group": "Que vaut la variable après ces lignes ?",
-      "label": "int i = ~7;   → i",
+      "label": "int i = 0; if (i = 3) i = i + 1;   → i",
       "type": "int",
-      "answer": "-8"
+      "answer": "4"
     },
     {
       "id": "c10",
       "group": "Que vaut la variable après ces lignes ?",
-      "label": "int j = (20 >> 2) << 1;   → j",
+      "label": "int j = 5; j = j / 2.0;   → j",
       "type": "int",
-      "answer": "10"
+      "answer": "2"
     }
   ]
 }
