@@ -12,6 +12,7 @@
     "tp11-ex7"
   ],
   "release": {
-    "state": "available"
+    "state": "scheduled",
+    "available_from": "2026-11-13T13:26:39-04:00"
   }
 }

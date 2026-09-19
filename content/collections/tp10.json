@@ -8,6 +8,7 @@
     "tp10-ex6"
   ],
   "release": {
-    "state": "available"
+    "state": "scheduled",
+    "available_from": "2026-11-06T13:26:39-04:00"
   }
 }

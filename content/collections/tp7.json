@@ -9,6 +9,7 @@
     "tp7-ex4"
   ],
   "release": {
-    "state": "available"
+    "state": "scheduled",
+    "available_from": "2026-10-16T13:26:39-04:00"
   }
 }
