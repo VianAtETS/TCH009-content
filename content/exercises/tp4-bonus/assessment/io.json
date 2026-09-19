@@ -2,55 +2,255 @@
   "max_source_chars": 800,
   "cases": [
     {
-      "stdin": "A\n",
-      "contains": "majuscule",
-      "absent": [
-        "minuscule",
-        "pas une lettre"
-      ]
-    },
-    {
-      "stdin": "Q\n",
-      "contains": "majuscule",
-      "absent": [
-        "minuscule",
-        "pas une lettre"
-      ]
-    },
-    {
-      "stdin": "Z\n",
-      "contains": "majuscule",
-      "absent": [
-        "minuscule",
-        "pas une lettre"
-      ]
-    },
-    {
-      "stdin": "z\n",
-      "contains": "minuscule",
+      "stdin": "\u0000\n",
+      "contains": "pas une lettre",
       "absent": [
         "majuscule",
-        "pas une lettre"
+        "minuscule"
       ]
     },
     {
-      "stdin": "m\n",
-      "contains": "minuscule",
+      "stdin": "\u0001\n",
+      "contains": "pas une lettre",
       "absent": [
         "majuscule",
-        "pas une lettre"
+        "minuscule"
       ]
     },
     {
-      "stdin": "a\n",
-      "contains": "minuscule",
+      "stdin": "\u0002\n",
+      "contains": "pas une lettre",
       "absent": [
         "majuscule",
-        "pas une lettre"
+        "minuscule"
       ]
     },
     {
-      "stdin": "7\n",
+      "stdin": "\u0003\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0004\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0005\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0006\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0007\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\b\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u000b\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\f\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u000e\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u000f\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0010\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0011\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0012\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0013\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0014\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0015\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0016\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0017\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0018\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u0019\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001a\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001b\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001c\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001d\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001e\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\u001f\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": " \n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "!\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "#\n",
       "contains": "pas une lettre",
       "absent": [
         "majuscule",
@@ -66,7 +266,719 @@
       ]
     },
     {
+      "stdin": "%\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "&\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "'\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "(\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ")\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "*\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "+\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ",\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "-\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ".\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "/\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "0\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "1\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "2\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "3\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "4\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "5\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "6\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "7\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "8\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "9\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ":\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ";\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "<\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "=\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": ">\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "?\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "@\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "A\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "B\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "C\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "D\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "E\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "F\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "G\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "H\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "I\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "J\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "K\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "L\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "M\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "N\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "O\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "P\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "Q\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "R\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "S\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "T\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "U\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "V\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "W\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "X\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "Y\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "Z\n",
+      "contains": "majuscule",
+      "absent": [
+        "minuscule",
+        "pas une lettre"
+      ]
+    },
+    {
       "stdin": "[\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "]\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "^\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "_\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "`\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "a\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "b\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "c\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "d\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "e\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "f\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "g\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "h\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "i\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "j\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "k\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "l\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "m\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "n\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "o\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "p\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "q\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "r\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "s\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "t\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "u\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "v\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "w\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "x\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "y\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "z\n",
+      "contains": "minuscule",
+      "absent": [
+        "majuscule",
+        "pas une lettre"
+      ]
+    },
+    {
+      "stdin": "{\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "|\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "}\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "~\n",
+      "contains": "pas une lettre",
+      "absent": [
+        "majuscule",
+        "minuscule"
+      ]
+    },
+    {
+      "stdin": "\n",
       "contains": "pas une lettre",
       "absent": [
         "majuscule",
