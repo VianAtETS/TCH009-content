@@ -30,19 +30,19 @@
     },
     {
       "stdin": "2026\n",
-      "contains": "pas palindrome"
+      "contains": "normale"
     },
     {
       "stdin": "1000\n",
-      "contains": "pas palindrome"
+      "contains": "normale"
     },
     {
       "stdin": "2020\n",
-      "contains": "pas palindrome"
+      "contains": "normale"
     },
     {
       "stdin": "12\n",
-      "contains": "pas palindrome"
+      "contains": "normale"
     }
   ]
 }
