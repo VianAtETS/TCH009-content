@@ -1,0 +1,26 @@
+{
+  "label": "IEEE 754",
+  "questions": [
+    {
+      "id": "signe",
+      "group": "89,25",
+      "label": "Signe (1 bit)",
+      "type": "bin",
+      "answer": "0"
+    },
+    {
+      "id": "exposant",
+      "group": "89,25",
+      "label": "Exposant (8 bits)",
+      "type": "bin8",
+      "answer": "10000101"
+    },
+    {
+      "id": "mantisse",
+      "group": "89,25",
+      "label": "Mantisse (23 bits)",
+      "type": "bin",
+      "answer": "01100101"
+    }
+  ]
+}
