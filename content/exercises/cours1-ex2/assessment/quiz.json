@@ -4,6 +4,8 @@
     {
       "id": "sv",
       "group": "-84 sur 8 bits",
+      "row": "-84",
+      "col": "Signe-valeur",
       "label": "Signe-valeur",
       "type": "bin8",
       "answer": "11010100"
@@ -11,6 +13,8 @@
     {
       "id": "c1",
       "group": "-84 sur 8 bits",
+      "row": "-84",
+      "col": "Complément à 1",
       "label": "Complément à 1",
       "type": "bin8",
       "answer": "10101011"
@@ -18,6 +22,8 @@
     {
       "id": "c2",
       "group": "-84 sur 8 bits",
+      "row": "-84",
+      "col": "Complément à 2",
       "label": "Complément à 2",
       "type": "bin8",
       "answer": "10101100"

@@ -4,13 +4,18 @@
     {
       "id": "signe",
       "group": "89,25",
+      "row": "89,25",
+      "col": "Signe (1 bit)",
       "label": "Signe (1 bit)",
       "type": "bin",
+      "width": 1,
       "answer": "0"
     },
     {
       "id": "exposant",
       "group": "89,25",
+      "row": "89,25",
+      "col": "Exposant (8 bits)",
       "label": "Exposant (8 bits)",
       "type": "bin8",
       "answer": "10000101"
@@ -18,8 +23,11 @@
     {
       "id": "mantisse",
       "group": "89,25",
+      "row": "89,25",
+      "col": "Mantisse (23 bits)",
       "label": "Mantisse (23 bits)",
       "type": "bin",
+      "width": 23,
       "answer": "01100101"
     }
   ]
