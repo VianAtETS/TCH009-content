@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours4-ex1",
+  "title": "Ex.1 factorielle",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-22T13:26:39-04:00"
+  },
+  "skills": [
+    "while",
+    "arithmetic-operators",
+    "variables",
+    "types",
+    "scanf",
+    "printf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

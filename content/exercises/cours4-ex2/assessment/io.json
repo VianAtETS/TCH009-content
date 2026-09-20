@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "stdin": "7\n",
+      "contains": "est premier",
+      "absent": [
+        "pas premier"
+      ]
+    },
+    {
+      "stdin": "12\n",
+      "contains": "pas premier"
+    },
+    {
+      "stdin": "2\n",
+      "contains": "est premier",
+      "absent": [
+        "pas premier"
+      ]
+    },
+    {
+      "stdin": "1\n",
+      "contains": "pas premier"
+    },
+    {
+      "stdin": "0\n",
+      "contains": "pas premier"
+    },
+    {
+      "stdin": "9\n",
+      "contains": "pas premier"
+    },
+    {
+      "stdin": "13\n",
+      "contains": "est premier",
+      "absent": [
+        "pas premier"
+      ]
+    }
+  ]
+}

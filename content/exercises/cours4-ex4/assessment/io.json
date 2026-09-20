@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "4 est pair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "7 est impair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "-8 est pair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "-3 est impair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "36 est pair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "51 est impair"
+    },
+    {
+      "stdin": "4\n7\n15\n-3\n22\n-8\n51\n9\n36\n-13\n",
+      "contains": "-13 est impair"
+    }
+  ]
+}

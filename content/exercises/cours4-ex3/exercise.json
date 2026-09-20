@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "cours4-ex3",
+  "title": "Ex.3 les nombres pairs de 0 à 100",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-22T13:26:39-04:00"
+  },
+  "skills": [
+    "for",
+    "printf"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}
