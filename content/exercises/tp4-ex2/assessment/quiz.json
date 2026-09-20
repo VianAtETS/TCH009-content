@@ -3,44 +3,60 @@
   "questions": [
     {
       "id": "f1-signe",
-      "group": "Nombre 1 : -12.625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "-12,625",
+      "col": "Signe (1 bit)",
       "label": "Signe (1 bit)",
       "type": "bin",
+      "width": 1,
       "answer": "1"
     },
     {
       "id": "f1-exposant",
-      "group": "Nombre 1 : -12.625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "-12,625",
+      "col": "Exposant biaisé (8 bits)",
       "label": "Exposant biaisé (8 bits)",
       "type": "bin8",
       "answer": "10000010"
     },
     {
       "id": "f1-mantisse",
-      "group": "Nombre 1 : -12.625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "-12,625",
+      "col": "Mantisse (23 bits)",
       "label": "Mantisse (23 bits)",
       "type": "bin",
+      "width": 23,
       "answer": "100101"
     },
     {
       "id": "f2-signe",
-      "group": "Nombre 2 : 0.15625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "0,15625",
+      "col": "Signe (1 bit)",
       "label": "Signe (1 bit)",
       "type": "bin",
+      "width": 1,
       "answer": "0"
     },
     {
       "id": "f2-exposant",
-      "group": "Nombre 2 : 0.15625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "0,15625",
+      "col": "Exposant biaisé (8 bits)",
       "label": "Exposant biaisé (8 bits)",
       "type": "bin8",
       "answer": "01111100"
     },
     {
       "id": "f2-mantisse",
-      "group": "Nombre 2 : 0.15625",
+      "group": "IEEE 754 simple précision (32 bits)",
+      "row": "0,15625",
+      "col": "Mantisse (23 bits)",
       "label": "Mantisse (23 bits)",
       "type": "bin",
+      "width": 23,
       "answer": "01"
     }
   ]

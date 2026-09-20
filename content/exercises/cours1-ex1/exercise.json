@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
   "id": "cours1-ex1",
-  "title": "Ex.1 conversions binaire et hexadécimale",
+  "title": "Quiz du cours 1 : conversions, entiers signés, IEEE 754",
   "release": {
     "state": "scheduled",
     "available_from": "2026-09-01T13:26:39-04:00"
   },
   "skills": [
     "number-systems",
-    "binary-hexadecimal"
+    "binary-hexadecimal",
+    "types"
   ],
-  "difficulty": "intro",
+  "difficulty": "foundation",
   "contexts": [
     "computing"
   ]

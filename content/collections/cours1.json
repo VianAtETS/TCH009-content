@@ -3,9 +3,7 @@
   "id": "cours1",
   "title": "Cours 1",
   "items": [
-    "cours1-ex1",
-    "cours1-ex2",
-    "cours1-ex3"
+    "cours1-ex1"
   ],
   "release": {
     "state": "scheduled",
