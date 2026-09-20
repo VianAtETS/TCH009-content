@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cours2-ex2",
+  "title": "Ex.2 salaire à verser",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-08T13:26:39-04:00"
+  },
+  "skills": [
+    "variables",
+    "types",
+    "arithmetic-operators",
+    "scanf",
+    "printf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ]
+}
