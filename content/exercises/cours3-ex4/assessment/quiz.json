@@ -1,0 +1,61 @@
+{
+  "label": "Encodage hexadécimal",
+  "questions": [
+    {
+      "id": "q1",
+      "group": "unsigned char a = 250 + 10;",
+      "label": "Valeur de a en hexadécimal",
+      "type": "hex8",
+      "answer": "04"
+    },
+    {
+      "id": "q2",
+      "group": "char b = 200;",
+      "label": "Valeur de b en hexadécimal (motif binaire stocké)",
+      "type": "hex8",
+      "answer": "C8"
+    },
+    {
+      "id": "q3",
+      "group": "unsigned char c = 0xF3 & 0x0F;",
+      "label": "Valeur de c en hexadécimal",
+      "type": "hex8",
+      "answer": "03"
+    },
+    {
+      "id": "q4",
+      "group": "unsigned char d = (unsigned char)(0xC0 << 2);",
+      "label": "Valeur de d en hexadécimal",
+      "type": "hex8",
+      "answer": "00"
+    },
+    {
+      "id": "q5",
+      "group": "unsigned short e = 0x1234 ^ 0x0FF0;",
+      "label": "Valeur de e en hexadécimal",
+      "type": "hex8",
+      "answer": "1DC4"
+    },
+    {
+      "id": "q6",
+      "group": "unsigned short f = 65530 + 10;",
+      "label": "Valeur de f en hexadécimal",
+      "type": "hex8",
+      "answer": "0004"
+    },
+    {
+      "id": "q7",
+      "group": "unsigned char g = 0x0A | 0x50;",
+      "label": "Valeur de g en hexadécimal",
+      "type": "hex8",
+      "answer": "5A"
+    },
+    {
+      "id": "q8",
+      "group": "unsigned char h = (unsigned char)(~0x0F);",
+      "label": "Valeur de h en hexadécimal",
+      "type": "hex8",
+      "answer": "F0"
+    }
+  ]
+}

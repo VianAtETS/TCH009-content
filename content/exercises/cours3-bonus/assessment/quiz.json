@@ -1,0 +1,12 @@
+{
+  "label": "Que vaut x ?",
+  "questions": [
+    {
+      "id": "x",
+      "group": "x = -x * y++ && x + 2 <= x | 6 - y;",
+      "label": "Valeur finale de x",
+      "type": "int",
+      "answer": "0"
+    }
+  ]
+}

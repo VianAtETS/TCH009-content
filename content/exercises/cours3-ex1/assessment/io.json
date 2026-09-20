@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "stdin": "3\n7\n",
+      "expect": [
+        7
+      ]
+    },
+    {
+      "stdin": "10\n4\n",
+      "expect": [
+        10
+      ]
+    },
+    {
+      "stdin": "5\n5\n",
+      "expect": [
+        5
+      ]
+    },
+    {
+      "stdin": "-8\n-2\n",
+      "expect": [
+        -2
+      ]
+    }
+  ]
+}

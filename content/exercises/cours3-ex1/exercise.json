@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex1",
+  "title": "Ex.1 le plus grand de deux valeurs",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  },
+  "skills": [
+    "conditions",
+    "variables",
+    "scanf"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ]
+}

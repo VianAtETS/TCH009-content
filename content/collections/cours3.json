@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours3",
+  "title": "Cours 3",
+  "items": [
+    "cours3-ex1",
+    "cours3-ex2",
+    "cours3-ex3",
+    "cours3-ex4",
+    "cours3-ex5",
+    "cours3-ex6",
+    "cours3-bonus"
+  ],
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  }
+}

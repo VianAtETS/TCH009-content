@@ -1,0 +1,101 @@
+{
+  "label": "Opérateurs C",
+  "questions": [
+    {
+      "id": "op-mod",
+      "group": "Opérateurs",
+      "label": "%",
+      "type": "choice",
+      "options": ["Reste de la division (modulo)", "Addition", "Soustraction", "Division"],
+      "answer": "Reste de la division (modulo)"
+    },
+    {
+      "id": "op-and",
+      "group": "Opérateurs",
+      "label": "&",
+      "type": "choice",
+      "options": ["ET binaire (bit à bit)", "OU binaire (bit à bit)", "Addition", "Division"],
+      "answer": "ET binaire (bit à bit)"
+    },
+    {
+      "id": "op-or",
+      "group": "Opérateurs",
+      "label": "|",
+      "type": "choice",
+      "options": ["ET binaire (bit à bit)", "OU exclusif binaire (XOR)", "Modulo", "OU binaire (bit à bit)"],
+      "answer": "OU binaire (bit à bit)"
+    },
+    {
+      "id": "op-xor",
+      "group": "Opérateurs",
+      "label": "^",
+      "type": "choice",
+      "options": ["ET binaire (bit à bit)", "OU exclusif binaire (XOR)", "OU binaire (bit à bit)", "Décalage à gauche"],
+      "answer": "OU exclusif binaire (XOR)"
+    },
+    {
+      "id": "op-not",
+      "group": "Opérateurs",
+      "label": "~",
+      "type": "choice",
+      "options": ["Négation logique", "OU binaire (bit à bit)", "Complément binaire (NON bit à bit)", "Décalage à droite"],
+      "answer": "Complément binaire (NON bit à bit)"
+    },
+    {
+      "id": "op-shl",
+      "group": "Opérateurs",
+      "label": "<<",
+      "type": "choice",
+      "options": ["Décalage à droite", "Multiplication", "Décalage à gauche", "ET binaire (bit à bit)"],
+      "answer": "Décalage à gauche"
+    },
+    {
+      "id": "op-shr",
+      "group": "Opérateurs",
+      "label": ">>",
+      "type": "choice",
+      "options": ["Décalage à gauche", "Décalage à droite", "Division", "OU binaire (bit à bit)"],
+      "answer": "Décalage à droite"
+    },
+    {
+      "id": "op-land",
+      "group": "Opérateurs",
+      "label": "&&",
+      "type": "choice",
+      "options": ["ET logique", "OU logique", "ET binaire (bit à bit)", "Test d'égalité"],
+      "answer": "ET logique"
+    },
+    {
+      "id": "op-lor",
+      "group": "Opérateurs",
+      "label": "||",
+      "type": "choice",
+      "options": ["ET logique", "OU binaire (bit à bit)", "OU logique", "Différent de"],
+      "answer": "OU logique"
+    },
+    {
+      "id": "op-eq",
+      "group": "Opérateurs",
+      "label": "==",
+      "type": "choice",
+      "options": ["Test d'égalité", "Affectation", "Différent de", "ET logique"],
+      "answer": "Test d'égalité"
+    },
+    {
+      "id": "op-inc",
+      "group": "Opérateurs",
+      "label": "++",
+      "type": "choice",
+      "options": ["Décrémentation", "Addition", "Incrémentation", "Affectation"],
+      "answer": "Incrémentation"
+    },
+    {
+      "id": "op-div",
+      "group": "Opérateurs",
+      "label": "/",
+      "type": "choice",
+      "options": ["Division (quotient entier)", "Reste de la division (modulo)", "Multiplication", "Soustraction"],
+      "answer": "Division (quotient entier)"
+    }
+  ]
+}

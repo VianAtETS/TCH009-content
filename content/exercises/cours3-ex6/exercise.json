@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex6",
+  "title": "Ex.6 prix d'un billet selon l'âge",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  },
+  "skills": [
+    "conditions",
+    "arithmetic-operators",
+    "variables",
+    "types",
+    "scanf",
+    "printf"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

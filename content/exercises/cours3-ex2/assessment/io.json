@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "stdin": "220\n",
+      "contains": "pas de sens"
+    },
+    {
+      "stdin": "0\n",
+      "contains": "pas de sens"
+    },
+    {
+      "stdin": "-50\n",
+      "contains": "pas de sens"
+    },
+    {
+      "stdin": "50\n",
+      "contains": "a du sens",
+      "absent": [
+        "pas de sens"
+      ]
+    },
+    {
+      "stdin": "1\n",
+      "contains": "a du sens",
+      "absent": [
+        "pas de sens"
+      ]
+    },
+    {
+      "stdin": "100\n",
+      "contains": "a du sens",
+      "absent": [
+        "pas de sens"
+      ]
+    },
+    {
+      "stdin": "0.5\n",
+      "contains": "pas de sens"
+    }
+  ]
+}

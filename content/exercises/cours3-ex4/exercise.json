@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex4",
+  "title": "Ex.4 encodage en hexadécimal",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal",
+    "types",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

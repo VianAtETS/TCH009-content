@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex5",
+  "title": "Ex.5 impôt progressif par paliers",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  },
+  "skills": [
+    "conditions",
+    "arithmetic-operators",
+    "variables",
+    "types",
+    "scanf",
+    "printf"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

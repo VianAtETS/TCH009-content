@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours3-bonus",
+  "title": "Bonus : précédence et court-circuit",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:26:39-04:00"
+  },
+  "skills": [
+    "arithmetic-operators",
+    "boolean-logic",
+    "variables"
+  ],
+  "difficulty": "advanced",
+  "bonus": true,
+  "contexts": [
+    "computing"
+  ]
+}
