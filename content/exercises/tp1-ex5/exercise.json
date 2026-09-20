@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex5",
+  "title": "Ex.5 décimal vers signe-valeur et complément à 2 (8 bits)",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

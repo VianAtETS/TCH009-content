@@ -1,0 +1,47 @@
+{
+  "label": "Ex.2 décimal vers hexadécimal",
+  "questions": [
+    {
+      "id": "e2-23",
+      "group": "",
+      "label": "23",
+      "type": "hex8",
+      "answer": "17"
+    },
+    {
+      "id": "e2-167",
+      "group": "",
+      "label": "167",
+      "type": "hex8",
+      "answer": "A7"
+    },
+    {
+      "id": "e2-128",
+      "group": "",
+      "label": "128",
+      "type": "hex8",
+      "answer": "80"
+    },
+    {
+      "id": "e2-64",
+      "group": "",
+      "label": "64",
+      "type": "hex8",
+      "answer": "40"
+    },
+    {
+      "id": "e2-32",
+      "group": "",
+      "label": "32",
+      "type": "hex8",
+      "answer": "20"
+    },
+    {
+      "id": "e2-16",
+      "group": "",
+      "label": "16",
+      "type": "hex8",
+      "answer": "10"
+    }
+  ]
+}

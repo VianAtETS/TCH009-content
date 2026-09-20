@@ -1,0 +1,47 @@
+{
+  "label": "Ex.1 décimal vers binaire (8 bits)",
+  "questions": [
+    {
+      "id": "e1-23",
+      "group": "",
+      "label": "23",
+      "type": "bin8",
+      "answer": "00010111"
+    },
+    {
+      "id": "e1-167",
+      "group": "",
+      "label": "167",
+      "type": "bin8",
+      "answer": "10100111"
+    },
+    {
+      "id": "e1-128",
+      "group": "",
+      "label": "128",
+      "type": "bin8",
+      "answer": "10000000"
+    },
+    {
+      "id": "e1-64",
+      "group": "",
+      "label": "64",
+      "type": "bin8",
+      "answer": "01000000"
+    },
+    {
+      "id": "e1-32",
+      "group": "",
+      "label": "32",
+      "type": "bin8",
+      "answer": "00100000"
+    },
+    {
+      "id": "e1-16",
+      "group": "",
+      "label": "16",
+      "type": "bin8",
+      "answer": "00010000"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex6",
+  "title": "Ex.6 vers décimal, selon l'encodage",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

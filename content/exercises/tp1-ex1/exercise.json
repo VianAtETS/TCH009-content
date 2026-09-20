@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex1",
+  "title": "Ex.1 décimal vers binaire (8 bits)",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

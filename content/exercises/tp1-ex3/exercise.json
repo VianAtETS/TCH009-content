@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp1",
-  "title": "Encodage binaire, hexadécimal et entiers signés",
+  "id": "tp1-ex3",
+  "title": "Ex.3 binaire vers décimal",
   "release": {
     "state": "available"
   },

@@ -1,0 +1,33 @@
+{
+  "label": "Ex.4 binaire vers hexadécimal",
+  "questions": [
+    {
+      "id": "e4-b1",
+      "group": "",
+      "label": "10110001",
+      "type": "hex8",
+      "answer": "B1"
+    },
+    {
+      "id": "e4-b2",
+      "group": "",
+      "label": "10101010",
+      "type": "hex8",
+      "answer": "AA"
+    },
+    {
+      "id": "e4-b3",
+      "group": "",
+      "label": "00001000",
+      "type": "hex8",
+      "answer": "08"
+    },
+    {
+      "id": "e4-b4",
+      "group": "",
+      "label": "00000010",
+      "type": "hex8",
+      "answer": "02"
+    }
+  ]
+}

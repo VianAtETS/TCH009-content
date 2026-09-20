@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex4",
+  "title": "Ex.4 binaire vers hexadécimal",
+  "release": {
+    "state": "available"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

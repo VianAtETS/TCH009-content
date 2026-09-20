@@ -1,0 +1,77 @@
+{
+  "label": "Ex.5 décimal vers signe-valeur et complément à 2 (8 bits)",
+  "questions": [
+    {
+      "id": "e5-m45-sv",
+      "group": "",
+      "row": "-45",
+      "col": "signe-valeur",
+      "label": "-45 en signe-valeur",
+      "type": "bin8",
+      "answer": "10101101"
+    },
+    {
+      "id": "e5-m45-c2",
+      "group": "",
+      "row": "-45",
+      "col": "complément à 2",
+      "label": "-45 en complément à 2",
+      "type": "bin8",
+      "answer": "11010011"
+    },
+    {
+      "id": "e5-55-sv",
+      "group": "",
+      "row": "55",
+      "col": "signe-valeur",
+      "label": "55 en signe-valeur",
+      "type": "bin8",
+      "answer": "00110111"
+    },
+    {
+      "id": "e5-55-c2",
+      "group": "",
+      "row": "55",
+      "col": "complément à 2",
+      "label": "55 en complément à 2",
+      "type": "bin8",
+      "answer": "00110111"
+    },
+    {
+      "id": "e5-m16-sv",
+      "group": "",
+      "row": "-16",
+      "col": "signe-valeur",
+      "label": "-16 en signe-valeur",
+      "type": "bin8",
+      "answer": "10010000"
+    },
+    {
+      "id": "e5-m16-c2",
+      "group": "",
+      "row": "-16",
+      "col": "complément à 2",
+      "label": "-16 en complément à 2",
+      "type": "bin8",
+      "answer": "11110000"
+    },
+    {
+      "id": "e5-66-sv",
+      "group": "",
+      "row": "66",
+      "col": "signe-valeur",
+      "label": "66 en signe-valeur",
+      "type": "bin8",
+      "answer": "01000010"
+    },
+    {
+      "id": "e5-66-c2",
+      "group": "",
+      "row": "66",
+      "col": "complément à 2",
+      "label": "66 en complément à 2",
+      "type": "bin8",
+      "answer": "01000010"
+    }
+  ]
+}

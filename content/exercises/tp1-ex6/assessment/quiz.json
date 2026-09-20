@@ -1,0 +1,113 @@
+{
+  "label": "Ex.6 vers décimal, selon l'encodage",
+  "questions": [
+    {
+      "id": "e6-b1-bin",
+      "group": "",
+      "row": "10110001",
+      "col": "binaire non signé",
+      "label": "10110001 lu en binaire non signé",
+      "type": "int",
+      "answer": "177"
+    },
+    {
+      "id": "e6-b1-sv",
+      "group": "",
+      "row": "10110001",
+      "col": "signe-valeur",
+      "label": "10110001 lu en signe-valeur",
+      "type": "int",
+      "answer": "-49"
+    },
+    {
+      "id": "e6-b1-c2",
+      "group": "",
+      "row": "10110001",
+      "col": "complément à 2",
+      "label": "10110001 lu en complément à 2",
+      "type": "int",
+      "answer": "-79"
+    },
+    {
+      "id": "e6-b2-bin",
+      "group": "",
+      "row": "01010100",
+      "col": "binaire non signé",
+      "label": "01010100 lu en binaire non signé",
+      "type": "int",
+      "answer": "84"
+    },
+    {
+      "id": "e6-b2-sv",
+      "group": "",
+      "row": "01010100",
+      "col": "signe-valeur",
+      "label": "01010100 lu en signe-valeur",
+      "type": "int",
+      "answer": "84"
+    },
+    {
+      "id": "e6-b2-c2",
+      "group": "",
+      "row": "01010100",
+      "col": "complément à 2",
+      "label": "01010100 lu en complément à 2",
+      "type": "int",
+      "answer": "84"
+    },
+    {
+      "id": "e6-b3-bin",
+      "group": "",
+      "row": "11000101",
+      "col": "binaire non signé",
+      "label": "11000101 lu en binaire non signé",
+      "type": "int",
+      "answer": "197"
+    },
+    {
+      "id": "e6-b3-sv",
+      "group": "",
+      "row": "11000101",
+      "col": "signe-valeur",
+      "label": "11000101 lu en signe-valeur",
+      "type": "int",
+      "answer": "-69"
+    },
+    {
+      "id": "e6-b3-c2",
+      "group": "",
+      "row": "11000101",
+      "col": "complément à 2",
+      "label": "11000101 lu en complément à 2",
+      "type": "int",
+      "answer": "-59"
+    },
+    {
+      "id": "e6-b4-bin",
+      "group": "",
+      "row": "00010110",
+      "col": "binaire non signé",
+      "label": "00010110 lu en binaire non signé",
+      "type": "int",
+      "answer": "22"
+    },
+    {
+      "id": "e6-b4-sv",
+      "group": "",
+      "row": "00010110",
+      "col": "signe-valeur",
+      "label": "00010110 lu en signe-valeur",
+      "type": "int",
+      "answer": "22"
+    },
+    {
+      "id": "e6-b4-c2",
+      "group": "",
+      "row": "00010110",
+      "col": "complément à 2",
+      "label": "00010110 lu en complément à 2",
+      "type": "int",
+      "answer": "22"
+    }
+  ]
+}
