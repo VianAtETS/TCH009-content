@@ -1,96 +1,40 @@
 {
-  "label": "Cours 1",
+  "label": "Conversions",
   "questions": [
     {
       "id": "q1",
-      "group": "Exercice 1 : conversions binaire et hexadécimale",
+      "group": "Conversions",
       "label": "23 en binaire (8 bits)",
       "type": "bin8",
       "answer": "00010111"
     },
     {
       "id": "q2",
-      "group": "Exercice 1 : conversions binaire et hexadécimale",
+      "group": "Conversions",
       "label": "167 en binaire (8 bits)",
       "type": "bin8",
       "answer": "10100111"
     },
     {
       "id": "q3",
-      "group": "Exercice 1 : conversions binaire et hexadécimale",
+      "group": "Conversions",
       "label": "200 en hexadécimal",
       "type": "hex8",
       "answer": "C8"
     },
     {
       "id": "q4",
-      "group": "Exercice 1 : conversions binaire et hexadécimale",
+      "group": "Conversions",
       "label": "45 en hexadécimal",
       "type": "hex8",
       "answer": "2D"
     },
     {
       "id": "q5",
-      "group": "Exercice 1 : conversions binaire et hexadécimale",
+      "group": "Conversions",
       "label": "100 en binaire (8 bits)",
       "type": "bin8",
       "answer": "01100100"
-    },
-    {
-      "id": "sv",
-      "group": "Exercice 2 : entiers signés sur 8 bits",
-      "row": "-84",
-      "col": "Signe-valeur",
-      "label": "Signe-valeur",
-      "type": "bin8",
-      "answer": "11010100"
-    },
-    {
-      "id": "c1",
-      "group": "Exercice 2 : entiers signés sur 8 bits",
-      "row": "-84",
-      "col": "Complément à 1",
-      "label": "Complément à 1",
-      "type": "bin8",
-      "answer": "10101011"
-    },
-    {
-      "id": "c2",
-      "group": "Exercice 2 : entiers signés sur 8 bits",
-      "row": "-84",
-      "col": "Complément à 2",
-      "label": "Complément à 2",
-      "type": "bin8",
-      "answer": "10101100"
-    },
-    {
-      "id": "signe",
-      "group": "Exercice 3 : IEEE 754 simple précision",
-      "row": "89,25",
-      "col": "Signe (1 bit)",
-      "label": "Signe (1 bit)",
-      "type": "bin",
-      "width": 1,
-      "answer": "0"
-    },
-    {
-      "id": "exposant",
-      "group": "Exercice 3 : IEEE 754 simple précision",
-      "row": "89,25",
-      "col": "Exposant (8 bits)",
-      "label": "Exposant (8 bits)",
-      "type": "bin8",
-      "answer": "10000101"
-    },
-    {
-      "id": "mantisse",
-      "group": "Exercice 3 : IEEE 754 simple précision",
-      "row": "89,25",
-      "col": "Mantisse (23 bits)",
-      "label": "Mantisse (23 bits)",
-      "type": "bin",
-      "width": 23,
-      "answer": "01100101"
     }
   ]
 }

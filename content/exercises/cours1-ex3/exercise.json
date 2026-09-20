@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours1-ex3",
+  "title": "Ex.3 IEEE 754 simple précision",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-01T13:26:39-04:00"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal",
+    "types"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}
