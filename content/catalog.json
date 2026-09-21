@@ -1,26 +1,89 @@
 {
   "schema_version": 1,
   "skills": [
-    "arithmetic-operators",
-    "arrays-1d",
-    "arrays-2d",
-    "binary-hexadecimal",
-    "boolean-logic",
-    "conditions",
-    "do-while",
-    "for",
-    "functions",
-    "libraries",
-    "number-systems",
-    "parameters",
-    "pointers",
-    "printf",
-    "return-values",
-    "scanf",
-    "strings",
-    "switch",
-    "types",
-    "variables",
-    "while"
+    {
+      "id": "arithmetic-operators",
+      "label": "opérateurs"
+    },
+    {
+      "id": "arrays-1d",
+      "label": "tableaux"
+    },
+    {
+      "id": "arrays-2d",
+      "label": "tableaux 2D"
+    },
+    {
+      "id": "binary-hexadecimal",
+      "label": "binaire et hexadécimal"
+    },
+    {
+      "id": "boolean-logic",
+      "label": "logique booléenne"
+    },
+    {
+      "id": "conditions",
+      "label": "conditions"
+    },
+    {
+      "id": "do-while",
+      "label": "boucles do/while"
+    },
+    {
+      "id": "for",
+      "label": "boucles for"
+    },
+    {
+      "id": "functions",
+      "label": "fonctions"
+    },
+    {
+      "id": "libraries",
+      "label": "bibliothèques"
+    },
+    {
+      "id": "number-systems",
+      "label": "systèmes de nombres"
+    },
+    {
+      "id": "parameters",
+      "label": "paramètres"
+    },
+    {
+      "id": "pointers",
+      "label": "pointeurs"
+    },
+    {
+      "id": "printf",
+      "label": "printf"
+    },
+    {
+      "id": "return-values",
+      "label": "retours"
+    },
+    {
+      "id": "scanf",
+      "label": "scanf"
+    },
+    {
+      "id": "strings",
+      "label": "chaînes"
+    },
+    {
+      "id": "switch",
+      "label": "switch"
+    },
+    {
+      "id": "types",
+      "label": "types"
+    },
+    {
+      "id": "variables",
+      "label": "variables"
+    },
+    {
+      "id": "while",
+      "label": "boucles while"
+    }
   ]
 }
