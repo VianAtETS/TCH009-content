@@ -1,4 +1,4 @@
-Écrivez un programme qui calcule la surface d’un rectangle.
+Écrivez un programme qui calcule la surface d'un rectangle.
 
 La `longueur` et la `largeur` du rectangle ainsi que la `surface` calculée seront stockées dans des variables.
 
