@@ -14,6 +14,7 @@
     "printf"
   ],
   "difficulty": "foundation",
+  "bonus": true,
   "contexts": [
     "computing"
   ]
