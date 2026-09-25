@@ -43,6 +43,94 @@
     {
       "stdin": "12\n",
       "contains": "normale"
+    },
+    {
+      "stdin": "55\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "34\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "121\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "123\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "12321\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "12345\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "123321\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "123456\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "1234321\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "1234567\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "12344321\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "12345678\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "123454321\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "123456789\n",
+      "contains": "normale"
+    },
+    {
+      "stdin": "4294884924\n",
+      "contains": "palindrome",
+      "absent": [
+        "pas"
+      ]
+    },
+    {
+      "stdin": "4294967295\n",
+      "contains": "normale"
     }
   ]
 }
