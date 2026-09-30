@@ -2,7 +2,7 @@
   "files": [
     {
       "name": "submission.c",
-      "template": "/* ********************************************\nFichier : main.c (exercice1 - TP5)\nAuteur : <Votre nom>\nDescription : Programme qui lance cinq dés à six faces\n******************************************** */\n#include <stdio.h>  // pour printf\n#include <stdlib.h> // pour EXIT_SUCCESS, rand et srand\n#include <time.h>   // pour time\n\n/* Retourne un entier au hasard entre min et max (inclus). */\nint nb_aleatoire(int min, int max) {\n    return min + (int)(rand() / (RAND_MAX + 0.001) * (max - min + 1));\n}\n\nint main(void) {\n    // Initialisation du générateur de nombres aléatoires (une seule fois)\n    srand((unsigned int) time(NULL));\n    rand();\n\n    // À toi de jouer : lance cinq dés et affiche leurs valeurs.\n\n    return EXIT_SUCCESS;\n}\n"
+      "template": "#include <stdio.h>  // pour printf\n#include <stdlib.h> // pour EXIT_SUCCESS, rand et srand\n#include <time.h>   // pour time\n\n/* Retourne un entier au hasard entre min et max (inclus). */\nint nb_aleatoire(int min, int max) {\n    return min + (int)(rand() / (RAND_MAX + 0.001) * (max - min + 1));\n}\n\nint main(void) {\n    // Initialisation du générateur de nombres aléatoires (une seule fois)\n    srand((unsigned int) time(NULL));\n    rand();\n\n    // À toi de jouer : lance cinq dés et affiche leurs valeurs.\n\n    return EXIT_SUCCESS;\n}\n"
     }
   ]
 }
