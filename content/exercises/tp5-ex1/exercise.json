@@ -1,12 +1,13 @@
 {
     "schema_version": 1,
     "id": "tp5-ex1",
-    "title": "Ex.1 lancer cinq des",
+    "title": "Ex.1 Préambule : lancer cinq dés",
     "release": {
         "state": "scheduled",
         "available_from": "2026-10-02T13:26:39-04:00"
     },
     "skills": [
+        "functions",
         "for",
         "libraries",
         "variables"

@@ -1,11 +1,25 @@
-Lance cinq des a six faces et affiche les cinq valeurs obtenues. Le programme ne saisit rien au clavier.
+## Préambule : ta première fonction
 
-Utilise la fonction nb_aleatoire ci-dessous (`rand()` et `srand()` sont dans `stdlib.h`, `time()` dans `time.h`), et n'oublie pas `srand(time(NULL))` au debut du programme.
+Le programme de départ est déjà dans l'éditeur. Au-dessus de `main`, il contient une **fonction** : `nb_aleatoire`. Une fonction est un bout de code qui porte un nom. On lui donne des valeurs, ses **paramètres**, et elle renvoie un résultat, sa **valeur de retour**.
 
 ```c
-int nb_aleatoire(int min, int max) {
-    return min + rand() % (max - min + 1);
-}
+int nb_aleatoire(int min, int max);
 ```
 
-Le test verifie qu'il y a bien cinq valeurs entre 1 et 6 : les valeurs elles-memes sont imprevisibles.
+- le `int` devant le nom : elle renvoie un nombre entier ;
+- `min` et `max` : ses deux paramètres, les bornes du tirage, toutes deux incluses ;
+- pas besoin de comprendre ce qu'il y a entre ses accolades pour t'en servir.
+
+Pour l'utiliser, on l'**appelle** par son nom en donnant une valeur à chaque paramètre, puis on range le résultat comme n'importe quelle valeur :
+
+```c
+int de = nb_aleatoire(1, 6); // un nombre entre 1 et 6
+```
+
+## Ton travail
+
+Complète `main` pour lancer cinq dés à six faces et afficher les cinq valeurs obtenues sur une ligne, par exemple `3 6 1 1 4`.
+
+La ligne `srand(time(NULL))` au début de `main` initialise le hasard : c'est grâce à elle que chaque exécution donne des dés différents. Elle ne doit s'exécuter qu'une seule fois, ne la mets donc pas dans ta boucle.
+
+Le test vérifie qu'il y a bien cinq valeurs entre 1 et 6 : les valeurs elles-mêmes sont imprévisibles.
