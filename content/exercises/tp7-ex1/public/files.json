@@ -1,12 +1,10 @@
 {
   "files": [
     {
-      "name": "calendrier.h",
-      "template": "#ifndef CALENDRIER_H\n#define CALENDRIER_H\n\n/* Declarez ici les constantes VRAI, FAUX et ERREUR (1, 0 et -1),\n   puis le prototype de est_bissextile. */\n\n#endif /* CALENDRIER_H */\n"
+      "name": "calendrier.h"
     },
     {
-      "name": "calendrier.c",
-      "template": "#include \"calendrier.h\"\n\n/*\n * EST_BISSEXTILE\n * Determine si une annee est bissextile\n * ENTREES :\n *   - annee (entier) : L'annee a verifier\n * SORTIE : (entier) Valeur vraie si l'annee est bissextile, fausse sinon\n */\n"
+      "name": "calendrier.c"
     }
   ]
 }

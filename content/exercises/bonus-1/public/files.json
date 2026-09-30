@@ -1,8 +1,7 @@
 {
   "files": [
     {
-      "name": "submission.c",
-      "template": "// TCH009 - Bonus 1\n\n#include <stdio.h>\n#include <stdlib.h>\n\nint main(void) {\n\n\treturn EXIT_SUCCESS;\n}\n"
+      "name": "submission.c"
     }
   ]
 }
