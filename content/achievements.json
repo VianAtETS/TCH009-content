@@ -1,5 +1,25 @@
 {
   "schema_version": 1,
+  "lines": [
+    {"on": "practiced", "name": "Pratique", "color": "yellow"},
+    {"on": "solved", "name": "Réussites", "color": "orange"},
+    {"on": "complete", "name": "Tout réussi", "color": "red"},
+    {"on": "labs", "name": "Laboratoires", "color": "purple"},
+    {"on": "solved_io", "name": "Programmes complets", "color": "blue"},
+    {"on": "solved_unity", "name": "Modules", "color": "teal"},
+    {"on": "solved_quiz", "name": "Quiz", "color": "pink"},
+    {"on": "solved_intermediate", "name": "Intermédiaires", "color": "green"},
+    {"on": "solved_advanced", "name": "Avancés", "color": "red"},
+    {"on": "solved_bonus", "name": "Bonus", "color": "yellow"},
+    {"on": "skills", "name": "Compétences", "color": "green"},
+    {"on": "verifications", "name": "Vérifications", "color": "blue"},
+    {"on": "skills_verified", "name": "Compétences vérifiées", "color": "purple"},
+    {"on": "comebacks", "name": "Remontées", "color": "orange"},
+    {"on": "persevered", "name": "Persévérance", "color": "pink"},
+    {"on": "tests", "name": "Tests", "color": "teal"},
+    {"on": "days", "name": "Jours de pratique", "color": "blue"},
+    {"on": "cards", "name": "Cartes", "color": "red"}
+  ],
   "achievements": [
     {"id": "premier-test", "name": "Premier test", "description": "Tu as testé un exercice pour la première fois.", "on": "practiced", "threshold": 1},
     {"id": "vingt-exercices-pratiques", "name": "Vingt exercices pratiqués", "description": "Vingt exercices différents testés, réussis ou non.", "on": "practiced", "threshold": 20},
