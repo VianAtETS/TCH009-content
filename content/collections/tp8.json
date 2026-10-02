@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "tp8",
+  "title": "Révision intra 2",
+  "items": [
+    "tp8-ex3"
+  ],
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:26:39-04:00"
+  }
+}
