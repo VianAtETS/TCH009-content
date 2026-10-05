@@ -1,0 +1,12 @@
+{
+  "label": "Que vaut x ?",
+  "questions": [
+    {
+      "id": "x",
+      "group": "Affichage du programme",
+      "label": "x vaut",
+      "type": "int",
+      "answer": "18"
+    }
+  ]
+}
