@@ -1,14 +1,14 @@
-Écrivez la fonction C `force_gravite` qui reçoit la masse d'un objet (en kilogrammes) et retourne
-la force de gravité (le poids) qui s'exerce sur lui, en newtons.
+Écrivez la fonction C `force_gravite` qui reçoit la masse d'un objet (en kilogrammes) et retourne la force de gravité (le poids) qui s'exerce sur lui, en newtons.
 
 **Prototype imposé :**
 
-    double force_gravite(double masse);
+```c
+double force_gravite(double masse);
+```
 
 La force de gravité vaut `F = masse × g`, avec `g = 9,81 m/s²`.
 
-- Écrivez **uniquement la fonction** (pas de `main`, pas d'affichage). Les tests appellent votre
-  fonction et affichent le résultat avec `%.2f`.
+- Écrivez **uniquement la fonction** (pas de `main`, pas d'affichage). Les tests appellent votre fonction et affichent le résultat avec `%.2f`.
 
 **Par exemple :**
 
