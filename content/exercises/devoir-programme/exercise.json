@@ -5,7 +5,7 @@
   "summary": "Assembler main.c et matrac_lib.c -- c'est ce qui est remis.",
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-16T00:00:00-04:00"
+    "available_from": "2026-10-06T13:00:00-04:00"
   },
   "skills": [
     "functions",
