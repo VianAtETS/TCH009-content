@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex6",
+  "title": "Ex.6 plus grand commun diviseur",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "return-values",
+    "while",
+    "conditions"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex5",
+  "title": "Ex.5 propriétés d'une onde sonore",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "types"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "electrical"
+  ]
+}

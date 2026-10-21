@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex4",
+  "title": "Ex.4 nombre palindrome",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "return-values",
+    "while",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

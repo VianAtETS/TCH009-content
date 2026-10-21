@@ -4,7 +4,11 @@
   "title": "Cours 6",
   "items": [
     "cours6-ex1",
-    "cours6-ex2"
+    "cours6-ex2",
+    "cours6-ex3",
+    "cours6-ex4",
+    "cours6-ex5",
+    "cours6-ex6"
   ],
   "release": {
     "state": "scheduled",
