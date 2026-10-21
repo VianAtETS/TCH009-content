@@ -1,5 +1,4 @@
-double energie_mecanique(double masse, double vitesse, double hauteur)
-{
+double energie_mecanique(double masse, double vitesse, double hauteur) {
     const double G = 9.81;
 
     if (masse < 0)

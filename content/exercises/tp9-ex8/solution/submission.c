@@ -1,5 +1,4 @@
-int compter_dans_plage(int tableau[], int taille, int a, int b)
-{
+int compter_dans_plage(int tableau[], int taille, int a, int b) {
     if (a > b) {
         int temp = a;
         a = b;

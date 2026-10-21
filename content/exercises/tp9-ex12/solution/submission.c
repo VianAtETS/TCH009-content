@@ -1,5 +1,4 @@
-int repartir(double mesures[], int n, double min, double max, int nb_classes, int compte[])
-{
+int repartir(double mesures[], int n, double min, double max, int nb_classes, int compte[]) {
     double largeur = (max - min) / nb_classes;
     int hors = 0;
 

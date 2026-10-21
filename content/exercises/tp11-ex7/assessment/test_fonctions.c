@@ -13,39 +13,33 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_distance_minimale_triangle_3_4_5(void)
-{
+static void test_distance_minimale_triangle_3_4_5(void) {
     int p[3][2] = {{0, 0}, {3, 4}, {10, 10}};
     TEST_ASSERT_EQUAL_INT(5, distance_minimale(p, 3));
 }
 
-static void test_distance_minimale_axes(void)
-{
+static void test_distance_minimale_axes(void) {
     int p[3][2] = {{0, 0}, {0, 6}, {8, 0}};
     TEST_ASSERT_EQUAL_INT(6, distance_minimale(p, 3));
 }
 
-static void test_distance_minimale_deux_points_seulement(void)
-{
+static void test_distance_minimale_deux_points_seulement(void) {
     int p[2][2] = {{1, 1}, {4, 5}};
     TEST_ASSERT_EQUAL_INT(5, distance_minimale(p, 2));
 }
 
-static void test_distance_minimale_points_confondus(void)
-{
+static void test_distance_minimale_points_confondus(void) {
     int p[3][2] = {{2, 2}, {2, 2}, {9, 9}};
     TEST_ASSERT_EQUAL_INT(0, distance_minimale(p, 3));
 }
 
 /* The closest pair is neither the first point nor two neighbours. */
-static void test_distance_minimale_paire_quelconque(void)
-{
+static void test_distance_minimale_paire_quelconque(void) {
     int p[4][2] = {{0, 0}, {20, 0}, {9, 9}, {20, 5}};
     TEST_ASSERT_EQUAL_INT(5, distance_minimale(p, 4));
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_distance_minimale_triangle_3_4_5);
     RUN_TEST(test_distance_minimale_axes);

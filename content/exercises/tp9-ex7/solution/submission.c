@@ -1,5 +1,4 @@
-double moyenne_sans_extremes(int notes[], int taille)
-{
+double moyenne_sans_extremes(int notes[], int taille) {
     int somme = notes[0];
     int min = notes[0];
     int max = notes[0];

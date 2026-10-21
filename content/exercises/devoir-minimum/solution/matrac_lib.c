@@ -1,12 +1,10 @@
 #include "matrac_lib.h"
 #include <math.h>
 
-int minimum_tableau(double tableau[], int taille, double* minimum)
-{
+int minimum_tableau(double tableau[], int taille, double* minimum) {
     int i;
 
-    if (taille <= 0)
-    {
+    if (taille <= 0) {
         *minimum = 0.0;
         return 0;
     }

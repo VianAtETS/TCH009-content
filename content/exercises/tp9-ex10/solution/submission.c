@@ -1,5 +1,4 @@
-double moyenne_ponderee(double notes[], double poids[], int taille)
-{
+double moyenne_ponderee(double notes[], double poids[], int taille) {
     double somme = 0;
     double total_poids = 0;
 

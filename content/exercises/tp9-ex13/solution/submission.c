@@ -1,7 +1,6 @@
 #define TAILLE_MAX 100
 
-double mediane(int source[], int n)
-{
+double mediane(int source[], int n) {
     int copie[TAILLE_MAX];
 
     for (int i = 0; i < n; i++)

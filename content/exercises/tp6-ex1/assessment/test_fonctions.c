@@ -10,28 +10,23 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_zero_celcius_vaut_32_fahrenheit(void)
-{
+static void test_zero_celcius_vaut_32_fahrenheit(void) {
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 32.0, celcius_to_fahrenheit(0.0));
 }
 
-static void test_cent_celcius_vaut_212_fahrenheit(void)
-{
+static void test_cent_celcius_vaut_212_fahrenheit(void) {
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 212.0, celcius_to_fahrenheit(100.0));
 }
 
-static void test_moins_40_est_identique_dans_les_deux_echelles(void)
-{
+static void test_moins_40_est_identique_dans_les_deux_echelles(void) {
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, -40.0, celcius_to_fahrenheit(-40.0));
 }
 
-static void test_valeur_decimale(void)
-{
+static void test_valeur_decimale(void) {
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 98.6, celcius_to_fahrenheit(37.0));
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_zero_celcius_vaut_32_fahrenheit);
     RUN_TEST(test_cent_celcius_vaut_212_fahrenheit);

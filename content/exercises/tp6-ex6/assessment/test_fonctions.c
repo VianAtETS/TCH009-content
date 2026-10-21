@@ -10,28 +10,23 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_somme_chiffres_exemple(void)
-{
+static void test_somme_chiffres_exemple(void) {
     TEST_ASSERT_EQUAL_INT(19, somme_chiffres(15670));
 }
 
-static void test_somme_chiffres_un_seul_chiffre(void)
-{
+static void test_somme_chiffres_un_seul_chiffre(void) {
     TEST_ASSERT_EQUAL_INT(7, somme_chiffres(7));
 }
 
-static void test_somme_chiffres_de_zero(void)
-{
+static void test_somme_chiffres_de_zero(void) {
     TEST_ASSERT_EQUAL_INT(0, somme_chiffres(0));
 }
 
-static void test_somme_chiffres_tous_identiques(void)
-{
+static void test_somme_chiffres_tous_identiques(void) {
     TEST_ASSERT_EQUAL_INT(27, somme_chiffres(999));
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_somme_chiffres_exemple);
     RUN_TEST(test_somme_chiffres_un_seul_chiffre);

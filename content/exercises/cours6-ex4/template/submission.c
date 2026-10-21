@@ -2,7 +2,6 @@
 // Si votre code compile, vous pourrez accéder aux résultats des tests (via le bouton Tester)
 // Si votre code ne compile pas, vous devez lire ce que dit le compilateur.
 
-int est_palindrome(int n)
-{
+int est_palindrome(int n) {
 
 }

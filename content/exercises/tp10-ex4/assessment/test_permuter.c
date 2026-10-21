@@ -19,8 +19,7 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_permuter_echange_les_deux_valeurs(void)
-{
+static void test_permuter_echange_les_deux_valeurs(void) {
     int a = 12;
     int b = 34;
 
@@ -32,8 +31,7 @@ static void test_permuter_echange_les_deux_valeurs(void)
 
 /* Deux variables distinctes qui portent la meme valeur : rien ne doit
    bouger, et surtout rien ne doit etre perdu. */
-static void test_permuter_valeurs_identiques(void)
-{
+static void test_permuter_valeurs_identiques(void) {
     int a = 42;
     int b = 42;
 
@@ -43,8 +41,7 @@ static void test_permuter_valeurs_identiques(void)
     TEST_ASSERT_EQUAL_INT(42, b);
 }
 
-static void test_permuter_valeurs_negatives(void)
-{
+static void test_permuter_valeurs_negatives(void) {
     int a = -5;
     int b = 8;
     int c = -3;
@@ -59,8 +56,7 @@ static void test_permuter_valeurs_negatives(void)
     TEST_ASSERT_EQUAL_INT(-3, d);
 }
 
-static void test_permuter_avec_zero(void)
-{
+static void test_permuter_avec_zero(void) {
     int a = 0;
     int b = 15;
 
@@ -71,8 +67,7 @@ static void test_permuter_avec_zero(void)
 }
 
 /* Permuter deux fois de suite ramene chaque variable a sa valeur de depart. */
-static void test_permuter_deux_fois_revient_au_depart(void)
-{
+static void test_permuter_deux_fois_revient_au_depart(void) {
     int a = 7;
     int b = 91;
 
@@ -85,8 +80,7 @@ static void test_permuter_deux_fois_revient_au_depart(void)
 
 /* permuter recoit des ADRESSES, et deux cases d'un tableau en sont. Les
    cases voisines, elles, ne doivent pas bouger. */
-static void test_permuter_deux_cases_d_un_tableau(void)
-{
+static void test_permuter_deux_cases_d_un_tableau(void) {
     int tableau[5] = {10, 20, 30, 40, 50};
 
     permuter(&tableau[1], &tableau[3]);
@@ -98,8 +92,7 @@ static void test_permuter_deux_cases_d_un_tableau(void)
     TEST_ASSERT_EQUAL_INT(50, tableau[4]);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_permuter_echange_les_deux_valeurs);
     RUN_TEST(test_permuter_valeurs_identiques);

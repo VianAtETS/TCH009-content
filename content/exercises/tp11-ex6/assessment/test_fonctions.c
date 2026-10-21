@@ -13,8 +13,7 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_transposee_matrice_carree(void)
-{
+static void test_transposee_matrice_carree(void) {
     static double m[TAILLE_MAX][TAILLE_MAX], t[TAILLE_MAX][TAILLE_MAX];
     m[0][0] = 1; m[0][1] = 2;
     m[1][0] = 3; m[1][1] = 4;
@@ -25,8 +24,7 @@ static void test_transposee_matrice_carree(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 4.0, t[1][1]);
 }
 
-static void test_transposee_matrice_non_carree(void)
-{
+static void test_transposee_matrice_non_carree(void) {
     static double m[TAILLE_MAX][TAILLE_MAX], t[TAILLE_MAX][TAILLE_MAX];
     m[0][0] = 1; m[0][1] = 2; m[0][2] = 3;
     m[1][0] = 4; m[1][1] = 5; m[1][2] = 6;
@@ -39,8 +37,7 @@ static void test_transposee_matrice_non_carree(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 6.0, t[2][1]);
 }
 
-static void test_transposee_une_seule_ligne(void)
-{
+static void test_transposee_une_seule_ligne(void) {
     static double m[TAILLE_MAX][TAILLE_MAX], t[TAILLE_MAX][TAILLE_MAX];
     m[0][0] = 7; m[0][1] = 8;
     calculer_transposee(m, t, 1, 2);
@@ -48,8 +45,7 @@ static void test_transposee_une_seule_ligne(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 8.0, t[1][0]);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_transposee_matrice_carree);
     RUN_TEST(test_transposee_matrice_non_carree);

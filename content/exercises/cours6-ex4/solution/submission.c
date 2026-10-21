@@ -1,5 +1,4 @@
-int est_palindrome(int n)
-{
+int est_palindrome(int n) {
     if (n < 0)
         return 0;
 

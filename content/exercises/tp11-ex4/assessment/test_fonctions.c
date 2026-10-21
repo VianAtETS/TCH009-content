@@ -13,8 +13,7 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_addition_matrices_2x2(void)
-{
+static void test_addition_matrices_2x2(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     static double r[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = 1.5; a[0][1] = 2.0; a[1][0] = 3.0; a[1][1] = 4.25;
@@ -26,8 +25,7 @@ static void test_addition_matrices_2x2(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 5.0, r[1][1]);
 }
 
-static void test_addition_valeurs_negatives(void)
-{
+static void test_addition_valeurs_negatives(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     static double r[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = -3.5; b[0][0] = 1.5;
@@ -35,8 +33,7 @@ static void test_addition_valeurs_negatives(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, -2.0, r[0][0]);
 }
 
-static void test_addition_matrice_non_carree(void)
-{
+static void test_addition_matrice_non_carree(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     static double r[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = 1; a[0][1] = 2; a[0][2] = 3;
@@ -46,8 +43,7 @@ static void test_addition_matrice_non_carree(void)
     TEST_ASSERT_DOUBLE_WITHIN(1e-9, 33.0, r[0][2]);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_addition_matrices_2x2);
     RUN_TEST(test_addition_valeurs_negatives);

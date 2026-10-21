@@ -14,8 +14,7 @@ int valeurs_communes(int a[], int na, int b[], int nb, int resultat[]);
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_doublons_et_ordre_de_a(void)
-{
+static void test_doublons_et_ordre_de_a(void) {
     int a[] = {4, 1, 4, 7, 2, 9};
     int b[] = {9, 4, 3, 4, 8, 2};
     int r[6];
@@ -24,16 +23,14 @@ static void test_doublons_et_ordre_de_a(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, r, 3);
 }
 
-static void test_aucune_valeur_commune(void)
-{
+static void test_aucune_valeur_commune(void) {
     int a[] = {1, 2, 3};
     int b[] = {4, 5};
     int r[3];
     TEST_ASSERT_EQUAL_INT(0, valeurs_communes(a, 3, b, 2, r));
 }
 
-static void test_meme_valeur_repetee(void)
-{
+static void test_meme_valeur_repetee(void) {
     int a[] = {5, 5, 5};
     int b[] = {5};
     int r[3];
@@ -41,8 +38,7 @@ static void test_meme_valeur_repetee(void)
     TEST_ASSERT_EQUAL_INT(5, r[0]);
 }
 
-static void test_ordre_de_a_et_non_de_b(void)
-{
+static void test_ordre_de_a_et_non_de_b(void) {
     int a[] = {-1, 0, 1};
     int b[] = {1, 0, -1};
     int r[3];
@@ -51,8 +47,7 @@ static void test_ordre_de_a_et_non_de_b(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, r, 3);
 }
 
-static void test_b_plus_long_que_a(void)
-{
+static void test_b_plus_long_que_a(void) {
     int a[] = {8, 3};
     int b[] = {1, 2, 3, 4, 5, 6, 7, 8};
     int r[2];
@@ -61,24 +56,21 @@ static void test_b_plus_long_que_a(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, r, 2);
 }
 
-static void test_a_vide(void)
-{
+static void test_a_vide(void) {
     int a[] = {1};
     int b[] = {1, 2};
     int r[1];
     TEST_ASSERT_EQUAL_INT(0, valeurs_communes(a, 0, b, 2, r));
 }
 
-static void test_b_vide(void)
-{
+static void test_b_vide(void) {
     int a[] = {1, 2};
     int b[] = {1};
     int r[2];
     TEST_ASSERT_EQUAL_INT(0, valeurs_communes(a, 2, b, 0, r));
 }
 
-static void test_a_et_b_non_modifies(void)
-{
+static void test_a_et_b_non_modifies(void) {
     int a[] = {4, 1, 4, 7, 2, 9};
     int b[] = {9, 4, 3, 4, 8, 2};
     int a0[] = {4, 1, 4, 7, 2, 9};
@@ -89,8 +81,7 @@ static void test_a_et_b_non_modifies(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(b0, b, 6);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_doublons_et_ordre_de_a);
     RUN_TEST(test_aucune_valeur_commune);

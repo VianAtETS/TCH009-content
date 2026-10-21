@@ -20,14 +20,12 @@ double v[8];
 ## Code I
 
 ```c
-void doubler(int t[], int n)
-{
+void doubler(int t[], int n) {
     for (int i = 0; i < n; i++)
         t[i] *= 2;
 }
 
-int main(void)
-{
+int main(void) {
     int a[4] = {1, 2, 3, 4};
     doubler(a, 3);
     doubler(a, 2);

@@ -1,7 +1,6 @@
 #include "fonctions.h"
 
-void permuter(int *entier1, int *entier2)
-{
+void permuter(int *entier1, int *entier2) {
     int temporaire;
 
     temporaire = *entier1;

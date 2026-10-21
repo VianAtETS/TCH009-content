@@ -1,14 +1,12 @@
 #include "matrac_lib.h"
 #include <math.h>
 
-double convertir_en_radian(double angle)
-{
+double convertir_en_radian(double angle) {
     return angle * PI / 180.0;
 }
 
 static double distance_deux_points(double lat1, double lon1, double alt1,
-                                   double lat2, double lon2, double alt2)
-{
+                                   double lat2, double lon2, double alt2) {
     double p1 = convertir_en_radian(lat1);
     double p2 = convertir_en_radian(lat2);
     double l1 = convertir_en_radian(lon1);
@@ -25,8 +23,7 @@ static double distance_deux_points(double lat1, double lon1, double alt1,
 double distance_totale(double tab_latitudes[],
                        double tab_longitudes[],
                        double tab_altitudes[],
-                       int taille, int debut, int fin)
-{
+                       int taille, int debut, int fin) {
     double total = 0.0;
     int i;
 

@@ -13,32 +13,28 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_matrices_identiques(void)
-{
+static void test_matrices_identiques(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = 1.5; a[0][1] = 2.5; a[1][0] = 3.5; a[1][1] = 4.5;
     b[0][0] = 1.5; b[0][1] = 2.5; b[1][0] = 3.5; b[1][1] = 4.5;
     TEST_ASSERT_TRUE(sont_egales(a, b, 2, 2));
 }
 
-static void test_matrices_differentes_sur_une_seule_case(void)
-{
+static void test_matrices_differentes_sur_une_seule_case(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = 1.0; a[0][1] = 2.0; a[1][0] = 3.0; a[1][1] = 4.0;
     b[0][0] = 1.0; b[0][1] = 2.0; b[1][0] = 3.0; b[1][1] = 9.0;
     TEST_ASSERT_FALSE(sont_egales(a, b, 2, 2));
 }
 
-static void test_egalite_ignore_les_cases_hors_zone(void)
-{
+static void test_egalite_ignore_les_cases_hors_zone(void) {
     static double a[TAILLE_MAX][TAILLE_MAX], b[TAILLE_MAX][TAILLE_MAX];
     a[0][0] = 5.0; b[0][0] = 5.0;
     a[0][3] = 111.0; b[0][3] = 222.0;
     TEST_ASSERT_TRUE(sont_egales(a, b, 1, 1));
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_matrices_identiques);
     RUN_TEST(test_matrices_differentes_sur_une_seule_case);

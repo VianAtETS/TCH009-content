@@ -4,15 +4,12 @@
 
 #define TAILLE 200
 
-static void lire_ligne(char ligne[], int taille)
-{
+static void lire_ligne(char ligne[], int taille) {
     int i = 0;
 
     fgets(ligne, taille, stdin);
-    while (ligne[i] != '\0')
-    {
-        if (ligne[i] == '\n' || ligne[i] == '\r')
-        {
+    while (ligne[i] != '\0') {
+        if (ligne[i] == '\n' || ligne[i] == '\r') {
             ligne[i] = '\0';
             break;
         }
@@ -20,8 +17,7 @@ static void lire_ligne(char ligne[], int taille)
     }
 }
 
-int main(void)
-{
+int main(void) {
     char salutation[TAILLE], prenom[TAILLE], nom[TAILLE];
 
     printf("Salutation : ");

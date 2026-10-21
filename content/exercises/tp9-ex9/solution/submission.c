@@ -1,5 +1,4 @@
-int plus_longue_montee(int altitudes[], int taille)
-{
+int plus_longue_montee(int altitudes[], int taille) {
     if (taille == 0)
         return 0;
 

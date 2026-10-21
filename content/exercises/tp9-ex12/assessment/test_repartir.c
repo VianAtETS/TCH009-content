@@ -16,14 +16,12 @@ int repartir(double mesures[], int n, double min, double max, int nb_classes, in
 void setUp(void) {}
 void tearDown(void) {}
 
-static void remplir_99(int compte[])
-{
+static void remplir_99(int compte[]) {
     for (int i = 0; i < CASES; i++)
         compte[i] = 99;
 }
 
-static void test_largeur_non_entiere_et_min_non_nul(void)
-{
+static void test_largeur_non_entiere_et_min_non_nul(void) {
     double m[] = {10, 12.5, 14.9, 17.5, 20, 9.9, 20.1, 11};
     int compte[CASES];
     int attendu[] = {2, 2, 0, 2};
@@ -32,8 +30,7 @@ static void test_largeur_non_entiere_et_min_non_nul(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, compte, 4);
 }
 
-static void test_min_negatif(void)
-{
+static void test_min_negatif(void) {
     double m[] = {-1, -0.4, 0, 0.3, 0.34, 1, -1.5};
     int compte[CASES];
     int attendu[] = {2, 2, 2};
@@ -42,8 +39,7 @@ static void test_min_negatif(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, compte, 3);
 }
 
-static void test_max_va_dans_la_derniere_classe(void)
-{
+static void test_max_va_dans_la_derniere_classe(void) {
     double m[] = {12.5, 12.5, 2.5, 2.49};
     int compte[CASES];
     int attendu[] = {1, 1, 0, 0, 2};
@@ -52,8 +48,7 @@ static void test_max_va_dans_la_derniere_classe(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, compte, 5);
 }
 
-static void test_une_seule_classe(void)
-{
+static void test_une_seule_classe(void) {
     double m[] = {0, 50, 100, 100.5, -0.5};
     int compte[CASES];
     remplir_99(compte);
@@ -61,8 +56,7 @@ static void test_une_seule_classe(void)
     TEST_ASSERT_EQUAL_INT(3, compte[0]);
 }
 
-static void test_aucune_mesure_initialise_compte(void)
-{
+static void test_aucune_mesure_initialise_compte(void) {
     double m[] = {1.0};
     int compte[CASES];
     int attendu[] = {0, 0, 0, 0, 0};
@@ -71,8 +65,7 @@ static void test_aucune_mesure_initialise_compte(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, compte, 5);
 }
 
-static void test_toutes_les_mesures_hors_intervalle(void)
-{
+static void test_toutes_les_mesures_hors_intervalle(void) {
     double m[] = {-3.0, 42.0, 10.01};
     int compte[CASES];
     int attendu[] = {0, 0};
@@ -81,8 +74,7 @@ static void test_toutes_les_mesures_hors_intervalle(void)
     TEST_ASSERT_EQUAL_INT_ARRAY(attendu, compte, 2);
 }
 
-static void test_n_ecrit_pas_apres_nb_classes(void)
-{
+static void test_n_ecrit_pas_apres_nb_classes(void) {
     double m[] = {10, 12.5, 14.9, 17.5, 20, 9.9, 20.1, 11};
     int compte[CASES];
     remplir_99(compte);
@@ -91,8 +83,7 @@ static void test_n_ecrit_pas_apres_nb_classes(void)
     TEST_ASSERT_EQUAL_INT(99, compte[5]);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_largeur_non_entiere_et_min_non_nul);
     RUN_TEST(test_min_negatif);

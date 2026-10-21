@@ -1,12 +1,10 @@
 #include "matrac_lib.h"
 #include <math.h>
 
-int maximum_tableau(double tableau[], int taille, double* maximum)
-{
+int maximum_tableau(double tableau[], int taille, double* maximum) {
     int i;
 
-    if (taille <= 0)
-    {
+    if (taille <= 0) {
         *maximum = 0.0;
         return 0;
     }

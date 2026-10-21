@@ -2,8 +2,7 @@
 #include <stdlib.h>
 
 int copier_tableau(int tab_source[], int nb_elts_source,
-                   int tab_dest[], int max_elts_dest)
-{
+                   int tab_dest[], int max_elts_dest) {
     int i;
 
     if (nb_elts_source < 0 || nb_elts_source > max_elts_dest)

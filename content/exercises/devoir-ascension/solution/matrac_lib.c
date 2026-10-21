@@ -1,8 +1,7 @@
 #include "matrac_lib.h"
 #include <math.h>
 
-double ascension(double tab_altitudes[], int taille)
-{
+double ascension(double tab_altitudes[], int taille) {
     double total = 0.0;
     int i;
 

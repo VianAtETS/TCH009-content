@@ -1,8 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void)
-{
+int main(void) {
     int n, m, quotient = 0, reste;
 
     printf("Entrez n : ");
@@ -11,8 +10,7 @@ int main(void)
     scanf("%d", &m);
 
     reste = n;
-    while (reste >= m)
-    {
+    while (reste >= m) {
         reste -= m;
         quotient++;
     }

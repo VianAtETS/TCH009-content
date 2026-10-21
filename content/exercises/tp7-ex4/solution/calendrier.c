@@ -1,7 +1,6 @@
 #include "calendrier.h"
 
-int est_bissextile(int annee)
-{
+int est_bissextile(int annee) {
     if (annee % 400 == 0)
         return VRAI;
     if (annee % 100 == 0)
@@ -12,8 +11,7 @@ int est_bissextile(int annee)
 static const int JOURS_PAR_MOIS[13] = {0, 31, 28, 31, 30, 31, 30,
                                        31, 31, 30, 31, 30, 31};
 
-int jour_mois(int mois, int annee)
-{
+int jour_mois(int mois, int annee) {
     if (mois < 1 || mois > 12)
         return ERREUR;
     if (mois == 2 && est_bissextile(annee) == VRAI)
@@ -21,8 +19,7 @@ int jour_mois(int mois, int annee)
     return JOURS_PAR_MOIS[mois];
 }
 
-int est_date_valide(int jour, int mois, int annee)
-{
+int est_date_valide(int jour, int mois, int annee) {
     int maximum = jour_mois(mois, annee);
 
     if (maximum == ERREUR)
@@ -31,8 +28,7 @@ int est_date_valide(int jour, int mois, int annee)
 }
 
 int comparer_dates(int jour1, int mois1, int annee1,
-                   int jour2, int mois2, int annee2)
-{
+                   int jour2, int mois2, int annee2) {
     if (est_date_valide(jour1, mois1, annee1) != VRAI)
         return ERREUR;
     if (est_date_valide(jour2, mois2, annee2) != VRAI)
@@ -47,8 +43,7 @@ int comparer_dates(int jour1, int mois1, int annee1,
 
 /* Numero du jour depuis un point fixe. Boucle plutot que formule : lente et
    evidemment correcte, ce qui est le bon compromis pour un corrige. */
-static long numero_jour(int jour, int mois, int annee)
-{
+static long numero_jour(int jour, int mois, int annee) {
     long total = 0;
     int i;
 
@@ -60,8 +55,7 @@ static long numero_jour(int jour, int mois, int annee)
 }
 
 int diff_dates(int jour1, int mois1, int annee1,
-               int jour2, int mois2, int annee2)
-{
+               int jour2, int mois2, int annee2) {
     long d1, d2, ecart;
 
     if (est_date_valide(jour1, mois1, annee1) != VRAI)

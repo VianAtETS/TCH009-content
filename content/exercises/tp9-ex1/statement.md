@@ -3,15 +3,13 @@ Répondez **de tête**, sans exécuter le code. Les questions de vocabulaire att
 ## Code A
 
 ```c
-int compter(void)
-{
+int compter(void) {
     static int n = 0;
     n++;
     return n;
 }
 
-int main(void)
-{
+int main(void) {
     compter();
     compter();
     printf("%d\n", compter());
@@ -24,13 +22,11 @@ int main(void)
 ```c
 int x = 10;
 
-void doubler(int x)
-{
+void doubler(int x) {
     x = x * 2;
 }
 
-int main(void)
-{
+int main(void) {
     int y = x;
     doubler(x);
     {
@@ -60,15 +56,13 @@ while (i > 7) {
 ## Code D
 
 ```c
-void echanger(int a, int b)
-{
+void echanger(int a, int b) {
     int t = a;
     a = b;
     b = t;
 }
 
-int main(void)
-{
+int main(void) {
     int p = 1, q = 2;
     echanger(p, q);
     printf("%d %d\n", p, q);

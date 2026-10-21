@@ -2,7 +2,6 @@
 // Si votre code compile, vous pourrez accéder aux résultats des tests (via le bouton Tester)
 // Si votre code ne compile pas, vous devez lire ce que dit le compilateur.
 
-double moyenne_sans_extremes(int notes[], int taille)
-{
+double moyenne_sans_extremes(int notes[], int taille) {
 
 }

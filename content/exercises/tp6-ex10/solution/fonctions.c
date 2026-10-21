@@ -1,8 +1,7 @@
 #include "fonctions.h"
 #include <math.h>
 
-long factorielle(int n)
-{
+long factorielle(int n) {
     long resultat = 1;
     int i;
 

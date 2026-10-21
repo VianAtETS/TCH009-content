@@ -14,51 +14,42 @@ int pgcd(int a, int b);
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_pgcd_48_18(void)
-{
+static void test_pgcd_48_18(void) {
     TEST_ASSERT_EQUAL_INT(6, pgcd(48, 18));
 }
 
-static void test_premiers_entre_eux(void)
-{
+static void test_premiers_entre_eux(void) {
     TEST_ASSERT_EQUAL_INT(1, pgcd(17, 5));
     TEST_ASSERT_EQUAL_INT(1, pgcd(1, 999));
 }
 
-static void test_nombres_egaux(void)
-{
+static void test_nombres_egaux(void) {
     TEST_ASSERT_EQUAL_INT(12, pgcd(12, 12));
 }
 
-static void test_l_un_divise_l_autre(void)
-{
+static void test_l_un_divise_l_autre(void) {
     TEST_ASSERT_EQUAL_INT(7, pgcd(7, 21));
     TEST_ASSERT_EQUAL_INT(7, pgcd(21, 7));
 }
 
-static void test_ordre_quelconque(void)
-{
+static void test_ordre_quelconque(void) {
     TEST_ASSERT_EQUAL_INT(21, pgcd(1071, 462));
     TEST_ASSERT_EQUAL_INT(21, pgcd(462, 1071));
 }
 
-static void test_a_negatif(void)
-{
+static void test_a_negatif(void) {
     TEST_ASSERT_EQUAL_INT(-1, pgcd(-12, 8));
 }
 
-static void test_b_negatif(void)
-{
+static void test_b_negatif(void) {
     TEST_ASSERT_EQUAL_INT(-1, pgcd(12, -8));
 }
 
-static void test_deux_negatifs(void)
-{
+static void test_deux_negatifs(void) {
     TEST_ASSERT_EQUAL_INT(-1, pgcd(-4, -6));
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_pgcd_48_18);
     RUN_TEST(test_premiers_entre_eux);

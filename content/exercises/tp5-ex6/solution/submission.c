@@ -1,8 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void)
-{
+int main(void) {
     int nombre, chiffres = 0;
 
     printf("Entrez un entier positif : ");
@@ -10,8 +9,7 @@ int main(void)
 
     if (nombre == 0)
         chiffres = 1;
-    while (nombre > 0)
-    {
+    while (nombre > 0) {
         chiffres++;
         nombre /= 10;
     }

@@ -10,8 +10,7 @@
 void setUp(void) {}
 void tearDown(void) {}
 
-static void test_remplir_valeurs_dans_l_intervalle(void)
-{
+static void test_remplir_valeurs_dans_l_intervalle(void) {
     int t[20];
     int i;
     remplir_aleatoire(t, 20);
@@ -19,8 +18,7 @@ static void test_remplir_valeurs_dans_l_intervalle(void)
         TEST_ASSERT_TRUE(t[i] >= 0 && t[i] <= 100);
 }
 
-static void test_remplir_ne_deborde_pas(void)
-{
+static void test_remplir_ne_deborde_pas(void) {
     int t[10];
     int i;
     for (i = 0; i < 10; i++)
@@ -30,8 +28,7 @@ static void test_remplir_ne_deborde_pas(void)
         TEST_ASSERT_EQUAL_INT(-999, t[i]);
 }
 
-static void test_remplir_zero_element_ne_touche_a_rien(void)
-{
+static void test_remplir_zero_element_ne_touche_a_rien(void) {
     int t[5];
     int i;
     for (i = 0; i < 5; i++)
@@ -41,8 +38,7 @@ static void test_remplir_zero_element_ne_touche_a_rien(void)
         TEST_ASSERT_EQUAL_INT(-999, t[i]);
 }
 
-static void test_remplir_nombre_negatif_ne_touche_a_rien(void)
-{
+static void test_remplir_nombre_negatif_ne_touche_a_rien(void) {
     int t[5];
     int i;
     for (i = 0; i < 5; i++)
@@ -52,8 +48,7 @@ static void test_remplir_nombre_negatif_ne_touche_a_rien(void)
         TEST_ASSERT_EQUAL_INT(-999, t[i]);
 }
 
-static void test_remplir_taille_maximale(void)
-{
+static void test_remplir_taille_maximale(void) {
     int t[40];
     int i;
     remplir_aleatoire(t, 40);
@@ -61,8 +56,7 @@ static void test_remplir_taille_maximale(void)
         TEST_ASSERT_TRUE(t[i] >= 0 && t[i] <= 100);
 }
 
-int main(void)
-{
+int main(void) {
     UNITY_BEGIN();
     RUN_TEST(test_remplir_valeurs_dans_l_intervalle);
     RUN_TEST(test_remplir_ne_deborde_pas);

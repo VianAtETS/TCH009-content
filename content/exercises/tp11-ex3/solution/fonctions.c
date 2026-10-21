@@ -2,8 +2,7 @@
 #include <math.h>
 
 int compter_occurences(int tab[][TAILLE_MAX], int nb_lignes,
-                       int nb_colonnes, int a_trouver)
-{
+                       int nb_colonnes, int a_trouver) {
     int i, j, compte = 0;
 
     for (i = 0; i < nb_lignes; i++)

@@ -1,12 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-void min_max_saisie(int nb_valeurs, int *minimum, int *maximum)
-{
+void min_max_saisie(int nb_valeurs, int *minimum, int *maximum) {
     int i, valeur;
 
-    for (i = 0; i < nb_valeurs; i++)
-    {
+    for (i = 0; i < nb_valeurs; i++) {
         printf("Valeur %d : ", i + 1);
         scanf("%d", &valeur);
         if (i == 0 || valeur < *minimum)
@@ -16,8 +14,7 @@ void min_max_saisie(int nb_valeurs, int *minimum, int *maximum)
     }
 }
 
-int main(void)
-{
+int main(void) {
     int nb_valeurs, minimum = 0, maximum = 0;
 
     printf("Combien de valeurs ? ");

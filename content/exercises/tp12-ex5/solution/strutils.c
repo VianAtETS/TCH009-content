@@ -2,8 +2,7 @@
 
 #include <stdlib.h>
 
-void generer_mot_de_passe(char *dest, int nb_caracteres)
-{
+void generer_mot_de_passe(char *dest, int nb_caracteres) {
     static const char PERMIS[] =
         "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
         "!\"#$%&'()*+,-./";
