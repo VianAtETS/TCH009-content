@@ -4,10 +4,5 @@
     "editor.tabSize": 4,
     "files.insertFinalNewline": true,
     "files.trimFinalNewlines": true,
-    "files.trimTrailingWhitespace": true,
-    "github.copilot.chat.commitMessageGeneration.instructions": [
-        {
-            "file": ".copilot/commit-message-instructions.md"
-        }
-    ]
+    "files.trimTrailingWhitespace": true
 }
