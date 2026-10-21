@@ -9,6 +9,7 @@
     "verif-tp2-debogage"
   ],
   "release": {
-    "state": "available"
+    "state": "scheduled",
+    "available_from": "2027-01-01T00:00:00-04:00"
   }
 }
