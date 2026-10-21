@@ -1,1 +1,0 @@
-../tp2-ex8/statement.md
