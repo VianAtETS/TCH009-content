@@ -1,19 +1,20 @@
 {
-    "schema_version": 1,
-    "id": "tp9-ex6",
-    "title": "Ex.6 copier_tableau",
-    "release": {
-        "state": "scheduled",
-        "available_from": "2026-10-23T13:00:00-04:00"
-    },
-    "skills": [
-        "functions",
-        "arrays-1d",
-        "for",
-        "return-values"
-    ],
-    "difficulty": "intermediate",
-    "contexts": [
-        "general-engineering"
-    ]
+  "schema_version": 1,
+  "id": "tp9-ex6",
+  "title": "Ex.5 énergie mécanique",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-30T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "types",
+    "conditions"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "mechanical"
+  ]
 }

@@ -1,28 +1,10 @@
-Répondez **de tête**, sans exécuter le code.
+Ecrivez la fonction :
 
-## Le projet « station météo »
+    int nb_aleatoire(int min, int max);
 
-Une équipe écrit une petite station météo en C. Le module `capteur` lit les sondes ; `main.c`
-affiche un menu ; `test_capteur.c` vérifie le module avec des valeurs connues. Le projet compte
-donc quatre fichiers : `main.c`, `capteur.h`, `capteur.c` et `test_capteur.c`.
+Elle retourne un entier tire au hasard dans l'intervalle
+[min, max], BORNES COMPRISES.
 
-## Code E
-
-```c
-int i, j, n = 0;
-
-for (i = 0, j = 10; i < j; i += 2, j -= 1)
-    n++;
-```
-
-## Code F
-
-```c
-int k = 5;
-int tours = 0;
-
-do {
-    tours++;
-    k += 3;
-} while (k < 5);
-```
+Le tirage etant aleatoire, le test verifie les PROPRIETES :
+mille appels restent tous dans l'intervalle, et les deux
+bornes finissent par sortir.

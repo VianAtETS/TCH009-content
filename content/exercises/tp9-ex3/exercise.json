@@ -1,19 +1,18 @@
 {
-    "schema_version": 1,
-    "id": "tp9-ex3",
-    "title": "Ex.3 remplir_aleatoire",
-    "release": {
-        "state": "scheduled",
-        "available_from": "2026-10-23T13:00:00-04:00"
-    },
-    "skills": [
-        "functions",
-        "arrays-1d",
-        "for",
-        "libraries"
-    ],
-    "difficulty": "foundation",
-    "contexts": [
-        "general-engineering"
-    ]
+  "schema_version": 1,
+  "id": "tp9-ex3",
+  "title": "Ex.3 tableaux en C",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-30T13:00:00-04:00"
+  },
+  "skills": [
+    "arrays-1d",
+    "functions",
+    "types"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
 }

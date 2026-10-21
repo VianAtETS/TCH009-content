@@ -1,1 +1,10 @@
-{"files": [{"name": "submission.c"}]}
+{
+  "files": [
+    {
+      "name": "tableaux.h"
+    },
+    {
+      "name": "tableaux.c"
+    }
+  ]
+}

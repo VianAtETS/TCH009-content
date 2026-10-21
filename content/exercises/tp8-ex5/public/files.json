@@ -1,1 +1,10 @@
-{"files": [{"name": "premiers.h"}, {"name": "premiers.c"}]}
+{
+  "files": [
+    {
+      "name": "tableaux.h"
+    },
+    {
+      "name": "tableaux.c"
+    }
+  ]
+}

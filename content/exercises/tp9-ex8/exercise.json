@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex9",
-  "title": "Ex.10 plus longue montée",
+  "id": "tp9-ex8",
+  "title": "Ex.7 mesures dans une plage",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
@@ -14,6 +14,6 @@
   ],
   "difficulty": "intermediate",
   "contexts": [
-    "civil"
+    "electrical"
   ]
 }

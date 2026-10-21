@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex11",
-  "title": "Ex.11 valeurs communes",
+  "id": "tp9-ex13",
+  "title": "Ex.13 médiane sans toucher à la source",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
@@ -10,11 +10,10 @@
     "arrays-1d",
     "functions",
     "for",
-    "conditions",
-    "return-values"
+    "types"
   ],
   "difficulty": "advanced",
   "contexts": [
-    "computing"
+    "general-engineering"
   ]
 }

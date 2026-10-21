@@ -1,19 +1,19 @@
 {
-    "schema_version": 1,
-    "id": "tp9-ex7",
-    "title": "Ex.7 renverser_tableau",
-    "release": {
-        "state": "scheduled",
-        "available_from": "2026-10-23T13:00:00-04:00"
-    },
-    "skills": [
-        "functions",
-        "arrays-1d",
-        "for",
-        "return-values"
-    ],
-    "difficulty": "intermediate",
-    "contexts": [
-        "general-engineering"
-    ]
+  "schema_version": 1,
+  "id": "tp9-ex7",
+  "title": "Ex.9 moyenne sans les extrêmes",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-30T13:00:00-04:00"
+  },
+  "skills": [
+    "arrays-1d",
+    "functions",
+    "for",
+    "types"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "sports"
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex10",
-  "title": "Ex.8 moyenne pondérée",
+  "id": "tp9-ex12",
+  "title": "Ex.12 répartir des mesures par classes",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
@@ -13,8 +13,8 @@
     "types",
     "conditions"
   ],
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "contexts": [
-    "general-engineering"
+    "electrical"
   ]
 }

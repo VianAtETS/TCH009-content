@@ -1,19 +1,19 @@
 {
-    "schema_version": 1,
-    "id": "tp9-ex5",
-    "title": "Ex.5 rechercher_element",
-    "release": {
-        "state": "scheduled",
-        "available_from": "2026-10-23T13:00:00-04:00"
-    },
-    "skills": [
-        "functions",
-        "arrays-1d",
-        "for",
-        "conditions"
-    ],
-    "difficulty": "intermediate",
-    "contexts": [
-        "general-engineering"
-    ]
+  "schema_version": 1,
+  "id": "tp9-ex5",
+  "title": "Ex.4 organiser un module : nombres premiers",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-30T13:00:00-04:00"
+  },
+  "skills": [
+    "libraries",
+    "functions",
+    "return-values",
+    "for"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ]
 }

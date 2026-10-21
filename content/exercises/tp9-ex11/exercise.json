@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex12",
-  "title": "Ex.12 répartir des mesures par classes",
+  "id": "tp9-ex11",
+  "title": "Ex.11 valeurs communes",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
@@ -10,11 +10,11 @@
     "arrays-1d",
     "functions",
     "for",
-    "types",
-    "conditions"
+    "conditions",
+    "return-values"
   ],
   "difficulty": "advanced",
   "contexts": [
-    "electrical"
+    "computing"
   ]
 }

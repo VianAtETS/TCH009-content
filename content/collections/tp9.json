@@ -1,17 +1,24 @@
 {
   "schema_version": 1,
   "id": "tp9",
-  "title": "TP 9",
+  "title": "Révision intra 2",
   "items": [
+    "tp9-ex1",
     "tp9-ex2",
     "tp9-ex3",
-    "tp9-ex4",
     "tp9-ex5",
     "tp9-ex6",
-    "tp9-ex7"
+    "tp9-ex4",
+    "tp9-ex8",
+    "tp9-ex10",
+    "tp9-ex7",
+    "tp9-ex9",
+    "tp9-ex11",
+    "tp9-ex12",
+    "tp9-ex13"
   ],
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-23T13:00:00-04:00"
+    "available_from": "2026-10-30T13:00:00-04:00"
   }
 }

@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex1",
-  "title": "Ex.1 portée, mémoire et traces",
+  "id": "tp9-ex9",
+  "title": "Ex.10 plus longue montée",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
   },
   "skills": [
+    "arrays-1d",
     "functions",
-    "parameters",
-    "variables",
     "for",
-    "while"
+    "conditions"
   ],
-  "difficulty": "foundation",
+  "difficulty": "intermediate",
   "contexts": [
-    "computing"
+    "civil"
   ]
 }

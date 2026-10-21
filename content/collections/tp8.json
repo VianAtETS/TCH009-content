@@ -1,24 +1,17 @@
 {
   "schema_version": 1,
   "id": "tp8",
-  "title": "Révision intra 2",
+  "title": "TP 8",
   "items": [
-    "tp8-ex1",
     "tp8-ex2",
     "tp8-ex3",
+    "tp8-ex4",
     "tp8-ex5",
     "tp8-ex6",
-    "tp8-ex4",
-    "tp8-ex8",
-    "tp8-ex10",
-    "tp8-ex7",
-    "tp8-ex9",
-    "tp8-ex11",
-    "tp8-ex12",
-    "tp8-ex13"
+    "tp8-ex7"
   ],
   "release": {
     "state": "scheduled",
-    "available_from": "2026-10-30T13:00:00-04:00"
+    "available_from": "2026-10-23T13:00:00-04:00"
   }
 }

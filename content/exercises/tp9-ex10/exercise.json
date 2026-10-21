@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex13",
-  "title": "Ex.13 médiane sans toucher à la source",
+  "id": "tp9-ex10",
+  "title": "Ex.8 moyenne pondérée",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
@@ -10,9 +10,10 @@
     "arrays-1d",
     "functions",
     "for",
-    "types"
+    "types",
+    "conditions"
   ],
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "contexts": [
     "general-engineering"
   ]

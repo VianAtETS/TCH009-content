@@ -1,20 +1,19 @@
 {
-  "schema_version": 1,
-  "id": "tp8-ex2",
-  "title": "Ex.2 modules et boucles",
-  "release": {
-    "state": "scheduled",
-    "available_from": "2026-10-30T13:00:00-04:00"
-  },
-  "skills": [
-    "libraries",
-    "functions",
-    "for",
-    "while",
-    "do-while"
-  ],
-  "difficulty": "foundation",
-  "contexts": [
-    "computing"
-  ]
+    "schema_version": 1,
+    "id": "tp8-ex2",
+    "title": "Ex.2 nb_aleatoire",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-10-23T13:00:00-04:00"
+    },
+    "skills": [
+        "functions",
+        "return-values",
+        "libraries",
+        "arithmetic-operators"
+    ],
+    "difficulty": "foundation",
+    "contexts": [
+        "general-engineering"
+    ]
 }

@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "id": "tp8-ex8",
-  "title": "Ex.7 mesures dans une plage",
+  "id": "tp9-ex1",
+  "title": "Ex.1 portée, mémoire et traces",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-30T13:00:00-04:00"
   },
   "skills": [
-    "arrays-1d",
     "functions",
+    "parameters",
+    "variables",
     "for",
-    "conditions"
+    "while"
   ],
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "contexts": [
-    "electrical"
+    "computing"
   ]
 }
