@@ -1,0 +1,123 @@
+{
+  "label": "Modules et boucles",
+  "questions": [
+    {
+      "id": "garde-ordre",
+      "group": "En-tête protégé",
+      "label": "Remettez dans l'ordre les lignes du fichier capteur.h",
+      "type": "order",
+      "answer": ["#ifndef CAPTEUR_H", "#define CAPTEUR_H", "double lire_temperature(int canal);", "#endif"]
+    },
+    {
+      "id": "garde-define",
+      "group": "En-tête protégé",
+      "label": "La directive qui crée le symbole de garde CAPTEUR_H est :",
+      "type": "text",
+      "answer": {"accept": ["#define", "define"]}
+    },
+    {
+      "id": "guillemets",
+      "group": "En-tête protégé",
+      "label": "On écrit #include \"capteur.h\" avec des guillemets, et non <capteur.h>, parce que :",
+      "type": "choice",
+      "options": [
+        "les guillemets cherchent d'abord le fichier dans le dossier du projet",
+        "les chevrons sont réservés aux fichiers .c",
+        "les guillemets empêchent les inclusions multiples",
+        "c'est une question de style, sans aucun effet"
+      ],
+      "answer": "les guillemets cherchent d'abord le fichier dans le dossier du projet"
+    },
+    {
+      "id": "station-fichiers",
+      "group": "Le projet « station météo »",
+      "label": "Pour chaque élément, choisissez le fichier où il doit se trouver",
+      "type": "match",
+      "answer": {
+        "Le prototype double lire_temperature(int canal);": "capteur.h",
+        "Le corps de lire_temperature": "capteur.c",
+        "La fonction main qui affiche le menu": "main.c",
+        "Les fonctions qui comparent lire_temperature à des valeurs connues": "test_capteur.c",
+        "La ligne #ifndef CAPTEUR_H": "capteur.h",
+        "Une fonction static utilisée seulement à l'intérieur du module": "capteur.c"
+      }
+    },
+    {
+      "id": "prototype",
+      "group": "Déclarations",
+      "label": "Laquelle de ces lignes est une déclaration (un prototype) ?",
+      "type": "choice",
+      "options": [
+        "int carre(int x);",
+        "int carre(int x) { return x * x; }",
+        "carre(4);",
+        "int y = carre(4);"
+      ],
+      "answer": "int carre(int x);"
+    },
+    {
+      "id": "definition-dans-h",
+      "group": "Déclarations",
+      "label": "capteur.h contient la ligne int nb_lectures = 0; et deux fichiers .c du projet l'incluent. Que se passe-t-il ?",
+      "type": "choice",
+      "options": [
+        "erreur à l'édition de liens : nb_lectures est défini deux fois",
+        "aucun problème, chaque .c a sa propre copie",
+        "la garde d'inclusion évite le problème",
+        "nb_lectures vaut 0 dans les deux fichiers, sans erreur"
+      ],
+      "answer": "erreur à l'édition de liens : nb_lectures est défini deux fois"
+    },
+    {
+      "id": "for-ordre",
+      "group": "Boucles",
+      "label": "Ordre d'exécution des deux premiers tours de for (init; condition; increment) corps",
+      "type": "order",
+      "answer": ["init", "condition (1er test)", "corps (1er tour)", "increment", "condition (2e test)", "corps (2e tour)"]
+    },
+    {
+      "id": "choix-validation",
+      "group": "Boucles",
+      "label": "Redemander une température tant qu'elle n'est pas entre -50 et 60 : la boucle la plus adaptée est",
+      "type": "choice",
+      "options": ["for", "while", "do while"],
+      "answer": "do while"
+    },
+    {
+      "id": "choix-compte",
+      "group": "Boucles",
+      "label": "Afficher les 24 relevés horaires d'une journée : la boucle la plus adaptée est",
+      "type": "choice",
+      "options": ["for", "while", "do while"],
+      "answer": "for"
+    },
+    {
+      "id": "trace-e-n",
+      "group": "Code E",
+      "label": "Valeur de n à la fin",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "trace-e-i",
+      "group": "Code E",
+      "label": "Valeur de i à la fin",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "trace-f-tours",
+      "group": "Code F",
+      "label": "Valeur de tours à la fin",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "trace-f-k",
+      "group": "Code F",
+      "label": "Valeur de k à la fin",
+      "type": "int",
+      "answer": "8"
+    }
+  ]
+}

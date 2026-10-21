@@ -1,0 +1,126 @@
+{
+  "label": "Portée, mémoire et traces",
+  "questions": [
+    {
+      "id": "voc-formel",
+      "group": "Vocabulaire",
+      "label": "Dans la définition double aire(double rayon), rayon est un paramètre :",
+      "type": "text",
+      "answer": {"accept": ["formel"]}
+    },
+    {
+      "id": "voc-procedure",
+      "group": "Vocabulaire",
+      "label": "Un sous-programme qui ne retourne aucune valeur s'appelle une :",
+      "type": "text",
+      "answer": {"accept": ["procédure"]}
+    },
+    {
+      "id": "voc-return-void",
+      "group": "Vocabulaire",
+      "label": "Dans une fonction void, on peut écrire return; pour quitter la fonction avant la fin.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "voc-deux-return",
+      "group": "Vocabulaire",
+      "label": "Une fonction peut renvoyer deux valeurs à l'appelant en écrivant deux return l'un après l'autre.",
+      "type": "bool",
+      "answer": false
+    },
+    {
+      "id": "mem-static",
+      "group": "Mémoire",
+      "label": "Une variable locale déclarée static est stockée :",
+      "type": "choice",
+      "options": ["sur la pile", "dans le segment de données", "sur le tas", "dans un registre du processeur"],
+      "answer": "dans le segment de données"
+    },
+    {
+      "id": "mem-parametres",
+      "group": "Mémoire",
+      "label": "Les paramètres d'une fonction sont stockés :",
+      "type": "choice",
+      "options": ["dans le segment de données", "sur le tas", "sur la pile", "dans le fichier .h"],
+      "answer": "sur la pile"
+    },
+    {
+      "id": "mem-malloc",
+      "group": "Mémoire",
+      "label": "Un bloc réservé avec malloc se trouve :",
+      "type": "choice",
+      "options": ["sur la pile", "sur le tas", "dans le segment de données", "dans le segment de code"],
+      "answer": "sur le tas"
+    },
+    {
+      "id": "mem-free",
+      "group": "Mémoire",
+      "label": "La fonction qui rend au système un bloc obtenu avec malloc est :",
+      "type": "text",
+      "answer": {"accept": ["free", "free()"]}
+    },
+    {
+      "id": "mem-fin-appel",
+      "group": "Mémoire",
+      "label": "Quand une fonction se termine, ses variables locales (non static) :",
+      "type": "choice",
+      "options": [
+        "disparaissent : leur place sur la pile est libérée",
+        "gardent leur valeur jusqu'au prochain appel",
+        "deviennent des variables globales",
+        "sont recopiées sur le tas"
+      ],
+      "answer": "disparaissent : leur place sur la pile est libérée"
+    },
+    {
+      "id": "trace-a-static",
+      "group": "Code A",
+      "label": "Valeur affichée",
+      "type": "int",
+      "answer": "3"
+    },
+    {
+      "id": "trace-a-sans-static",
+      "group": "Code A",
+      "label": "Valeur affichée si on retire le mot static",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "trace-b-x",
+      "group": "Code B",
+      "label": "Première valeur affichée (x)",
+      "type": "int",
+      "answer": "10"
+    },
+    {
+      "id": "trace-b-y",
+      "group": "Code B",
+      "label": "Seconde valeur affichée (y)",
+      "type": "int",
+      "answer": "13"
+    },
+    {
+      "id": "trace-c-n",
+      "group": "Code C",
+      "label": "Valeur de n à la fin",
+      "type": "int",
+      "answer": "2"
+    },
+    {
+      "id": "trace-c-i",
+      "group": "Code C",
+      "label": "Valeur de i à la fin",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "trace-d-p",
+      "group": "Code D",
+      "label": "Première valeur affichée (p)",
+      "type": "int",
+      "answer": "1"
+    }
+  ]
+}

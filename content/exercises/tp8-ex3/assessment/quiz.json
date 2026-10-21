@@ -1,0 +1,149 @@
+{
+  "label": "Tableaux en C",
+  "questions": [
+    {
+      "id": "taille-permise",
+      "group": "Déclarer",
+      "label": "Laquelle de ces déclarations respecte la règle du cours sur la taille d'un tableau ?",
+      "type": "choice",
+      "options": [
+        "#define NB_SONDES 12 puis double v[NB_SONDES];",
+        "int n = 12; puis double v[n];",
+        "double v[];",
+        "double v[12.0];"
+      ],
+      "answer": "#define NB_SONDES 12 puis double v[NB_SONDES];"
+    },
+    {
+      "id": "init-partielle",
+      "group": "Déclarer",
+      "label": "Après int t[6] = {4, 8}; dans une fonction, t[4] vaut",
+      "type": "int",
+      "answer": "0"
+    },
+    {
+      "id": "non-initialise",
+      "group": "Déclarer",
+      "label": "Après int t[6]; (sans initialisation) dans une fonction, t[4] vaut",
+      "type": "choice",
+      "options": ["0", "une valeur indéterminée", "6", "la déclaration ne compile pas"],
+      "answer": "une valeur indéterminée"
+    },
+    {
+      "id": "global-zero",
+      "group": "Déclarer",
+      "label": "Après int t[6]; écrit en dehors de toute fonction, t[4] vaut",
+      "type": "choice",
+      "options": ["0", "une valeur indéterminée", "6", "la déclaration ne compile pas"],
+      "answer": "0"
+    },
+    {
+      "id": "trop-init",
+      "group": "Déclarer",
+      "label": "int t[3] = {1, 2, 3, 4}; donne :",
+      "type": "choice",
+      "options": [
+        "un message du compilateur : trop de valeurs pour le tableau",
+        "un tableau qui vaut {2, 3, 4}",
+        "un tableau agrandi à 4 cases",
+        "un tableau qui vaut {1, 2, 3}, sans aucun message"
+      ],
+      "answer": "un message du compilateur : trop de valeurs pour le tableau"
+    },
+    {
+      "id": "g-derniere",
+      "group": "Code G",
+      "label": "Indice de la dernière case de mesures",
+      "type": "int",
+      "answer": "24"
+    },
+    {
+      "id": "g-hors",
+      "group": "Code G",
+      "label": "Combien d'affectations écrivent en dehors du tableau ?",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "g-consequence",
+      "group": "Code G",
+      "label": "Cette écriture en dehors du tableau :",
+      "type": "choice",
+      "options": [
+        "est un comportement indéfini : le programme peut sembler marcher, planter ou corrompre une autre variable",
+        "est refusée par le compilateur",
+        "agrandit le tableau d'une case",
+        "est ignorée sans effet"
+      ],
+      "answer": "est un comportement indéfini : le programme peut sembler marcher, planter ou corrompre une autre variable"
+    },
+    {
+      "id": "h-sizeof-t",
+      "group": "Code H",
+      "label": "sizeof(t)",
+      "type": "int",
+      "answer": "24"
+    },
+    {
+      "id": "h-nb-t",
+      "group": "Code H",
+      "label": "sizeof(t) / sizeof(t[0])",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "h-sizeof-v",
+      "group": "Code H",
+      "label": "sizeof(v)",
+      "type": "int",
+      "answer": "64"
+    },
+    {
+      "id": "sizeof-parametre",
+      "group": "Tableaux et fonctions",
+      "label": "Dans void f(double v[]), sizeof(v) donne :",
+      "type": "choice",
+      "options": [
+        "la taille d'une adresse, quelle que soit la taille du tableau",
+        "la taille du tableau en octets",
+        "le nombre de cases du tableau",
+        "0"
+      ],
+      "answer": "la taille d'une adresse, quelle que soit la taille du tableau"
+    },
+    {
+      "id": "i-a0",
+      "group": "Code I",
+      "label": "Première valeur affichée (a[0])",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "i-a2",
+      "group": "Code I",
+      "label": "Deuxième valeur affichée (a[2])",
+      "type": "int",
+      "answer": "6"
+    },
+    {
+      "id": "i-a3",
+      "group": "Code I",
+      "label": "Troisième valeur affichée (a[3])",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "j-maximum",
+      "group": "Code J",
+      "label": "Les trous à compléter",
+      "type": "cloze",
+      "template": "int maximum(int t[], int taille) { int max = t[___]; for (int i = 1; i < ___; i++) if (t[i] ___ max) max = t[i]; return ___; }",
+      "answer": [
+        {"accept": ["0"]},
+        {"accept": ["taille"]},
+        {"accept": [">", ">="]},
+        {"accept": ["max"]}
+      ]
+    }
+  ]
+}

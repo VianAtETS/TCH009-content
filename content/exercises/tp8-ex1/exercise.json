@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp8-ex1",
+  "title": "Ex.1 portée, mémoire et traces",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "variables",
+    "for",
+    "while"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

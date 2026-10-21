@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
   "id": "tp8-ex3",
-  "title": "Ex.3 nombre d'Armstrong",
+  "title": "Ex.3 tableaux en C",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-23T13:00:00-04:00"
   },
   "skills": [
-    "scanf",
-    "while",
-    "conditions",
-    "arithmetic-operators"
+    "arrays-1d",
+    "functions",
+    "types"
   ],
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "contexts": [
-    "general-engineering"
+    "computing"
   ]
 }

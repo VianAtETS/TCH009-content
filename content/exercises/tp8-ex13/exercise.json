@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp8-ex13",
+  "title": "Ex.13 médiane sans toucher à la source",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "arrays-1d",
+    "functions",
+    "for",
+    "types"
+  ],
+  "difficulty": "advanced",
+  "contexts": [
+    "general-engineering"
+  ]
+}
