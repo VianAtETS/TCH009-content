@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours7-ex7",
+  "title": "Ex.7 compilation ou édition de liens ?",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  },
+  "skills": [
+    "libraries",
+    "functions"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex10",
+  "title": "Ex.10 suivre les appels",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

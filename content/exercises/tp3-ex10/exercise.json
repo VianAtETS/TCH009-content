@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp3-ex10",
+  "title": "Ex.10 signe d'un produit sans le calculer",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-18T13:00:00-04:00"
+  },
+  "skills": [
+    "conditions",
+    "boolean-logic"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

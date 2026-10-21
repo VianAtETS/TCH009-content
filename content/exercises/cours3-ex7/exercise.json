@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex7",
+  "title": "Ex.7 nature d'un triangle",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:00:00-04:00"
+  },
+  "skills": [
+    "conditions",
+    "scanf",
+    "printf",
+    "boolean-logic"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "civil"
+  ],
+  "bonus": true
+}

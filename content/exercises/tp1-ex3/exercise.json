@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex3",
+  "title": "Ex.3 un message en ASCII",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-04T13:00:00-04:00"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal",
+    "types"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

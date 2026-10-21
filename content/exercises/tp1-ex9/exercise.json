@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tp1-ex9",
+  "title": "Ex.9 calculer avec des caractères",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-04T13:00:00-04:00"
+  },
+  "skills": [
+    "types",
+    "number-systems"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

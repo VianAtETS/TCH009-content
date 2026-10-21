@@ -1,0 +1,10 @@
+{
+  "files": [
+    {
+      "name": "strutils.h"
+    },
+    {
+      "name": "strutils.c"
+    }
+  ]
+}

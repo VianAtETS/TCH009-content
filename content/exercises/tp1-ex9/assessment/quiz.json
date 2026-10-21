@@ -1,0 +1,62 @@
+{
+  "label": "Calculs sur les caractères",
+  "questions": [
+    {
+      "id": "chiffre",
+      "group": "Que vaut l'expression ?",
+      "label": "'7' - '0'",
+      "type": "int",
+      "answer": "7"
+    },
+    {
+      "id": "casse",
+      "group": "Que vaut l'expression ?",
+      "label": "'a' - 'A'",
+      "type": "int",
+      "answer": "32"
+    },
+    {
+      "id": "lettres",
+      "group": "Que vaut l'expression ?",
+      "label": "'z' - 'a' + 1",
+      "type": "int",
+      "answer": "26"
+    },
+    {
+      "id": "plus2",
+      "group": "Que vaut l'expression ?",
+      "label": "Le caractère (char)('C' + 2)",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "E"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "cinq",
+      "group": "Que vaut l'expression ?",
+      "label": "Le caractère (char)('0' + 5)",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "5"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "min",
+      "group": "Que vaut l'expression ?",
+      "label": "Le caractère (char)('G' + 32)",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "g"
+        ],
+        "strict": true
+      }
+    }
+  ]
+}

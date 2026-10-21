@@ -1,0 +1,47 @@
+{
+  "label": "Parité",
+  "questions": [
+    {
+      "id": "p1",
+      "group": "Parité paire",
+      "label": "Bit de parité pour les données 1011001",
+      "type": "int",
+      "answer": "0"
+    },
+    {
+      "id": "p2",
+      "group": "Parité paire",
+      "label": "Bit de parité pour les données 1110000",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "p3",
+      "group": "Parité paire",
+      "label": "Bit de parité pour les données 0000000",
+      "type": "int",
+      "answer": "0"
+    },
+    {
+      "id": "e1",
+      "group": "Parité paire",
+      "label": "L'octet reçu 10110011 contient une erreur.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "e2",
+      "group": "Parité paire",
+      "label": "L'octet reçu 01100110 contient une erreur.",
+      "type": "bool",
+      "answer": false
+    },
+    {
+      "id": "e3",
+      "group": "Parité paire",
+      "label": "La parité détecte toujours deux bits modifiés en même temps.",
+      "type": "bool",
+      "answer": false
+    }
+  ]
+}

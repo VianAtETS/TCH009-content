@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "stdin": "10\n",
+      "contains": "00001010"
+    },
+    {
+      "stdin": "200\n",
+      "contains": "11001000"
+    },
+    {
+      "stdin": "0\n",
+      "contains": "00000000"
+    },
+    {
+      "stdin": "255\n",
+      "contains": "11111111"
+    },
+    {
+      "stdin": "128\n",
+      "contains": "10000000"
+    },
+    {
+      "stdin": "5\n",
+      "contains": "00000101"
+    },
+    {
+      "stdin": "85\n",
+      "contains": "01010101"
+    }
+  ]
+}

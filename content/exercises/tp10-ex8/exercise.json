@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp10-ex8",
+  "title": "Ex.8 stats_tableau",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T13:00:00-04:00"
+  },
+  "skills": [
+    "pointers",
+    "functions",
+    "parameters"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

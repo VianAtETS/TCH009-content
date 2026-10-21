@@ -1,0 +1,48 @@
+{
+  "label": "ASCII",
+  "questions": [
+    {
+      "id": "m1",
+      "group": "Message à décoder",
+      "label": "42 72 61 76 6F",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "Bravo"
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "group": "Message à décoder",
+      "label": "54 43 48 30 30 39",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "TCH009"
+        ]
+      }
+    },
+    {
+      "id": "z",
+      "group": "Codes à donner",
+      "label": "Code hexadécimal de z",
+      "type": "hex8",
+      "answer": "7A"
+    },
+    {
+      "id": "A",
+      "group": "Codes à donner",
+      "label": "Code décimal de A",
+      "type": "int",
+      "answer": "65"
+    },
+    {
+      "id": "zero",
+      "group": "Codes à donner",
+      "label": "Code hexadécimal du chiffre 0",
+      "type": "hex8",
+      "answer": "30"
+    }
+  ]
+}

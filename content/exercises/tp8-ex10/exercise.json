@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp8-ex10",
+  "title": "Ex.10 supprimer_valeur",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "arrays-1d",
+    "functions",
+    "for"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

@@ -1,0 +1,44 @@
+{
+  "label": "Adresses IPv4",
+  "questions": [
+    {
+      "id": "o192",
+      "group": "Adresses IPv4",
+      "label": "L'octet 192 en binaire",
+      "type": "bin8",
+      "answer": "11000000"
+    },
+    {
+      "id": "o10",
+      "group": "Adresses IPv4",
+      "label": "Le dernier octet de 192.168.1.10, en binaire",
+      "type": "bin8",
+      "answer": "00001010"
+    },
+    {
+      "id": "ac",
+      "group": "Adresses IPv4",
+      "label": "L'octet 172 en hexadécimal",
+      "type": "hex8",
+      "answer": "AC"
+    },
+    {
+      "id": "mask",
+      "group": "Adresses IPv4",
+      "label": "Nombre de bits à 1 dans le masque 255.255.255.0",
+      "type": "int",
+      "answer": "24"
+    },
+    {
+      "id": "ip",
+      "group": "Adresses IPv4",
+      "label": "L'adresse 10101100.00010000.00000000.00000001 en notation décimale pointée",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "172.16.0.1"
+        ]
+      }
+    }
+  ]
+}

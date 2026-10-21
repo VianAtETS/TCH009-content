@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "stdin": "2\n3\n4\n",
+      "contains": "positif",
+      "absent": [
+        "negatif",
+        "nul"
+      ]
+    },
+    {
+      "stdin": "-2\n3\n4\n",
+      "contains": "negatif",
+      "absent": [
+        "positif",
+        "nul"
+      ]
+    },
+    {
+      "stdin": "-2\n-3\n4\n",
+      "contains": "positif",
+      "absent": [
+        "negatif",
+        "nul"
+      ]
+    },
+    {
+      "stdin": "-2\n-3\n-4\n",
+      "contains": "negatif",
+      "absent": [
+        "positif",
+        "nul"
+      ]
+    },
+    {
+      "stdin": "5\n0\n-7\n",
+      "contains": "nul",
+      "absent": [
+        "positif",
+        "negatif"
+      ]
+    },
+    {
+      "stdin": "100000\n100000\n-100000\n",
+      "contains": "negatif",
+      "absent": [
+        "positif",
+        "nul"
+      ]
+    },
+    {
+      "stdin": "0\n0\n0\n",
+      "contains": "nul",
+      "absent": [
+        "positif",
+        "negatif"
+      ]
+    }
+  ]
+}

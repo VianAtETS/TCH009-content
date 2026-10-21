@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "stdin": "42\n50\n25\n42\n",
+      "expect": [
+        3
+      ]
+    },
+    {
+      "stdin": "7\n7\n",
+      "expect": [
+        1
+      ]
+    },
+    {
+      "stdin": "100\n1\n50\n75\n90\n100\n",
+      "expect": [
+        5
+      ]
+    },
+    {
+      "stdin": "42\n10\n42\n",
+      "contains": "trop petit",
+      "absent": [
+        "trop grand"
+      ]
+    },
+    {
+      "stdin": "42\n90\n42\n",
+      "contains": "trop grand",
+      "absent": [
+        "trop petit"
+      ]
+    }
+  ]
+}

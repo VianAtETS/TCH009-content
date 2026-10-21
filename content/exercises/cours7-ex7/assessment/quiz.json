@@ -1,0 +1,102 @@
+{
+  "label": "Compilation séparée",
+  "questions": [
+    {
+      "id": "ordre",
+      "group": "Les étapes",
+      "label": "Remettez les étapes dans l'ordre",
+      "type": "order",
+      "answer": [
+        "préprocesseur",
+        "compilation",
+        "édition de liens",
+        "exécution"
+      ]
+    },
+    {
+      "id": "sans-include",
+      "group": "Où apparaît l'erreur ?",
+      "label": "main.c appelle est_pair sans inclure arithmetique.h.",
+      "type": "choice",
+      "answer": "à la compilation de main.c",
+      "options": [
+        "à la compilation de main.c",
+        "à l'édition de liens",
+        "à l'exécution",
+        "nulle part"
+      ]
+    },
+    {
+      "id": "sans-definition",
+      "group": "Où apparaît l'erreur ?",
+      "label": "arithmetique.h déclare est_pair, mais aucun .c ne la définit.",
+      "type": "choice",
+      "answer": "à l'édition de liens",
+      "options": [
+        "à la compilation de main.c",
+        "à l'édition de liens",
+        "à l'exécution",
+        "nulle part"
+      ]
+    },
+    {
+      "id": "double-definition",
+      "group": "Où apparaît l'erreur ?",
+      "label": "est_pair est définie dans arithmetique.c et aussi dans main.c.",
+      "type": "choice",
+      "answer": "à l'édition de liens",
+      "options": [
+        "à la compilation de main.c",
+        "à l'édition de liens",
+        "à l'exécution",
+        "nulle part"
+      ]
+    },
+    {
+      "id": "deux-prototypes",
+      "group": "Où apparaît l'erreur ?",
+      "label": "Le prototype de est_pair apparaît deux fois dans main.c.",
+      "type": "choice",
+      "answer": "nulle part",
+      "options": [
+        "à la compilation de main.c",
+        "à l'édition de liens",
+        "à l'exécution",
+        "nulle part"
+      ]
+    },
+    {
+      "id": "undefined",
+      "group": "Les messages",
+      "label": "Le message « undefined reference to mult » vient de l'étape :",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "édition de liens",
+          "édition des liens",
+          "éditeur de liens",
+          "linker",
+          "link"
+        ]
+      }
+    },
+    {
+      "id": "option-c",
+      "group": "Les messages",
+      "label": "L'option de gcc qui compile main.c en main.o sans faire l'édition de liens",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "-c"
+        ]
+      }
+    },
+    {
+      "id": "h-compile",
+      "group": "Les messages",
+      "label": "Un fichier .h est compilé séparément pour produire un .o.",
+      "type": "bool",
+      "answer": false
+    }
+  ]
+}

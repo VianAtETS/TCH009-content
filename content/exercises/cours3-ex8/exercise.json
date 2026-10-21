@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours3-ex8",
+  "title": "Ex.8 équation du second degré",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-15T13:00:00-04:00"
+  },
+  "skills": [
+    "conditions",
+    "scanf",
+    "printf",
+    "boolean-logic",
+    "libraries"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

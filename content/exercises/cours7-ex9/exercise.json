@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "cours7-ex9",
+  "title": "Ex.9 un menu avec do…while",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  },
+  "skills": [
+    "do-while",
+    "for",
+    "scanf",
+    "printf",
+    "switch",
+    "conditions"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

@@ -3,7 +3,15 @@
   "id": "tp1",
   "title": "TP 1",
   "items": [
-    "tp1"
+    "tp1",
+    "tp1-ex2",
+    "tp1-ex3",
+    "tp1-ex4",
+    "tp1-ex5",
+    "tp1-ex6",
+    "tp1-ex7",
+    "tp1-ex8",
+    "tp1-ex9"
   ],
   "release": {
     "state": "scheduled",

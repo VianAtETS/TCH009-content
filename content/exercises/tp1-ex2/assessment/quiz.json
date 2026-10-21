@@ -1,0 +1,47 @@
+{
+  "label": "L'octal",
+  "questions": [
+    {
+      "id": "o8",
+      "group": "Octal",
+      "label": "8 en octal",
+      "type": "int",
+      "answer": "10"
+    },
+    {
+      "id": "o64",
+      "group": "Octal",
+      "label": "64 en octal",
+      "type": "int",
+      "answer": "100"
+    },
+    {
+      "id": "o255",
+      "group": "Octal",
+      "label": "255 en octal",
+      "type": "int",
+      "answer": "377"
+    },
+    {
+      "id": "d17",
+      "group": "Octal",
+      "label": "L'octal 17 en base 10",
+      "type": "int",
+      "answer": "15"
+    },
+    {
+      "id": "d755",
+      "group": "Octal",
+      "label": "L'octal 755 en base 10",
+      "type": "int",
+      "answer": "493"
+    },
+    {
+      "id": "b110101",
+      "group": "Octal",
+      "label": "Le binaire 110101 en octal (groupez les bits par 3)",
+      "type": "int",
+      "answer": "65"
+    }
+  ]
+}

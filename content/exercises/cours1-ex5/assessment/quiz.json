@@ -1,0 +1,68 @@
+{
+  "label": "Addition binaire",
+  "questions": [
+    {
+      "id": "a1-res",
+      "group": "Calcul 1 : 01101100 + 00110101",
+      "label": "Résultat sur 8 bits",
+      "type": "bin8",
+      "answer": "10100001"
+    },
+    {
+      "id": "a1-ret",
+      "group": "Calcul 1 : 01101100 + 00110101",
+      "label": "Une retenue sort du bit de poids fort.",
+      "type": "bool",
+      "answer": false
+    },
+    {
+      "id": "a1-deb",
+      "group": "Calcul 1 : 01101100 + 00110101",
+      "label": "Lu en complément à 2, le résultat déborde (il est faux).",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "a2-res",
+      "group": "Calcul 2 : 11001000 + 01010000",
+      "label": "Résultat sur 8 bits",
+      "type": "bin8",
+      "answer": "00011000"
+    },
+    {
+      "id": "a2-ret",
+      "group": "Calcul 2 : 11001000 + 01010000",
+      "label": "Une retenue sort du bit de poids fort.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "a2-deb",
+      "group": "Calcul 2 : 11001000 + 01010000",
+      "label": "Lu en complément à 2, le résultat déborde (il est faux).",
+      "type": "bool",
+      "answer": false
+    },
+    {
+      "id": "a3-res",
+      "group": "Calcul 3 : 10000001 + 11111111",
+      "label": "Résultat sur 8 bits",
+      "type": "bin8",
+      "answer": "10000000"
+    },
+    {
+      "id": "a3-ret",
+      "group": "Calcul 3 : 10000001 + 11111111",
+      "label": "Une retenue sort du bit de poids fort.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "a3-deb",
+      "group": "Calcul 3 : 10000001 + 11111111",
+      "label": "Lu en complément à 2, le résultat déborde (il est faux).",
+      "type": "bool",
+      "answer": false
+    }
+  ]
+}

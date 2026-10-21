@@ -1,0 +1,89 @@
+{
+  "label": "Prédire un printf",
+  "questions": [
+    {
+      "id": "l1",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 1",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "3"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l2",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 2",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "3.50"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l3",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 3",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "3.00"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l4",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 4",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "1"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l5",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 5",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "0.667"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l6",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 6",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "3"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "l7",
+      "group": "Ce qu'affiche chaque ligne",
+      "label": "Ligne 7",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "B"
+        ],
+        "strict": true
+      }
+    }
+  ]
+}

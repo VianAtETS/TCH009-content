@@ -1,0 +1,47 @@
+{
+  "label": "Suivre les appels",
+  "questions": [
+    {
+      "id": "a",
+      "group": "Ce qu'affiche le programme",
+      "label": "Ligne A",
+      "type": "int",
+      "answer": "25"
+    },
+    {
+      "id": "b",
+      "group": "Ce qu'affiche le programme",
+      "label": "Ligne B",
+      "type": "int",
+      "answer": "3"
+    },
+    {
+      "id": "c",
+      "group": "Ce qu'affiche le programme",
+      "label": "Ligne C",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "d",
+      "group": "Ce qu'affiche le programme",
+      "label": "Ligne D",
+      "type": "int",
+      "answer": "25"
+    },
+    {
+      "id": "nb",
+      "group": "Questions",
+      "label": "Nombre total d'appels de carre pendant l'exécution",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "void",
+      "group": "Questions",
+      "label": "afficher_double retourne une valeur à main.",
+      "type": "bool",
+      "answer": false
+    }
+  ]
+}

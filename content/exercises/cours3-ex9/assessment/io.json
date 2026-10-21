@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "stdin": "12 + 4\n",
+      "expect": [
+        16
+      ]
+    },
+    {
+      "stdin": "7 - 10\n",
+      "expect": [
+        -3
+      ]
+    },
+    {
+      "stdin": "2.5 * 4\n",
+      "expect": [
+        10
+      ]
+    },
+    {
+      "stdin": "9 / 2\n",
+      "expect": [
+        4.5
+      ]
+    },
+    {
+      "stdin": "5 / 0\n",
+      "contains": "erreur",
+      "absent": [
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "3 % 2\n",
+      "contains": "invalide",
+      "absent": [
+        "erreur"
+      ]
+    }
+  ]
+}

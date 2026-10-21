@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "name": "arithmetique.h"
+    },
+    {
+      "name": "arithmetique.c"
+    },
+    {
+      "name": "geometrie.h"
+    },
+    {
+      "name": "geometrie.c"
+    }
+  ]
+}

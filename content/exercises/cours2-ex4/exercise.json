@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours2-ex4",
+  "title": "Ex.4 moyenne de trois notes",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-08T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "printf",
+    "variables",
+    "types",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

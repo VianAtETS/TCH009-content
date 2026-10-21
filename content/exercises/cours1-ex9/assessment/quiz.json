@@ -1,0 +1,47 @@
+{
+  "label": "Unités et capacités",
+  "questions": [
+    {
+      "id": "kio2",
+      "group": "Unités et capacités",
+      "label": "Nombre d'octets dans 2 Kio",
+      "type": "int",
+      "answer": "2048"
+    },
+    {
+      "id": "hexbits",
+      "group": "Unités et capacités",
+      "label": "Nombre de bits représentés par un chiffre hexadécimal",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "lettres",
+      "group": "Unités et capacités",
+      "label": "Nombre minimal de bits pour coder les 26 lettres de l'alphabet",
+      "type": "int",
+      "answer": "5"
+    },
+    {
+      "id": "mille",
+      "group": "Unités et capacités",
+      "label": "Nombre minimal de bits pour coder 1000 valeurs différentes",
+      "type": "int",
+      "answer": "10"
+    },
+    {
+      "id": "image",
+      "group": "Unités et capacités",
+      "label": "Taille en octets d'une image de 100 par 100 pixels, chaque pixel sur 8 bits",
+      "type": "int",
+      "answer": "10000"
+    },
+    {
+      "id": "hex2",
+      "group": "Unités et capacités",
+      "label": "Nombre de valeurs différentes qu'on peut écrire avec 2 chiffres hexadécimaux",
+      "type": "int",
+      "answer": "256"
+    }
+  ]
+}

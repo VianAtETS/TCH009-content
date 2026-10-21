@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours4-ex5",
+  "title": "Ex.5 table de multiplication",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-22T13:00:00-04:00"
+  },
+  "skills": [
+    "while",
+    "for",
+    "scanf",
+    "printf",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

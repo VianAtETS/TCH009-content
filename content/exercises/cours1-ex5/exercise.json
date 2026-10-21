@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours1-ex5",
+  "title": "Ex.5 addition binaire et débordement",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-01T13:00:00-04:00"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

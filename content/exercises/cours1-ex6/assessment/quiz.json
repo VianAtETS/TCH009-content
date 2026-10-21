@@ -1,0 +1,61 @@
+{
+  "label": "Plages de valeurs",
+  "questions": [
+    {
+      "id": "u8max",
+      "group": "Plages de valeurs",
+      "label": "Plus grande valeur d'un entier non signé sur 8 bits",
+      "type": "int",
+      "answer": "255"
+    },
+    {
+      "id": "s8min",
+      "group": "Plages de valeurs",
+      "label": "Plus petite valeur d'un entier signé sur 8 bits",
+      "type": "int",
+      "answer": "-128"
+    },
+    {
+      "id": "s8max",
+      "group": "Plages de valeurs",
+      "label": "Plus grande valeur d'un entier signé sur 8 bits",
+      "type": "int",
+      "answer": "127"
+    },
+    {
+      "id": "u16max",
+      "group": "Plages de valeurs",
+      "label": "Plus grande valeur d'un entier non signé sur 16 bits",
+      "type": "int",
+      "answer": "65535"
+    },
+    {
+      "id": "s16min",
+      "group": "Plages de valeurs",
+      "label": "Plus petite valeur d'un entier signé sur 16 bits",
+      "type": "int",
+      "answer": "-32768"
+    },
+    {
+      "id": "u12max",
+      "group": "Plages de valeurs",
+      "label": "Plus grande valeur d'un entier non signé sur 12 bits",
+      "type": "int",
+      "answer": "4095"
+    },
+    {
+      "id": "n10",
+      "group": "Plages de valeurs",
+      "label": "Nombre de valeurs différentes sur 10 bits",
+      "type": "int",
+      "answer": "1024"
+    },
+    {
+      "id": "bits300",
+      "group": "Plages de valeurs",
+      "label": "Nombre minimal de bits pour écrire 300 en binaire non signé",
+      "type": "int",
+      "answer": "9"
+    }
+  ]
+}

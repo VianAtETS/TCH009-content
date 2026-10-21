@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp7-ex8",
+  "title": "Ex.8 age",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "conditions",
+    "return-values",
+    "libraries"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

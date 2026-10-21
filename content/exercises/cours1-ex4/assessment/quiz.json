@@ -1,0 +1,61 @@
+{
+  "label": "Conversions par quartets",
+  "questions": [
+    {
+      "id": "bh-10110110",
+      "group": "Binaire vers hexadécimal",
+      "label": "10110110",
+      "type": "hex8",
+      "answer": "B6"
+    },
+    {
+      "id": "bh-01011111",
+      "group": "Binaire vers hexadécimal",
+      "label": "01011111",
+      "type": "hex8",
+      "answer": "5F"
+    },
+    {
+      "id": "bh-11100001",
+      "group": "Binaire vers hexadécimal",
+      "label": "11100001",
+      "type": "hex8",
+      "answer": "E1"
+    },
+    {
+      "id": "bh-00001010",
+      "group": "Binaire vers hexadécimal",
+      "label": "00001010",
+      "type": "hex8",
+      "answer": "0A"
+    },
+    {
+      "id": "hb-3C",
+      "group": "Hexadécimal vers binaire (8 bits)",
+      "label": "3C",
+      "type": "bin8",
+      "answer": "00111100"
+    },
+    {
+      "id": "hb-A7",
+      "group": "Hexadécimal vers binaire (8 bits)",
+      "label": "A7",
+      "type": "bin8",
+      "answer": "10100111"
+    },
+    {
+      "id": "hb-F0",
+      "group": "Hexadécimal vers binaire (8 bits)",
+      "label": "F0",
+      "type": "bin8",
+      "answer": "11110000"
+    },
+    {
+      "id": "hb-1B",
+      "group": "Hexadécimal vers binaire (8 bits)",
+      "label": "1B",
+      "type": "bin8",
+      "answer": "00011011"
+    }
+  ]
+}

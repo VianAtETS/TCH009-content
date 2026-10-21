@@ -1,0 +1,38 @@
+{
+  "label": "Ordre des octets",
+  "questions": [
+    {
+      "id": "first",
+      "group": "Petit-boutiste",
+      "label": "Pour 0x12345678, l'octet à l'adresse la plus basse",
+      "type": "hex8",
+      "answer": "78"
+    },
+    {
+      "id": "ord",
+      "group": "Petit-boutiste",
+      "label": "Rangez les octets de 0xA1B2C3D4 par adresse croissante",
+      "type": "order",
+      "answer": [
+        "D4",
+        "C3",
+        "B2",
+        "A1"
+      ]
+    },
+    {
+      "id": "v10",
+      "group": "Petit-boutiste",
+      "label": "La mémoire contient 0A 00 00 00 : la valeur de l'entier en base 10",
+      "type": "int",
+      "answer": "10"
+    },
+    {
+      "id": "v300",
+      "group": "Petit-boutiste",
+      "label": "La mémoire contient 2C 01 00 00 : la valeur de l'entier en base 10",
+      "type": "int",
+      "answer": "300"
+    }
+  ]
+}

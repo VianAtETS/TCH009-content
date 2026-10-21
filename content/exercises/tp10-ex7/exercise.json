@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp10-ex7",
+  "title": "Ex.7 trier_trois",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T13:00:00-04:00"
+  },
+  "skills": [
+    "pointers",
+    "functions",
+    "parameters"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

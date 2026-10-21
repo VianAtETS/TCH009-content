@@ -1,0 +1,81 @@
+{
+  "label": "Types et tailles",
+  "questions": [
+    {
+      "id": "char",
+      "group": "Taille en octets",
+      "label": "sizeof(char)",
+      "type": "int",
+      "answer": "1"
+    },
+    {
+      "id": "int",
+      "group": "Taille en octets",
+      "label": "sizeof(int)",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "double",
+      "group": "Taille en octets",
+      "label": "sizeof(double)",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "prix",
+      "group": "Le bon type",
+      "label": "Le prix d'un article, comme 19.99",
+      "type": "choice",
+      "answer": "double",
+      "options": [
+        "int",
+        "double",
+        "char"
+      ]
+    },
+    {
+      "id": "etudiants",
+      "group": "Le bon type",
+      "label": "Le nombre d'étudiants d'un groupe",
+      "type": "choice",
+      "answer": "int",
+      "options": [
+        "int",
+        "double",
+        "char"
+      ]
+    },
+    {
+      "id": "lettre",
+      "group": "Le bon type",
+      "label": "La lettre d'une note, comme B",
+      "type": "choice",
+      "answer": "char",
+      "options": [
+        "int",
+        "double",
+        "char"
+      ]
+    },
+    {
+      "id": "tronque",
+      "group": "Conversions",
+      "label": "Valeur de n après int n = 7.9;",
+      "type": "int",
+      "answer": "7"
+    },
+    {
+      "id": "ascii",
+      "group": "Conversions",
+      "label": "Ce qu'affiche printf(\"%c\", 66);",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "B"
+        ],
+        "strict": true
+      }
+    }
+  ]
+}

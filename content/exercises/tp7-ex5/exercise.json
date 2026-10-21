@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp7-ex5",
+  "title": "Ex.5 jour_de_l_annee",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-16T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "conditions",
+    "return-values",
+    "libraries"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

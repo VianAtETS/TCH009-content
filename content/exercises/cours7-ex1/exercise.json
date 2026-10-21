@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours7-ex1",
+  "title": "Ex.1 mon premier module",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  },
+  "skills": [
+    "libraries",
+    "functions",
+    "return-values"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

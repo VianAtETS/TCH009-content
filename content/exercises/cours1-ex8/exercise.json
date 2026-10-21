@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "cours1-ex8",
+  "title": "Ex.8 décoder un float IEEE 754",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-01T13:00:00-04:00"
+  },
+  "skills": [
+    "number-systems",
+    "binary-hexadecimal"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

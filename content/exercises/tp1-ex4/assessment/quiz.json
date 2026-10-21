@@ -1,0 +1,59 @@
+{
+  "label": "Couleurs RGB",
+  "questions": [
+    {
+      "id": "o-r",
+      "group": "La couleur #FF8000",
+      "label": "Rouge",
+      "type": "int",
+      "answer": "255"
+    },
+    {
+      "id": "o-g",
+      "group": "La couleur #FF8000",
+      "label": "Vert",
+      "type": "int",
+      "answer": "128"
+    },
+    {
+      "id": "o-b",
+      "group": "La couleur #FF8000",
+      "label": "Bleu",
+      "type": "int",
+      "answer": "0"
+    },
+    {
+      "id": "d-r",
+      "group": "La couleur #1E90FF",
+      "label": "Rouge",
+      "type": "int",
+      "answer": "30"
+    },
+    {
+      "id": "d-g",
+      "group": "La couleur #1E90FF",
+      "label": "Vert",
+      "type": "int",
+      "answer": "144"
+    },
+    {
+      "id": "nb",
+      "group": "Couleurs",
+      "label": "Nombre de couleurs différentes avec un octet par composante",
+      "type": "int",
+      "answer": "16777216"
+    },
+    {
+      "id": "hex",
+      "group": "Couleurs",
+      "label": "La couleur rouge 18, vert 52, bleu 86, au format #RRVVBB",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "#123456",
+          "123456"
+        ]
+      }
+    }
+  ]
+}

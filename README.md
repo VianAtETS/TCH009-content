@@ -239,7 +239,7 @@ passez son `release` à `archived` plutôt que de le supprimer.
 
 ## État du contenu TCH009
 
-Collections : `cours1` à `cours4`, `cours6`, `tp1` à `tp12` (`tp4` et `tp9` sont les
+Collections : `cours1` à `cours4`, `cours6`, `cours7`, `tp1` à `tp12` (`tp4` et `tp9` sont les
 révisions des intras), `devoir` (le devoir d'équipe, `assignments/devoir.json`) et
 `verifications`.
 

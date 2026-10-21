@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours4-ex8",
+  "title": "Ex.8 doubler un capital",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-22T13:00:00-04:00"
+  },
+  "skills": [
+    "while",
+    "for",
+    "scanf",
+    "printf",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "general-engineering"
+  ],
+  "bonus": true
+}

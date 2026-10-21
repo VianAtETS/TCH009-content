@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "13 est impair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "6 est pair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "-20 est pair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "99 est impair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "0 est pair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "-7 est impair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "58 est pair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "31 est impair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "100 est pair"
+    },
+    {
+      "stdin": "13\n6\n-20\n99\n0\n-7\n58\n31\n100\n-1\n",
+      "contains": "-1 est impair"
+    }
+  ]
+}

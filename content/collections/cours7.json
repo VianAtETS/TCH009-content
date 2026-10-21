@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours7",
+  "title": "Cours 7",
+  "items": [
+    "cours7-ex1",
+    "cours7-ex2",
+    "cours7-ex3",
+    "cours7-ex4",
+    "cours7-ex5",
+    "cours7-ex6",
+    "cours7-ex7",
+    "cours7-ex8",
+    "cours7-ex9",
+    "cours7-ex10"
+  ],
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  }
+}

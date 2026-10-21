@@ -1,0 +1,69 @@
+{
+  "label": "Adresses et tailles",
+  "questions": [
+    {
+      "id": "int",
+      "group": "Adresses et tailles",
+      "label": "Taille affichée pour var_entiere, en octets",
+      "type": "int",
+      "answer": "4"
+    },
+    {
+      "id": "double",
+      "group": "Adresses et tailles",
+      "label": "Taille affichée pour var_reelle, en octets",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "adresse",
+      "group": "Adresses et tailles",
+      "label": "Taille d'une adresse (sizeof(&var_reelle)), en octets",
+      "type": "int",
+      "answer": "8"
+    },
+    {
+      "id": "format",
+      "group": "Adresses et tailles",
+      "label": "Le format de printf qui affiche une adresse",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "%p"
+        ]
+      }
+    },
+    {
+      "id": "expr",
+      "group": "Adresses et tailles",
+      "label": "L'expression qui donne l'adresse de var_reelle",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "&var_reelle"
+        ],
+        "strict": true
+      }
+    },
+    {
+      "id": "meme",
+      "group": "La fonction afficher_adresse",
+      "label": "afficher_adresse affiche la même adresse que celle de var_entiere dans main.",
+      "type": "bool",
+      "answer": false
+    },
+    {
+      "id": "pourquoi",
+      "group": "La fonction afficher_adresse",
+      "label": "Pourquoi ?",
+      "type": "choice",
+      "answer": "n est une copie de var_entiere, rangée ailleurs sur la pile",
+      "options": [
+        "n est une copie de var_entiere, rangée ailleurs sur la pile",
+        "printf convertit l'adresse en double",
+        "les adresses changent à chaque instruction",
+        "var_entiere est déplacée au moment de l'appel"
+      ]
+    }
+  ]
+}

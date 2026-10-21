@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex9",
+  "title": "Ex.9 distance et périmètre",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "types",
+    "libraries"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "civil"
+  ],
+  "bonus": true
+}

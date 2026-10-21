@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cours7-ex5",
+  "title": "Ex.5 pair ou impair avec do…while",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  },
+  "skills": [
+    "do-while",
+    "for",
+    "scanf",
+    "printf",
+    "conditions"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "computing"
+  ]
+}

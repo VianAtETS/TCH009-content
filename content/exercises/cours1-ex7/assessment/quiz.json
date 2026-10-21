@@ -1,0 +1,54 @@
+{
+  "label": "Soustraction en complément à 2",
+  "questions": [
+    {
+      "id": "c1-a",
+      "group": "Calcul 1 : 45 - 19",
+      "label": "45 en binaire",
+      "type": "bin8",
+      "answer": "00101101"
+    },
+    {
+      "id": "c1-b",
+      "group": "Calcul 1 : 45 - 19",
+      "label": "Complément à 2 de 19",
+      "type": "bin8",
+      "answer": "11101101"
+    },
+    {
+      "id": "c1-s",
+      "group": "Calcul 1 : 45 - 19",
+      "label": "Somme des deux octets, sur 8 bits",
+      "type": "bin8",
+      "answer": "00011010"
+    },
+    {
+      "id": "c1-d",
+      "group": "Calcul 1 : 45 - 19",
+      "label": "Résultat en base 10",
+      "type": "int",
+      "answer": "26"
+    },
+    {
+      "id": "c2-b",
+      "group": "Calcul 2 : 20 - 50",
+      "label": "Complément à 2 de 50",
+      "type": "bin8",
+      "answer": "11001110"
+    },
+    {
+      "id": "c2-s",
+      "group": "Calcul 2 : 20 - 50",
+      "label": "Somme de 20 et de ce complément, sur 8 bits",
+      "type": "bin8",
+      "answer": "11100010"
+    },
+    {
+      "id": "c2-d",
+      "group": "Calcul 2 : 20 - 50",
+      "label": "Ce résultat lu en complément à 2, en base 10",
+      "type": "int",
+      "answer": "-30"
+    }
+  ]
+}

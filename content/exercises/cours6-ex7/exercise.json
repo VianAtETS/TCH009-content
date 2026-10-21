@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cours6-ex7",
+  "title": "Ex.7 volume d'un cylindre",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "types"
+  ],
+  "difficulty": "intro",
+  "contexts": [
+    "mechanical"
+  ],
+  "bonus": true
+}

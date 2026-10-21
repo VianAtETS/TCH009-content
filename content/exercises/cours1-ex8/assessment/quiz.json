@@ -1,0 +1,45 @@
+{
+  "label": "IEEE 754 à l'envers",
+  "questions": [
+    {
+      "id": "f-41480000",
+      "group": "Motifs à décoder",
+      "label": "0x41480000",
+      "type": "number",
+      "answer": {
+        "value": 12.5,
+        "margin": 0.0001
+      }
+    },
+    {
+      "id": "f-C0A00000",
+      "group": "Motifs à décoder",
+      "label": "0xC0A00000",
+      "type": "number",
+      "answer": {
+        "value": -5.0,
+        "margin": 0.0001
+      }
+    },
+    {
+      "id": "f-3F400000",
+      "group": "Motifs à décoder",
+      "label": "0x3F400000",
+      "type": "number",
+      "answer": {
+        "value": 0.75,
+        "margin": 0.0001
+      }
+    },
+    {
+      "id": "f-42F60000",
+      "group": "Motifs à décoder",
+      "label": "0x42F60000",
+      "type": "number",
+      "answer": {
+        "value": 123.0,
+        "margin": 0.0001
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "label": "short",
+  "questions": [
+    {
+      "id": "max",
+      "group": "Entiers de 16 bits",
+      "label": "Plus grande valeur d'un short signé",
+      "type": "int",
+      "answer": "32767"
+    },
+    {
+      "id": "m1",
+      "group": "Entiers de 16 bits",
+      "label": "-1 en hexadécimal sur 16 bits",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "FFFF",
+          "0xFFFF"
+        ]
+      }
+    },
+    {
+      "id": "m300",
+      "group": "Entiers de 16 bits",
+      "label": "-300 en hexadécimal sur 16 bits",
+      "type": "text",
+      "answer": {
+        "accept": [
+          "FED4",
+          "0xFED4"
+        ]
+      }
+    },
+    {
+      "id": "x8000",
+      "group": "Entiers de 16 bits",
+      "label": "0x8000 lu comme un short signé, en base 10",
+      "type": "int",
+      "answer": "-32768"
+    },
+    {
+      "id": "x00ff",
+      "group": "Entiers de 16 bits",
+      "label": "0x00FF lu comme un short signé, en base 10",
+      "type": "int",
+      "answer": "255"
+    },
+    {
+      "id": "xff00",
+      "group": "Entiers de 16 bits",
+      "label": "0xFF00 lu comme un short signé, en base 10",
+      "type": "int",
+      "answer": "-256"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours4-ex10",
+  "title": "Ex.10 somme des carrés",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-22T13:00:00-04:00"
+  },
+  "skills": [
+    "while",
+    "for",
+    "scanf",
+    "printf",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

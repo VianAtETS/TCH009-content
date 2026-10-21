@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "tp10-ex3",
+  "title": "Ex.3 ce que deviennent les variables locales",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-06T13:00:00-04:00"
+  },
+  "skills": [
+    "pointers",
+    "functions"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ]
+}

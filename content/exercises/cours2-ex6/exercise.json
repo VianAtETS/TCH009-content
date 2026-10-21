@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "cours2-ex6",
+  "title": "Ex.6 distance de freinage",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-08T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "printf",
+    "variables",
+    "types",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "mechanical"
+  ],
+  "bonus": true
+}

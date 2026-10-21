@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours7-ex8",
+  "title": "Ex.8 un module de conversion du temps",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-13T13:00:00-04:00"
+  },
+  "skills": [
+    "libraries",
+    "functions",
+    "return-values"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

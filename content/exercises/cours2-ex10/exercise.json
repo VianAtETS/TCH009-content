@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "cours2-ex10",
+  "title": "Ex.10 prédire un printf",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-09-08T13:00:00-04:00"
+  },
+  "skills": [
+    "printf",
+    "types",
+    "arithmetic-operators"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp12-ex7",
+  "title": "Ex.7 compter_voyelles",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-11-20T13:00:00-04:00"
+  },
+  "skills": [
+    "strings",
+    "functions",
+    "pointers"
+  ],
+  "difficulty": "foundation",
+  "contexts": [
+    "computing"
+  ],
+  "bonus": true
+}

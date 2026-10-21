@@ -1,0 +1,58 @@
+{
+  "label": "Variables locales et pile",
+  "questions": [
+    {
+      "id": "probleme",
+      "group": "Le programme lire_entier",
+      "label": "Le problème de lire_entier :",
+      "type": "choice",
+      "answer": "elle retourne l'adresse d'une variable qui n'existe plus après le return",
+      "options": [
+        "elle retourne l'adresse d'une variable qui n'existe plus après le return",
+        "scanf ne peut pas lire dans une variable locale",
+        "une fonction ne peut pas retourner un pointeur",
+        "il n'y a aucun problème"
+      ]
+    },
+    {
+      "id": "avertissement",
+      "group": "Le programme lire_entier",
+      "label": "gcc signale ce problème par un avertissement à la compilation.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "affichage",
+      "group": "Le programme lire_entier",
+      "label": "Ce que main affiche :",
+      "type": "choice",
+      "answer": "on ne peut pas le prévoir (comportement indéfini)",
+      "options": [
+        "toujours la valeur saisie",
+        "toujours 0",
+        "on ne peut pas le prévoir (comportement indéfini)",
+        "une erreur de compilation"
+      ]
+    },
+    {
+      "id": "meme-adresse",
+      "group": "Le programme des fonctions fictives",
+      "label": "Les deux adresses affichées sont souvent identiques.",
+      "type": "bool",
+      "answer": true
+    },
+    {
+      "id": "explication",
+      "group": "Le programme des fonctions fictives",
+      "label": "Pourquoi ?",
+      "type": "choice",
+      "answer": "x n'existe plus quand fonction_fictive2 s'exécute : sa place sur la pile est réutilisée pour y",
+      "options": [
+        "x n'existe plus quand fonction_fictive2 s'exécute : sa place sur la pile est réutilisée pour y",
+        "x et y sont la même variable",
+        "le compilateur fusionne les deux fonctions",
+        "les variables locales sont stockées dans le segment de données"
+      ]
+    }
+  ]
+}

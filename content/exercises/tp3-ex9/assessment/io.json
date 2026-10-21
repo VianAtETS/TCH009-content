@@ -1,0 +1,114 @@
+{
+  "cases": [
+    {
+      "stdin": "95\n",
+      "contains": "lettre : a",
+      "absent": [
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "90\n",
+      "contains": "lettre : a",
+      "absent": [
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "89\n",
+      "contains": "lettre : b",
+      "absent": [
+        "lettre : a",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "70\n",
+      "contains": "lettre : c",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : d",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "65\n",
+      "contains": "lettre : d",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : c",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "59\n",
+      "contains": "lettre : e",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "0\n",
+      "contains": "lettre : e",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "100\n",
+      "contains": "lettre : a",
+      "absent": [
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e",
+        "invalide"
+      ]
+    },
+    {
+      "stdin": "101\n",
+      "contains": "invalide",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e"
+      ]
+    },
+    {
+      "stdin": "-5\n",
+      "contains": "invalide",
+      "absent": [
+        "lettre : a",
+        "lettre : b",
+        "lettre : c",
+        "lettre : d",
+        "lettre : e"
+      ]
+    }
+  ]
+}
