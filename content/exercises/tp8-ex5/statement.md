@@ -6,22 +6,8 @@ divisible que par 1 et par lui-même). Le projet doit, entre autres :
 - afficher des résultats (la liste des premiers jusqu'à N, un menu…) ;
 - vérifier automatiquement que les fonctions de calcul sont correctes.
 
-## Partie 1 : sur papier (5 minutes, sans regarder la suite)
-
-Décrivez en 100 à 150 mots comment vous organiseriez ce projet : les fichiers, le rôle de
-chacun, quelques fonctions par module (nom et rôle, sans le code) et ce qui va dans le `.h`
-plutôt que dans le `.c`. Puis vérifiez votre réponse avec cette grille :
-
-- au moins un module de **calcul** séparé de l'**affichage** (les calculs n'affichent rien) ;
-- un fichier `main.c` qui ne contient que le programme principal (le menu) ;
-- un fichier de **tests** qui inclut l'en-tête du module de calcul ;
-- le `.h` contient la **garde d'inclusion** et les **prototypes** des fonctions offertes ;
-- le `.c` contient les **définitions**, plus les fonctions internes déclarées `static` ;
-- chaque choix est **justifié** en une phrase.
-
-## Partie 2 : écrire le module de calcul
-
-Écrivez le module `premiers` : l'en-tête `premiers.h` et l'implémentation `premiers.c`.
+Écrivez le module de calcul `premiers` : l'en-tête `premiers.h` et l'implémentation `premiers.c`.
+Les calculs n'affichent rien : l'affichage et le menu appartiennent à d'autres fichiers.
 
 **`premiers.h`** doit :
 
