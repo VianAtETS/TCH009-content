@@ -1,16 +1,13 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    void min_max_saisie(int nb_valeurs, int *minimum,
-                        int *maximum);
+```c
+void min_max_saisie(int nb_valeurs, int *minimum, int *maximum);
+```
 
-Elle demande a l'usager de saisir nb_valeurs entiers, et
-fournit a l'appelant le plus petit et le plus grand par
-l'intermediaire des deux pointeurs.
+Elle demande à l'utilisateur de saisir `nb_valeurs` entiers, puis fournit à l'appelant le plus petit et le plus grand d'entre eux, par l'intermédiaire des deux pointeurs.
 
-Ton main saisit D'ABORD le nombre de valeurs, appelle la
-fonction, puis affiche le MINIMUM PUIS le MAXIMUM, dans cet
-ordre.
+Écrivez aussi le `main` : il saisit **d'abord** le nombre de valeurs, appelle la fonction, puis affiche le **minimum**, **puis** le **maximum**, dans cet ordre.
 
-Cet exercice est teste en soumettant le programme complet :
-la fonction lit au clavier, elle ne peut donc pas etre
-appelee isolement.
+Cet exercice est vérifié en exécutant votre programme complet : la fonction lit au clavier, elle ne peut donc pas être appelée seule par un test.
+
+Par exemple, pour la saisie `5`, puis `12 4 30 7 19`, le programme affiche 4, puis 30.

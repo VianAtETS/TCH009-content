@@ -1,4 +1,4 @@
-À la lumière de ce qui précède (exécution des fonctions et mémoire), essayez de deviner ce qu'affichera le programme suivant :
+Sans exécuter le code, prédisez ce qu'affiche le programme suivant :
 
 ```c
 void incrementer(int a) {

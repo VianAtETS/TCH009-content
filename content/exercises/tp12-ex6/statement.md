@@ -1,20 +1,15 @@
-Ecrivez les DEUX fonctions :
+Écrivez les **deux** fonctions :
 
-    void cryptage_cesar(char *message_clair, int cle,
-                        char *message_crypte);
-    void decryptage_cesar(char *message_crypte, int cle,
-                          char *message_clair);
+```c
+void cryptage_cesar(char *message_clair, int cle, char *message_crypte);
+void decryptage_cesar(char *message_crypte, int cle, char *message_clair);
+```
 
-Le chiffrement decale chaque lettre de `cle` positions dans
-l'alphabet, en repartant au debut apres Z. Avec une cle de 5,
-`Bonjour` devient `Gtsotzw`.
+Le chiffrement de César décale chaque lettre de `cle` positions dans l'alphabet, en repartant au début après Z. Avec une clé de 5, `Bonjour` devient `Gtsotzw`. Le déchiffrement fait le décalage inverse.
 
-(L'enonce ecrit `Gtsotz` : il y manque une lettre, `Bonjour`
-en compte sept.)
+- La **casse** est conservée : une majuscule reste majuscule.
+- Tout ce qui n'est pas une lettre reste inchangé : espaces, chiffres et ponctuation (`,` `.` `;` `?` `!`).
 
-    - la CASSE est conservee : une majuscule reste majuscule ;
-    - tout ce qui n'est pas une lettre ne bouge pas :
-      espaces, chiffres et ponctuation ( , . ; ? ! ).
+Chaque fonction écrit son résultat dans la chaîne de sortie, terminée par `'\0'`.
 
-Chaque fonction ecrit son resultat dans la chaine de sortie,
-terminee par '\0'.
+Déclarez les prototypes dans `strutils.h` et écrivez les fonctions dans `strutils.c`.

@@ -1,16 +1,13 @@
-L'enonce parle d'un affichage ; ici la fonction REMPLIT un
-tableau, pour qu'elle soit testable :
+Un nombre est **parfait** si la somme de ses diviseurs stricts (tous ses diviseurs sauf lui-même) vaut le nombre lui-même : 6 = 1 + 2 + 3. Le nombre 1 n'a aucun diviseur strict (la somme vaut 0) : il n'est donc **pas** parfait.
 
-    int nombres_parfaits(int n, int resultats[]);
+Écrivez la fonction :
 
-Elle place dans resultats[] tous les nombres parfaits
-inferieurs ou egaux a n, dans l'ordre croissant, et retourne
-combien elle en a trouve.
+```c
+int nombres_parfaits(int n, int resultats[]);
+```
 
-Un nombre est parfait si la somme de ses diviseurs stricts
-vaut le nombre lui-meme : 6 = 1 + 2 + 3. Le nombre 1 n'a aucun
-diviseur strict (la somme vaut 0) : il n'est donc PAS parfait.
+Elle place dans `resultats` tous les nombres parfaits inférieurs ou égaux à `n`, dans l'ordre croissant, et retourne combien elle en a trouvé.
 
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Par exemple, `nombres_parfaits(500, r)` retourne 3 et place 6, 28 et 496 dans `r`.
+
+Déclarez le prototype dans `fonctions.h` et écrivez la fonction dans `fonctions.c`.

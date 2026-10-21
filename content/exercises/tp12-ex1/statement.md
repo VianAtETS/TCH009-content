@@ -1,9 +1,11 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int str_taille(char *chaine);
+```c
+int str_taille(char *chaine);
+```
 
-Elle retourne le nombre de caracteres de la chaine, SANS
-compter le '\0' final.
+Elle retourne le nombre de caractères de la chaîne, **sans** compter le `'\0'` final.
 
-L'enonce INTERDIT d'utiliser la fonction equivalente de
-string.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.
+Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strlen`) : tout l'objet de l'exercice est de l'écrire vous-même.
+
+Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.

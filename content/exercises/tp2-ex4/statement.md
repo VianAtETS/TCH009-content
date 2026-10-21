@@ -2,4 +2,4 @@ Saisissez le `rayon` d'un cercle (nombre **réel**, `double`), puis affichez son
 
 * *Rappel* : $A = pi * r^2$
 
-Vous pouvez definir votre propre constante `PI` avec `#define`.
+Vous pouvez définir votre propre constante `PI` avec `#define`.

@@ -1,14 +1,14 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int copier_tableau(int tab_source[], int nb_elts_source,
-                       int tab_dest[], int max_elts_dest);
+```c
+int copier_tableau(int tab_source[], int nb_elts_source,
+                   int tab_dest[], int max_elts_dest);
+```
 
-Elle copie les nb_elts_source premieres cases de la source
-vers la destination.
+Elle copie les `nb_elts_source` premières cases de la source vers la destination, qui peut contenir `max_elts_dest` cases.
 
-    - verifie D'ABORD que la copie est possible, c'est-a-dire
-      que nb_elts_source <= max_elts_dest ;
-    - retourne une valeur vraie si elle a eu lieu, fausse
-      sinon, et n'ecrit alors rien dans la destination ;
-    - si la destination est plus grande que le nombre de
-      cases copiees, met des ZEROS dans les cases en trop.
+- Vérifiez **d'abord** que la copie est possible, c'est-à-dire que `nb_elts_source <= max_elts_dest`.
+- La fonction retourne une valeur vraie si la copie a eu lieu, une valeur fausse sinon ; dans ce cas, elle n'écrit rien dans la destination.
+- Si la destination a plus de cases que le nombre de cases copiées, mettez des **zéros** dans les cases en trop.
+
+Déclarez le prototype dans `tableaux.h` et écrivez la fonction dans `tableaux.c`.

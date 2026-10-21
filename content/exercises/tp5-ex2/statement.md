@@ -1,3 +1,3 @@
-Lance un dé a six faces un million de fois et affiche la moyenne des lancers. Affiche aussi un point d'étape après chaque tranche de 100'000 essais.
+Lancez un dé à six faces un million de fois et affichez la moyenne des lancers. Affichez aussi un point d'étape après chaque tranche de 100 000 lancers.
 
-La moyenne théorique est 3,5. Le test l'accepte à quelques pourcent près, puisqu'elle dépend du hasard.
+La moyenne théorique est 3,5. Le test l'accepte à quelques pour cent près, puisqu'elle dépend du hasard.

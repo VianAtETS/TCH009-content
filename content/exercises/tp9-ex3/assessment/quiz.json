@@ -4,7 +4,7 @@
     {
       "id": "taille-permise",
       "group": "Déclarer",
-      "label": "Laquelle de ces déclarations respecte la règle du cours sur la taille d'un tableau ?",
+      "label": "En TCH009, la taille d'un tableau doit être une constante connue à la compilation. Laquelle de ces déclarations respecte cette règle ?",
       "type": "choice",
       "options": [
         "#define NB_SONDES 12 puis double v[NB_SONDES];",

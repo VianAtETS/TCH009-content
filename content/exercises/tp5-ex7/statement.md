@@ -1,6 +1,3 @@
-Saisit DEUX entiers positifs n et m, ***dans cet ordre***, puis
-affiche le quotient n/m PUIS le reste n%m, ***dans cet ordre***.
+Saisissez **deux** entiers positifs `n` et `m`, ***dans cet ordre***, puis affichez le quotient de la division entière de `n` par `m`, **puis** le reste, ***dans cet ordre***.
 
-Contrainte de l'exercice : tu ne dois utiliser NI l'operateur
-de division NI l'operateur modulo. Une soustraction repetee
-suffit.
+Contrainte : vous ne devez utiliser **ni** l'opérateur de division `/`, **ni** l'opérateur modulo `%`. Une soustraction répétée suffit.

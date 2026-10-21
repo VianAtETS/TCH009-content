@@ -1,28 +1,66 @@
-C'est ici que l'equipe assemble le PROGRAMME COMPLET : le `main.c` du
-devoir et la version finale de `matrac_lib.c`, celle qui reunit les six
-fonctions travaillees separement dans les exercices precedents.
+Ce dernier exercice du devoir assemble le **programme complet** de *Matrac*, l'analyseur de traces
+GPS : le `main.c` et la version finale de `matrac_lib.c`, qui réunit toutes les fonctions de la
+bibliothèque. Ces deux fichiers sont ceux de la remise : le bouton « Télécharger le ZIP », en
+haut de l'espace d'équipe, construit l'archive à partir d'ici.
 
-Les deux fichiers de cet exercice sont ceux qui partiront dans le ZIP de
-remise. Le bouton « Telecharger le ZIP », en haut de l'espace d'equipe,
-construit l'archive a partir d'ici et de nulle part ailleurs.
+## Les fichiers
 
-UNE ADAPTATION, ET ELLE EST VOULUE : le projet distribue sur Moodle contient
-aussi `config.h`, `menu.c`, `menu.h`, `test.c` et `test.h`. CTester ne compile
-que les fichiers declares ci-dessus, alors recopiez dans `main.c` les
-constantes de `config.h` et la fonction de menu dont vous avez besoin. Le
-fichier que vous remettez sur Moodle reste celui du projet CLion : ce que vous
-assemblez ici est la meme logique, verifiee par le juge.
+- `matrac_lib.h` : les prototypes et la documentation de chaque fonction de la bibliothèque.
+  **Ne le modifiez pas.**
+- `matrac_lib.c` : contient déjà `lire_donnees_gps`, qui charge un fichier de trace. Ajoutez-y
+  toutes les autres fonctions déclarées dans `matrac_lib.h`.
+- `main.c` : contient déjà les constantes du programme (`CHARGER`… `QUITTER`, `NB_MAX_POINT`…),
+  la fonction `afficher_menu` et la documentation de `charger`, `afficher`, `analyser` et
+  `calculer`. Écrivez ces quatre fonctions et le `main`.
 
-`matrac_lib.h` NE DOIT PAS ETRE MODIFIE. Il est fourni tel quel, et les tests
-sont ecrits contre ces prototypes-la.
+## Le fichier de trace
 
-Le juge lance votre programme et lit les NOMBRES de sa sortie, dans l'ordre.
-Deux cas :
+Une trace est un fichier texte au format CSV : une ligne d'en-tête, puis un point par ligne.
 
-  - on tape `5` (QUITTER) tout de suite : le menu doit avoir affiche ses cinq
-    options numerotees `1`, `2`, `3`, `4`, `5` ;
-  - on tape `2` (AFFICHER) avant d'avoir charge quoi que ce soit, puis `5` :
-    le menu s'affiche deux fois, l'en-tete du tableau sort sans aucune ligne
-    de donnees.
+```text
+No,Latitude,Longitude,Altitude,Date,Time
+1,45.917520,-77.277787,151.5,2013/08/10,09:41:48
+2,45.917283,-77.277614,154.9,2013/08/10,09:42:00
+3,45.916865,-77.277492,156.3,2013/08/10,09:42:15
+```
 
-Le texte autour n'est pas compare, seulement les nombres.
+`lire_donnees_gps` range les latitudes, longitudes et altitudes dans trois tableaux et retourne
+le nombre de points lus, ou -1 si le fichier ne peut pas être lu.
+
+## Le menu
+
+Le programme affiche le menu en boucle jusqu'au choix **5**.
+
+1. **Charger** : demande un nom de fichier et charge la trace avec `lire_donnees_gps`.
+2. **Afficher** : affiche les points en mémoire, un par ligne, sous l'en-tête
+   `index latitude longitude altitude`. Si aucune trace n'est chargée, seule l'en-tête s'affiche.
+3. **Analyser** : affiche la distance totale parcourue (en km), l'ascension totale, et les
+   altitudes maximale et minimale (en m).
+4. **Calculer** : demande la taille de la fenêtre de calcul, puis affiche la pente maximale
+   (en %).
+5. **Quitter** : termine le programme.
+
+Exemple d'analyse :
+
+```text
+Distance parcourue:    77.295 km
+         Ascension:  1368.800 m
+ Altitude maximale:  1556.000 m
+ Altitude minimale:   789.900 m
+```
+
+## Contraintes
+
+- Pas de `goto`, ni de sortie de boucle par `return`, `continue` ou `break`.
+- Pas de variables globales.
+- Un programme principal de plus de 250 lignes (commentaires compris) est probablement trop
+  compliqué.
+
+## Ce que vérifie le juge
+
+Le juge lance votre programme et lit les **nombres** de sa sortie, dans l'ordre ; le texte
+autour n'est pas comparé.
+
+- On tape `5` tout de suite : le menu doit avoir affiché ses cinq options, numérotées de 1 à 5.
+- On tape `2` sans avoir rien chargé, puis `5` : le menu s'affiche deux fois, et l'affichage de
+  la trace ne montre que l'en-tête, sans aucune ligne de données.

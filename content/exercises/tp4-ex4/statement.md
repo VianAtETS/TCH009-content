@@ -1,4 +1,4 @@
-Chaque question donne un extrait de code. **DE TÊTE**, sans executer le code, indiquez la valeur de la variable correspondante.
+Chaque question donne un extrait de code. **DE TÊTE**, sans exécuter le code, indiquez la valeur de la variable correspondante.
 
 ## Question a
 

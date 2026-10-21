@@ -60,7 +60,7 @@
     {
       "id": "b9",
       "group": "Exercice 1 : valeur décimale (entiers signés 32 bits)",
-      "label": "l'entier dont le seul bit à 1 est le bit 5 (celui qui vaut 2⁵)",
+      "label": "l'entier dont le seul bit à 1 est le bit 5 (les bits sont numérotés à partir de 0)",
       "type": "int",
       "answer": "32"
     },

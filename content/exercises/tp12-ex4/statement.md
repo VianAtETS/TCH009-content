@@ -1,15 +1,16 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int str_concatener(char *str1, char *str2, int taille_max);
+```c
+int str_concatener(char *str1, char *str2, int taille_max);
+```
 
-Elle colle str2 a la fin de str1. Le resultat est dans str1.
-taille_max est la taille TOTALE de str1, '\0' compris.
+Elle ajoute `str2` à la fin de `str1` ; le résultat est dans `str1`. `taille_max` est la taille **totale** de `str1`, `'\0'` compris.
 
-    retourne une valeur vraie si le resultat a tenu ;
-    retourne une valeur fausse en cas de depassement, et
-    n'ecrit alors RIEN au-dela de taille_max.
+- Elle retourne une valeur vraie si le résultat a tenu dans `str1`.
+- Elle retourne une valeur fausse en cas de dépassement, et n'écrit alors **rien** au-delà de `taille_max` caractères.
 
-Tu peux reutiliser tes fonctions precedentes.
+Vous pouvez vous aider d'une fonction qui calcule la longueur d'une chaîne, comme `str_taille` (à écrire aussi dans ce module si vous l'utilisez : chaque exercice est compilé seul).
 
-L'enonce INTERDIT d'utiliser la fonction equivalente de
-string.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.
+Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strcat`) : tout l'objet de l'exercice est de l'écrire vous-même.
+
+Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.

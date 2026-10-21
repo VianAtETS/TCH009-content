@@ -1,4 +1,4 @@
-Que vaut `x` après ces deux instructions ? Ne compile rien, réponds de tête : c'est tout
+Que vaut `x` après ces deux instructions ? Ne compilez rien, répondez de tête : c'est tout
 l'exercice.
 
     int x = 6, y = 5;

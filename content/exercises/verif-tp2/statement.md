@@ -1,11 +1,11 @@
-VÉRIFICATION. Elle ne rapporte aucun XP : elle dit ce que tu sais refaire.
+VÉRIFICATION. Elle ne rapporte aucun XP : elle dit ce que vous savez refaire.
 Rien ici n'est une note, et une bande basse n'enlève rien.
 
 Écrire un programme et LIRE un programme ne sont pas la même compétence. Le
-juge du TP 2 dit si ton code passe ; il ne dit pas si tu sais prévoir ce qu'un
+juge du TP 2 dit si votre code passe ; il ne dit pas si vous savez prévoir ce qu'un
 code fait. C'est ce qui se vérifie ici.
 
-NE COMPILE PAS CES PROGRAMMES. Réponds de tête ; c'est tout l'exercice.
+NE COMPILEZ PAS CES PROGRAMMES. Répondez de tête ; c'est tout l'exercice.
 Chaque réponse est un nombre entier, celui qu'affiche la ligne demandée.
 
 Programme A

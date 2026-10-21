@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp11-ex1",
-    "title": "Ex.1 somme des elements",
+    "title": "Ex.1 somme des éléments",
     "release": {
         "state": "scheduled",
         "available_from": "2026-11-13T13:00:00-04:00"

@@ -1,13 +1,11 @@
-L'enonce parle d'un programme ; ici c'est une FONCTION, pour
-qu'elle soit testable :
+Écrivez la fonction :
 
-    int est_palindrome(int nombre);
+```c
+int est_palindrome(int nombre);
+```
 
-Elle retourne une valeur vraie si le nombre se lit de la
-meme facon dans les deux sens, fausse sinon.
+Elle retourne une valeur vraie si le nombre se lit de la même façon dans les deux sens, et une valeur fausse sinon.
 
-123321 et 3474743 sont des palindromes.
+Par exemple, 123321 et 3474743 sont des palindromes ; 12345 n'en est pas un.
 
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Déclarez le prototype dans `fonctions.h` et écrivez la fonction dans `fonctions.c`.

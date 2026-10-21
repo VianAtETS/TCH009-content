@@ -101,14 +101,14 @@
     {
       "id": "e3-b3",
       "group": "Exercice 3 : binaire vers décimal",
-      "label": "0001000",
+      "label": "00001000",
       "type": "int",
       "answer": "8"
     },
     {
       "id": "e3-b4",
       "group": "Exercice 3 : binaire vers décimal",
-      "label": "0000010",
+      "label": "00000010",
       "type": "int",
       "answer": "2"
     },

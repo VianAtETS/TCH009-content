@@ -1,18 +1,19 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int somme_chiffres(int nombre);
+```c
+int somme_chiffres(int nombre);
+```
 
-Elle retourne la somme des chiffres de `nombre`.
-somme_chiffres(15670) vaut 19.
+Elle retourne la somme des chiffres de `nombre` : `somme_chiffres(15670)` vaut 19.
 
-L'enonce demande de la construire A PARTIR des fonctions des
-exercices 4 et 5, dont voici les signatures :
+Construisez-la **à partir** de ces deux fonctions, à écrire aussi dans ce module :
 
-    int nb_chiffres(int nombre);
-    int chiffre_a_position(int nombre, int position);
+```c
+int nb_chiffres(int nombre);
+int chiffre_a_position(int nombre, int position);
+```
 
-Declare les trois dans fonctions.h.
+- `nb_chiffres` retourne le nombre de chiffres de `nombre` (`nb_chiffres(0)` vaut 1) ;
+- `chiffre_a_position` retourne le chiffre situé à la position donnée, en partant de la gauche, la première position portant le numéro 1 (`chiffre_a_position(15670, 3)` vaut 6).
 
-L'enonce ne donne pas de prototype pour cette fonction : celui
-ci-dessus est donc IMPOSE, sans quoi le test ne pourrait pas
-l'appeler.
+Déclarez les trois prototypes dans `fonctions.h` et écrivez les trois fonctions dans `fonctions.c`.

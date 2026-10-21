@@ -1,13 +1,14 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int str_copie(char *destination, char *source, int taille_max);
+```c
+int str_copie(char *destination, char *source, int taille_max);
+```
 
-Elle copie source dans destination. taille_max est la taille
-TOTALE de destination, '\0' compris.
+Elle copie `source` dans `destination`. `taille_max` est la taille **totale** de `destination`, `'\0'` compris.
 
-    retourne une valeur vraie si la copie a tenu ;
-    retourne une valeur fausse en cas de depassement, et
-    n'ecrit alors RIEN au-dela de taille_max.
+- Elle retourne une valeur vraie si la copie a tenu dans `destination`.
+- Elle retourne une valeur fausse en cas de dépassement, et n'écrit alors **rien** au-delà de `taille_max` caractères.
 
-L'enonce INTERDIT d'utiliser la fonction equivalente de
-string.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.
+Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strcpy`) : tout l'objet de l'exercice est de l'écrire vous-même.
+
+Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.

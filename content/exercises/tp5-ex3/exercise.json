@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp5-ex3",
-    "title": "Ex.3 probabilite d'obtenir 7 avec deux des",
+    "title": "Ex.3 probabilité d'obtenir 7 avec deux dés",
     "release": {
         "state": "scheduled",
         "available_from": "2026-10-02T13:00:00-04:00"

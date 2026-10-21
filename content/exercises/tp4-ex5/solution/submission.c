@@ -9,7 +9,7 @@ int main(void) {
     (void)scanf("%d", &taille);
 
     if (taille < 0)
-        printf("La taille ne fait pas de sens\n");
+        printf("La taille n'a pas de sens\n");
     else if (taille >= 160 && taille <= 200)
         printf("La personne peut entrer dans le manege\n");
     else

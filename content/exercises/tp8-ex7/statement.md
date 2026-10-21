@@ -1,13 +1,11 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int renverser_tableau(int tableau[], int nb_elets);
+```c
+int renverser_tableau(int tableau[], int nb_elts);
+```
 
-Elle inverse l'ordre des nb_elets premieres cases : le
-premier element est echange avec le dernier, le deuxieme
-avec l'avant-dernier, et ainsi de suite.
+Elle inverse l'ordre des `nb_elts` premières cases : le premier élément est échangé avec le dernier, le deuxième avec l'avant-dernier, et ainsi de suite.
 
-Le tableau est modifie SUR PLACE. La fonction retourne une
-valeur vraie.
+Le tableau est modifié **sur place**. La fonction retourne une valeur vraie.
 
-(Le nom du parametre `nb_elets` est celui de l'enonce,
-coquille comprise.)
+Déclarez le prototype dans `tableaux.h` et écrivez la fonction dans `tableaux.c`.

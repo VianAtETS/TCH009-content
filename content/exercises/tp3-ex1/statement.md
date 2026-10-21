@@ -1,1 +1,1 @@
-Saisit DEUX entiers, puis affiche le plus petit des deux.
+Saisissez **deux** entiers, puis affichez le plus petit des deux.

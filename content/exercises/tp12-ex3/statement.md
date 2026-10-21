@@ -1,13 +1,17 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    int str_comparer(char *str1, char *str2);
+```c
+int str_comparer(char *str1, char *str2);
+```
 
-    retourne 0             si les deux chaines sont identiques
-    retourne une valeur > 0 si str1 est APRES str2
-    retourne une valeur < 0 si str1 est AVANT str2
+Elle retourne :
 
-Seul le SIGNE compte, pas la valeur exacte. L'ordre est
-celui des codes ASCII.
+- **0** si les deux chaînes sont identiques ;
+- une valeur **positive** si `str1` vient **après** `str2` ;
+- une valeur **négative** si `str1` vient **avant** `str2`.
 
-L'enonce INTERDIT d'utiliser la fonction equivalente de
-string.h : c'est tout l'objet de l'exercice de l'ecrire soi-meme.
+Seul le **signe** du résultat compte, pas sa valeur exacte. L'ordre est celui des codes ASCII.
+
+Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strcmp`) : tout l'objet de l'exercice est de l'écrire vous-même.
+
+Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.

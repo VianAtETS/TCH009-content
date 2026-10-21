@@ -1,1 +1,1 @@
-Saisit DEUX entiers, puis affiche le plus grand des deux.
+Saisissez **deux** entiers, puis affichez le plus grand des deux.

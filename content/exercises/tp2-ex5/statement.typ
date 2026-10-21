@@ -1,10 +1,10 @@
 #import "@local/ctester:1.0.0": *
 
-`Vitesse limite` d'un objet spherique en chute libre :
+`Vitesse limite` d'un objet sphérique en chute libre :
 
 - *Rappel* : $V = sqrt(2 dot m dot g / (0,5 dot rho dot pi dot r^2 ))$
 
-avec `g` = `9,81 m/s²` et `rho` = `1,2 kg/m³` (en C, le séparateur décimal est le point : `9.81`, `1.2`, `0.5`).
+avec $g = 9.81 thin "m/s"^2$ et $rho = 1.2 thin "kg/m"^3$ (en C, le séparateur décimal est le point : `9.81`, `1.2`, `0.5`).
 
 La masse et le rayon sont des nombres *réels* (`double`).
 

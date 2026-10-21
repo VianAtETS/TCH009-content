@@ -1,4 +1,3 @@
-Saisit un entier positif, puis affiche combien de chiffres
-il comporte.
+Saisissez un entier positif, puis affichez le nombre de chiffres qu'il comporte.
 
 Exemple : 15670 comporte 5 chiffres.

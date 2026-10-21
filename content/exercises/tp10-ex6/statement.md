@@ -1,18 +1,13 @@
-Ecrivez la fonction :
+Écrivez la fonction :
 
-    void division_entiere(int numerateur, int diviseur,
-                          int *quotient, int *reste);
+```c
+void division_entiere(int numerateur, int diviseur, int *quotient, int *reste);
+```
 
-Elle fournit a l'appelant le quotient ET le reste de la
-division entiere, par l'intermediaire des deux pointeurs.
-C'est tout l'objet de l'exercice : une fonction ne peut
-retourner qu'une seule valeur, les pointeurs en fournissent
-deux.
+Elle fournit à l'appelant le quotient **et** le reste de la division entière de `numerateur` par `diviseur`, par l'intermédiaire des deux pointeurs. C'est tout l'objet de l'exercice : une fonction ne peut retourner qu'une seule valeur, mais des pointeurs lui permettent d'en fournir deux.
 
-CAS DU DIVISEUR NUL, impose ici parce que l'enonce n'en dit
-rien : si diviseur vaut 0, mets *quotient et *reste a 0 et
-ne fais aucune division.
+**Diviseur nul :** si `diviseur` vaut 0, mettez `*quotient` et `*reste` à 0, sans faire aucune division.
 
-L'enonce ne donne pas de prototype : celui ci-dessus est
-donc impose, sans quoi le test ne pourrait pas appeler ta
-fonction.
+Par exemple, `division_entiere(17, 5, &q, &r)` met 3 dans `q` et 2 dans `r`.
+
+Déclarez le prototype dans `fonctions.h` et écrivez la fonction dans `fonctions.c`.

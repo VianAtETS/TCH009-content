@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp12-ex6",
-    "title": "Ex.6 cryptage de Cesar",
+    "title": "Ex.6 cryptage de César",
     "release": {
         "state": "scheduled",
         "available_from": "2026-11-20T13:00:00-04:00"
