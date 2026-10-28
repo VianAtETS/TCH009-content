@@ -69,3 +69,21 @@ int main(void) {
     return 0;
 }
 ```
+
+## Code K
+
+```c
+int signe(int v) {
+    if (v < 0)
+        return -1;
+    if (v == 0)
+        return 0;
+    return 1;
+    printf("fin\n");
+}
+
+int main(void) {
+    printf("%d\n", signe(-7) + signe(0) + signe(42));
+    return 0;
+}
+```

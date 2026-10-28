@@ -1,0 +1,10 @@
+{
+  "note": "31 et 120 sont les bornes des tranches ; 500 en tete attrape un maximum mal mis a jour.",
+  "cases": [
+    {"stdin": "5\n12 45 30 121 200\n", "expect": [5, 2, 19, 200]},
+    {"stdin": "0\n", "expect": [0, 0, 0, 0]},
+    {"stdin": "3\n31 120 30\n", "expect": [3, 1, 6, 120]},
+    {"stdin": "4\n500 1 1 1\n", "expect": [4, 3, 8, 500]},
+    {"stdin": "1\n7\n", "expect": [1, 1, 0, 7]}
+  ]
+}

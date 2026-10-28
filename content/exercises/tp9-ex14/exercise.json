@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex14",
+  "title": "Ex.4 heure d'arrivée",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "printf",
+    "arithmetic-operators",
+    "variables"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

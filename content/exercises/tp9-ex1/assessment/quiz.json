@@ -30,6 +30,53 @@
       "answer": false
     },
     {
+      "id": "voc-effectif",
+      "group": "Vocabulaire",
+      "label": "Dans l'appel aire(r + 1), l'expression r + 1 est un paramètre :",
+      "type": "text",
+      "answer": {"accept": ["effectif", "réel"]}
+    },
+    {
+      "id": "voc-type-procedure",
+      "group": "Vocabulaire",
+      "label": "Le type de retour qu'on écrit devant le nom d'une procédure est :",
+      "type": "text",
+      "answer": {"accept": ["void"]}
+    },
+    {
+      "id": "voc-globale",
+      "group": "Vocabulaire",
+      "label": "Dans le Code B, la variable x déclarée à la première ligne est une variable :",
+      "type": "text",
+      "answer": {"accept": ["globale", "global"]}
+    },
+    {
+      "id": "portee-bloc",
+      "group": "Vocabulaire",
+      "label": "Une variable déclarée entre les accolades d'un if, à l'intérieur d'une fonction, est visible :",
+      "type": "choice",
+      "options": [
+        "seulement dans ce bloc, à partir de sa déclaration",
+        "dans toute la fonction, même après le if",
+        "dans toutes les fonctions appelées depuis ce bloc",
+        "dans tout le fichier"
+      ],
+      "answer": "seulement dans ce bloc, à partir de sa déclaration"
+    },
+    {
+      "id": "decomposition",
+      "group": "Vocabulaire",
+      "label": "La première raison de découper un programme en fonctions est de :",
+      "type": "choice",
+      "options": [
+        "nommer chaque étape pour la relire, la réutiliser et la tester séparément",
+        "rendre le programme plus rapide à l'exécution",
+        "libérer de la place sur la pile",
+        "ne plus avoir à déclarer de variables locales"
+      ],
+      "answer": "nommer chaque étape pour la relire, la réutiliser et la tester séparément"
+    },
+    {
       "id": "mem-static",
       "group": "Mémoire",
       "label": "Une variable locale déclarée static est stockée :",
@@ -121,6 +168,20 @@
       "label": "Première valeur affichée (p)",
       "type": "int",
       "answer": "1"
+    },
+    {
+      "id": "trace-k-somme",
+      "group": "Code K",
+      "label": "Valeur affichée",
+      "type": "int",
+      "answer": "0"
+    },
+    {
+      "id": "trace-k-fin",
+      "group": "Code K",
+      "label": "Combien de fois le mot fin est-il affiché ?",
+      "type": "int",
+      "answer": "0"
     }
   ]
 }

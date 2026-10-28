@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex17",
+  "title": "Ex.7 stationnement",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "for",
+    "conditions",
+    "variables"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "general-engineering"
+  ]
+}

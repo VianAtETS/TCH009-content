@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-euler10",
+  "title": "Bonus : crible d'Ératosthène",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "arrays-1d",
+    "for",
+    "types"
+  ],
+  "difficulty": "advanced",
+  "bonus": true,
+  "contexts": [
+    "computing"
+  ]
+}

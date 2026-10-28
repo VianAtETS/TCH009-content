@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "tp9-euler5",
+  "title": "Bonus : plus petit multiple commun",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "return-values",
+    "while",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intermediate",
+  "bonus": true,
+  "contexts": [
+    "computing"
+  ]
+}

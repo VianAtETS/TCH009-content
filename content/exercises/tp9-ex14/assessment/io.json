@@ -1,0 +1,11 @@
+{
+  "note": "contains verifie le %02d ; 22 0 7200 tombe pile sur minuit.",
+  "cases": [
+    {"stdin": "8 5 9\n", "expect": [8, 5, 9, 0], "contains": "Arrivee : 08:05:09"},
+    {"stdin": "23 59 61\n", "expect": [0, 0, 1, 1], "contains": "Arrivee : 00:00:01"},
+    {"stdin": "0 0 0\n", "expect": [0, 0, 0, 0], "contains": "Arrivee : 00:00:00"},
+    {"stdin": "12 30 200000\n", "expect": [20, 3, 20, 2], "contains": "Arrivee : 20:03:20"},
+    {"stdin": "22 0 7200\n", "expect": [0, 0, 0, 1], "contains": "Arrivee : 00:00:00"},
+    {"stdin": "9 59 3601\n", "expect": [10, 59, 1, 0], "contains": "Arrivee : 10:59:01"}
+  ]
+}

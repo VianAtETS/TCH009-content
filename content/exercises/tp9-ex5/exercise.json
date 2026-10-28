@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp9-ex5",
-  "title": "Ex.4 organiser un module : nombres premiers",
+  "title": "Bonus : organiser un module : nombres premiers",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-23T13:00:00-04:00"
@@ -13,6 +13,7 @@
     "for"
   ],
   "difficulty": "intermediate",
+  "bonus": true,
   "contexts": [
     "computing"
   ]

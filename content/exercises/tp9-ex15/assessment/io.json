@@ -1,0 +1,12 @@
+{
+  "note": "95 3 2 et 81 9 10 sont aux bornes ; 19 1 0 attrape 19 / 20 = 0 en division entiere.",
+  "cases": [
+    {"stdin": "95 3 2\n", "expect": [100, 5], "contains": "Lot accepte", "absent": ["trier", "refuse"]},
+    {"stdin": "19 1 0\n", "expect": [20, 1], "contains": "Lot accepte", "absent": ["trier", "refuse"]},
+    {"stdin": "94 6 0\n", "expect": [100, 6], "contains": "Lot a trier", "absent": ["accepte", "refuse"]},
+    {"stdin": "81 9 10\n", "expect": [100, 19], "contains": "Lot a trier", "absent": ["accepte", "refuse"]},
+    {"stdin": "80 9 11\n", "expect": [100, 20], "contains": "Lot refuse", "absent": ["accepte", "trier"]},
+    {"stdin": "0 0 7\n", "expect": [7, 7], "contains": "Lot refuse", "absent": ["accepte", "trier"]},
+    {"stdin": "37 1 1\n", "expect": [39, 2], "contains": "Lot a trier", "absent": ["accepte", "refuse"]}
+  ]
+}

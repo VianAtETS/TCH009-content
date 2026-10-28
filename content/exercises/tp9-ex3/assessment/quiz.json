@@ -22,6 +22,16 @@
       "answer": "0"
     },
     {
+      "id": "init-double",
+      "group": "Déclarer",
+      "label": "Après double v[5] = {1.5}; dans une fonction, v[3] vaut",
+      "type": "number",
+      "answer": {
+        "value": 0.0,
+        "margin": 0.0001
+      }
+    },
+    {
       "id": "non-initialise",
       "group": "Déclarer",
       "label": "Après int t[6]; (sans initialisation) dans une fonction, t[4] vaut",
@@ -131,6 +141,32 @@
       "label": "Troisième valeur affichée (a[3])",
       "type": "int",
       "answer": "4"
+    },
+    {
+      "id": "i-pourquoi-modifie",
+      "group": "Code I",
+      "label": "Le tableau a de main est modifié par doubler parce que :",
+      "type": "choice",
+      "options": [
+        "doubler reçoit l'adresse du tableau, pas une copie de ses cases",
+        "a est une variable globale",
+        "doubler retourne le tableau modifié",
+        "le compilateur recopie le tableau à la fin de l'appel"
+      ],
+      "answer": "doubler reçoit l'adresse du tableau, pas une copie de ses cases"
+    },
+    {
+      "id": "i-pourquoi-n",
+      "group": "Code I",
+      "label": "doubler reçoit n en plus du tableau parce que :",
+      "type": "choice",
+      "options": [
+        "dans doubler, sizeof(t) donne la taille d'une adresse : la fonction ne peut pas connaître le nombre de cases",
+        "le C interdit de passer un tableau seul en paramètre",
+        "n sert à recopier le tableau avant de le modifier",
+        "c'est facultatif : sizeof(t) / sizeof(t[0]) donnerait le même résultat dans doubler"
+      ],
+      "answer": "dans doubler, sizeof(t) donne la taille d'une adresse : la fonction ne peut pas connaître le nombre de cases"
     },
     {
       "id": "j-maximum",

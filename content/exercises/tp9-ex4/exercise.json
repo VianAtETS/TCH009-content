@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp9-ex4",
-  "title": "Ex.6 nombres d'Armstrong",
+  "title": "Bonus : nombres d'Armstrong",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-23T13:00:00-04:00"
@@ -13,6 +13,7 @@
     "arithmetic-operators"
   ],
   "difficulty": "advanced",
+  "bonus": true,
   "contexts": [
     "general-engineering"
   ]

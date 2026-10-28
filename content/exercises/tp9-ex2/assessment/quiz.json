@@ -29,6 +29,39 @@
       "answer": "les guillemets cherchent d'abord le fichier dans le dossier du projet"
     },
     {
+      "id": "include-directive",
+      "group": "En-tête protégé",
+      "label": "La directive qui recopie le contenu de capteur.h dans main.c est :",
+      "type": "text",
+      "answer": {"accept": ["#include", "include"]}
+    },
+    {
+      "id": "include-moment",
+      "group": "En-tête protégé",
+      "label": "Cette recopie a lieu :",
+      "type": "choice",
+      "options": [
+        "avant la compilation, par le préprocesseur",
+        "pendant l'édition de liens",
+        "au lancement du programme",
+        "jamais : la directive vérifie seulement que le fichier existe"
+      ],
+      "answer": "avant la compilation, par le préprocesseur"
+    },
+    {
+      "id": "inclusion-indirecte",
+      "group": "En-tête protégé",
+      "label": "main.c inclut capteur.h puis affichage.h, et affichage.h inclut lui aussi capteur.h. Si capteur.h n'a pas de garde, en compilant main.c on risque :",
+      "type": "choice",
+      "options": [
+        "des erreurs de redéfinition : capteur.h est lu deux fois dans main.c",
+        "une erreur à l'édition de liens seulement",
+        "rien : le préprocesseur ignore de lui-même la seconde inclusion",
+        "une boucle infinie d'inclusions"
+      ],
+      "answer": "des erreurs de redéfinition : capteur.h est lu deux fois dans main.c"
+    },
+    {
       "id": "station-fichiers",
       "group": "Le projet « station météo »",
       "label": "Pour chaque élément, choisissez le fichier où il doit se trouver",

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex15",
+  "title": "Ex.5 contrôle qualité d'un lot",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "printf",
+    "conditions",
+    "arithmetic-operators"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "mechanical"
+  ]
+}

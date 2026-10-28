@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "tp9-ex16",
+  "title": "Ex.6 transmission réseau",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-23T13:00:00-04:00"
+  },
+  "skills": [
+    "scanf",
+    "printf",
+    "types",
+    "conditions"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "computing"
+  ]
+}

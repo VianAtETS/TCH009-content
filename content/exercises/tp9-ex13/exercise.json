@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "tp9-ex13",
-  "title": "Ex.13 médiane sans toucher à la source",
+  "title": "Bonus : médiane sans toucher à la source",
   "release": {
     "state": "scheduled",
     "available_from": "2026-10-23T13:00:00-04:00"
@@ -13,6 +13,7 @@
     "types"
   ],
   "difficulty": "advanced",
+  "bonus": true,
   "contexts": [
     "general-engineering"
   ]
