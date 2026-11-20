@@ -10,4 +10,4 @@ sa place.
 Il est interdit d'utiliser une chaîne de travail : échangez les caractères deux à deux, du bord
 vers le centre.
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.

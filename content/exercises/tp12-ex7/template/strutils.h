@@ -1,6 +1,6 @@
 #ifndef STRUTILS_H
 #define STRUTILS_H
 
-/* Declarez ici le ou les prototypes de l'exercice. */
+int compter_voyelles(char *chaine);
 
 #endif /* STRUTILS_H */

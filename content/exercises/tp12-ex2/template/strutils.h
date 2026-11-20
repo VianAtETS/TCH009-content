@@ -1,6 +1,6 @@
 #ifndef STRUTILS_H
 #define STRUTILS_H
 
-/* Declarez ici le ou les prototypes de l'exercice. */
+int str_copie(char *destination, char *source, int taille_max);
 
 #endif /* STRUTILS_H */

@@ -13,4 +13,4 @@ Par exemple, `"Kayak"` et `"Esope reste ici et se repose."` sont des palindromes
 
 La chaîne reçue ne doit pas être modifiée.
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.

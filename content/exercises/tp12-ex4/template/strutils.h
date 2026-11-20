@@ -1,6 +1,6 @@
 #ifndef STRUTILS_H
 #define STRUTILS_H
 
-/* Declarez ici le ou les prototypes de l'exercice. */
+int str_concatener(char *str1, char *str2, int taille_max);
 
 #endif /* STRUTILS_H */

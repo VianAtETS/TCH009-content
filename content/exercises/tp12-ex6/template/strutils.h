@@ -1,6 +1,9 @@
 #ifndef STRUTILS_H
 #define STRUTILS_H
 
-/* Declarez ici le ou les prototypes de l'exercice. */
+void cryptage_cesar(char *message_clair, int cle,
+                    char *message_crypte);
+void decryptage_cesar(char *message_crypte, int cle,
+                      char *message_clair);
 
 #endif /* STRUTILS_H */

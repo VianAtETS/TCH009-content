@@ -10,4 +10,4 @@ Les caractères autorisés sont : les lettres majuscules, les lettres minuscules
 
 Le mot de passe étant aléatoire, le test vérifie ses **propriétés** : sa longueur, son `'\0'` final, et le fait que tous ses caractères sont autorisés.
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.

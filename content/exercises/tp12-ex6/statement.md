@@ -12,4 +12,4 @@ Le chiffrement de César décale chaque lettre de `cle` positions dans l'alphabe
 
 Chaque fonction écrit son résultat dans la chaîne de sortie, terminée par `'\0'`.
 
-Déclarez les prototypes dans `strutils.h` et écrivez les fonctions dans `strutils.c`.
+Les prototypes sont déjà déclarés dans `strutils.h` : écrivez les fonctions dans `strutils.c`.

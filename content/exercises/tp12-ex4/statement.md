@@ -13,4 +13,4 @@ Vous pouvez vous aider d'une fonction qui calcule la longueur d'une chaîne, com
 
 Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strcat`) : tout l'objet de l'exercice est de l'écrire vous-même.
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.

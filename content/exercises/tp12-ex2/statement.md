@@ -11,4 +11,4 @@ Elle copie `source` dans `destination`. `taille_max` est la taille **totale** de
 
 Il est **interdit** d'utiliser la fonction équivalente de `string.h` (`strcpy`) : tout l'objet de l'exercice est de l'écrire vous-même.
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.

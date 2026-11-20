@@ -1,6 +1,6 @@
 #ifndef STRUTILS_H
 #define STRUTILS_H
 
-/* Declarez ici le ou les prototypes de l'exercice. */
+void generer_mot_de_passe(char *dest, int nb_caracteres);
 
 #endif /* STRUTILS_H */

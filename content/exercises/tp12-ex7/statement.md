@@ -8,4 +8,4 @@ Elle retourne le nombre de voyelles de la chaîne : les lettres `a`, `e`, `i`, `
 en minuscule **ou** en majuscule. Les lettres accentuées ne sont pas comptées (elles ne font pas
 partie de l'ASCII).
 
-Déclarez le prototype dans `strutils.h` et écrivez la fonction dans `strutils.c`.
+Le prototype est déjà déclaré dans `strutils.h` : écrivez la fonction dans `strutils.c`.
