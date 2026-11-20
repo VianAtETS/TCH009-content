@@ -5,7 +5,6 @@ void cryptage_cesar(char *message_clair, int cle,
 
 }
 
-void decryptage_cesar(char *message_crypte, int cle,
-                      char *message_clair) {
+void decryptage_cesar(char *message_crypte, int cle, char *message_clair) {
 
 }
