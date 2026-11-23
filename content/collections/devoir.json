@@ -3,8 +3,10 @@
   "id": "devoir",
   "title": "Devoir",
   "items": [
+    "devoir-afficher",
     "devoir-ascension",
     "devoir-convertir",
+    "devoir-deux-points",
     "devoir-distance",
     "devoir-maximum",
     "devoir-minimum",

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "devoir-deux-points",
+  "title": "Devoir : distance_entre_2_points",
+  "release": {
+    "state": "scheduled",
+    "available_from": "2026-10-06T13:00:00-04:00"
+  },
+  "skills": [
+    "functions",
+    "parameters",
+    "return-values",
+    "libraries"
+  ],
+  "difficulty": "intermediate",
+  "contexts": [
+    "aerospace"
+  ]
+}

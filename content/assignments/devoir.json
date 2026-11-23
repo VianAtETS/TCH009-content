@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "devoir",
   "title": "Devoir — Analyseur de trace GPS",
-  "description": "Six fonctions d'analyse, puis le programme qui les utilise. En équipe de 3 ou 4, une seule remise pour l'équipe. Le plagiat par un membre vaut zéro pour toute l'équipe.",
+  "description": "Huit fonctions d'analyse, puis le programme qui les utilise. En équipe de 3 ou 4, une seule remise pour l'équipe. Le plagiat par un membre vaut zéro pour toute l'équipe.",
   "team": {
     "min": 3,
     "max": 4,
@@ -11,6 +11,8 @@
   "deadline": "2026-12-05T23:59:00-05:00",
   "items": [
     "devoir-convertir",
+    "devoir-deux-points",
+    "devoir-afficher",
     "devoir-distance",
     "devoir-ascension",
     "devoir-maximum",

@@ -27,6 +27,9 @@ On ajoute ensuite l'écart d'altitude $h_B - h_A$ par le théorème de Pythagore
 
 $ d_"segment" = sqrt(d^2 + (h_B - h_A)^2) $
 
+C'est exactement le calcul de `distance_entre_2_points` (exercice _distance\_entre\_2\_points_
+du devoir) : écrivez-la dans le même fichier et appelez-la pour chaque segment.
+
 == Unités et constantes
 
 - Les angles doivent être en *radians* dans `sin`, `cos` et `asin` : convertissez les degrés
