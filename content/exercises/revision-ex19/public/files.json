@@ -1,0 +1,10 @@
+{
+    "files": [
+        {
+            "name": "projectile.h"
+        },
+        {
+            "name": "projectile.c"
+        }
+    ]
+}

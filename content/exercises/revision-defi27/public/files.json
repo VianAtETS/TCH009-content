@@ -1,0 +1,16 @@
+{
+    "files": [
+        {
+            "name": "vecteur.h"
+        },
+        {
+            "name": "vecteur.c"
+        },
+        {
+            "name": "angle.h"
+        },
+        {
+            "name": "angle.c"
+        }
+    ]
+}

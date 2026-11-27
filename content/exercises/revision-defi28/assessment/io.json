@@ -1,0 +1,37 @@
+{
+    "cases": [
+        {
+            "stdin": "3\n100 C F\n212 F K\n-40 F C\n",
+            "expect": [
+                212,
+                373.15,
+                -40
+            ]
+        },
+        {
+            "stdin": "2\n300 K C\n98.6 F C\n",
+            "expect": [
+                26.85,
+                37
+            ]
+        },
+        {
+            "stdin": "1\n-500 C K\n",
+            "contains": "impossible",
+            "absent": [
+                "invalide"
+            ]
+        },
+        {
+            "stdin": "1\n20 C X\n",
+            "contains": "invalide",
+            "absent": [
+                "impossible"
+            ]
+        },
+        {
+            "stdin": "1\n-10 K C\n",
+            "contains": "impossible"
+        }
+    ]
+}

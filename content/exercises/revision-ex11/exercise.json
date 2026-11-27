@@ -1,0 +1,18 @@
+{
+    "schema_version": 1,
+    "id": "revision-ex11",
+    "title": "Ex.11 retirer et entrelacer",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "strings",
+        "while",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "revision-defi25",
+    "title": "Défi 25 Mettre En Titre",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "strings",
+        "conditions",
+        "functions",
+        "while"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

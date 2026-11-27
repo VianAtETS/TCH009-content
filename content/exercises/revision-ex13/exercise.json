@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "revision-ex13",
+    "title": "Ex.13 un main qui exerce la fonction",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-2d",
+        "scanf",
+        "printf",
+        "functions",
+        "for"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

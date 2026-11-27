@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "revision-ex18",
+    "title": "Ex.18 un nuage de points en 3D",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-2d",
+        "pointers",
+        "functions",
+        "for"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

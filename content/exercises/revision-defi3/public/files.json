@@ -1,0 +1,10 @@
+{
+    "files": [
+        {
+            "name": "arith.h"
+        },
+        {
+            "name": "arith.c"
+        }
+    ]
+}

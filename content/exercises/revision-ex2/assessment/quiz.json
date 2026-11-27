@@ -1,0 +1,48 @@
+{
+    "label": "IEEE 754",
+    "questions": [
+        {
+            "id": "a-bits",
+            "group": "Encoder",
+            "label": "A (32 bits)",
+            "type": "bin",
+            "answer": "10111101110100000000000000000000"
+        },
+        {
+            "id": "b-bits",
+            "group": "Encoder",
+            "label": "B : -13,375 (32 bits)",
+            "type": "bin",
+            "answer": "11000001010101100000000000000000"
+        },
+        {
+            "id": "c-bits",
+            "group": "Encoder",
+            "label": "C (32 bits)",
+            "type": "bin",
+            "answer": "11000010000000010000000000000000"
+        },
+        {
+            "id": "d-hex",
+            "group": "Hexadécimal",
+            "label": "D : B en hexadécimal",
+            "type": "text",
+            "answer": {
+                "accept": [
+                    "C1560000",
+                    "0xC1560000"
+                ]
+            }
+        },
+        {
+            "id": "e-dec",
+            "group": "Décoder",
+            "label": "E : C1D40000 vaut",
+            "type": "number",
+            "answer": {
+                "value": -26.5,
+                "margin": 0.0001
+            }
+        }
+    ]
+}

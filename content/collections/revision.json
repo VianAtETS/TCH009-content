@@ -1,0 +1,31 @@
+{
+    "schema_version": 1,
+    "id": "revision",
+    "title": "Révision finale",
+    "description": "Des exercices qui couvrent la matière de l'examen final, chacun un peu plus exigeant que ce qui vous attend. Faites-les avec l'aide-mémoire du cours pour seule documentation, et sans calculatrice.",
+    "items": [
+        "revision-ex1",
+        "revision-ex2",
+        "revision-ex3",
+        "revision-ex4",
+        "revision-ex5",
+        "revision-ex6",
+        "revision-ex7",
+        "revision-ex8",
+        "revision-ex9",
+        "revision-ex10",
+        "revision-ex11",
+        "revision-ex12",
+        "revision-ex13",
+        "revision-ex14",
+        "revision-ex15",
+        "revision-ex16",
+        "revision-ex17",
+        "revision-ex18",
+        "revision-ex19"
+    ],
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    }
+}

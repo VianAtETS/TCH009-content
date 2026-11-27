@@ -1,0 +1,21 @@
+{
+    "schema_version": 1,
+    "id": "revision-ex3",
+    "title": "Ex.3 lire le code comme le compilateur",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arithmetic-operators",
+        "types",
+        "switch",
+        "do-while",
+        "boolean-logic",
+        "binary-hexadecimal"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

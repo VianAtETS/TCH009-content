@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "revision-defi17",
+    "title": "Défi 17 rotation d'un tableau",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "arithmetic-operators",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

@@ -1,0 +1,164 @@
+{
+    "label": "Opérateurs et types",
+    "questions": [
+        {
+            "id": "a-r",
+            "group": "Code A",
+            "label": "r vaut",
+            "type": "number",
+            "answer": {
+                "value": 3,
+                "margin": 0.0001
+            }
+        },
+        {
+            "id": "a-s",
+            "group": "Code A",
+            "label": "s vaut",
+            "type": "number",
+            "answer": {
+                "value": 3.4,
+                "margin": 0.0001
+            }
+        },
+        {
+            "id": "a-m1",
+            "group": "Code A",
+            "label": "m1 vaut",
+            "type": "int",
+            "answer": "2"
+        },
+        {
+            "id": "a-m2",
+            "group": "Code A",
+            "label": "m2 vaut",
+            "type": "int",
+            "answer": "-2"
+        },
+        {
+            "id": "a-m3",
+            "group": "Code A",
+            "label": "m3 vaut",
+            "type": "int",
+            "answer": "2"
+        },
+        {
+            "id": "b-y",
+            "group": "Code B",
+            "label": "y vaut",
+            "type": "int",
+            "answer": "10"
+        },
+        {
+            "id": "b-z",
+            "group": "Code B",
+            "label": "z vaut",
+            "type": "int",
+            "answer": "14"
+        },
+        {
+            "id": "b-x",
+            "group": "Code B",
+            "label": "x vaut à la fin",
+            "type": "int",
+            "answer": "7"
+        },
+        {
+            "id": "c-et",
+            "group": "Code C",
+            "label": "et vaut (en décimal)",
+            "type": "int",
+            "answer": "10"
+        },
+        {
+            "id": "c-ou",
+            "group": "Code C",
+            "label": "ou vaut (en décimal)",
+            "type": "int",
+            "answer": "219"
+        },
+        {
+            "id": "c-gauche",
+            "group": "Code C",
+            "label": "gauche vaut (en décimal)",
+            "type": "int",
+            "answer": "180"
+        },
+        {
+            "id": "c-droite",
+            "group": "Code C",
+            "label": "droite vaut (en décimal)",
+            "type": "int",
+            "answer": "11"
+        },
+        {
+            "id": "c-non",
+            "group": "Code C",
+            "label": "non vaut (en décimal)",
+            "type": "int",
+            "answer": "165"
+        },
+        {
+            "id": "d-c",
+            "group": "Code D",
+            "label": "c vaut",
+            "type": "int",
+            "answer": "-128"
+        },
+        {
+            "id": "e-total",
+            "group": "Code E",
+            "label": "total vaut",
+            "type": "int",
+            "answer": "110"
+        },
+        {
+            "id": "f-tours",
+            "group": "Code F",
+            "label": "tours vaut",
+            "type": "int",
+            "answer": "1"
+        },
+        {
+            "id": "f-k",
+            "group": "Code F",
+            "label": "k vaut",
+            "type": "int",
+            "answer": "7"
+        },
+        {
+            "id": "g-q",
+            "group": "Code G",
+            "label": "q vaut",
+            "type": "int",
+            "answer": "0"
+        },
+        {
+            "id": "g-d1",
+            "group": "Code G",
+            "label": "d1 vaut",
+            "type": "number",
+            "answer": {
+                "value": 6,
+                "margin": 0.0001
+            }
+        },
+        {
+            "id": "g-d2",
+            "group": "Code G",
+            "label": "d2 vaut",
+            "type": "number",
+            "answer": {
+                "value": 7,
+                "margin": 0.0001
+            }
+        },
+        {
+            "id": "g-v",
+            "group": "Code G",
+            "label": "v vaut",
+            "type": "int",
+            "answer": "1"
+        }
+    ]
+}

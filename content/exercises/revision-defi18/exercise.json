@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "revision-defi18",
+    "title": "Défi 18 la plus longue montée",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "pointers",
+        "for",
+        "conditions"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

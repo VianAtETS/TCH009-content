@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "revision-defi16",
+    "title": "Défi 16 compter les échanges d'un tri par sélection",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "for",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

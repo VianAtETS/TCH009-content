@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "revision-ex7",
+    "title": "Ex.7 retirer la valeur la plus proche",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "pointers",
+        "functions",
+        "for"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

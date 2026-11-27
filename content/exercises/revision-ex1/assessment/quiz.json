@@ -1,0 +1,66 @@
+{
+    "label": "Changements de base",
+    "questions": [
+        {
+            "id": "dec-b4",
+            "group": "Vers la base 4",
+            "label": "(2026)₁₀ = (?)₄",
+            "type": "text",
+            "answer": "133222"
+        },
+        {
+            "id": "bin-b4",
+            "group": "Vers la base 4",
+            "label": "(11011100101)₂ = (?)₄",
+            "type": "text",
+            "answer": "123211"
+        },
+        {
+            "id": "hex-b4",
+            "group": "Vers la base 4",
+            "label": "(3F7)₁₆ = (?)₄",
+            "type": "text",
+            "answer": "33313"
+        },
+        {
+            "id": "oct-b4",
+            "group": "Vers la base 4",
+            "label": "(1527)₈ = (?)₄",
+            "type": "text",
+            "answer": "31113"
+        },
+        {
+            "id": "b3-b4",
+            "group": "Vers la base 4",
+            "label": "(1220)₃ = (?)₄",
+            "type": "text",
+            "answer": "303"
+        },
+        {
+            "id": "frac-b4",
+            "group": "Vers la base 4",
+            "label": "(12,3125)₁₀ = (?)₄",
+            "type": "text",
+            "answer": {
+                "accept": [
+                    "30.11",
+                    "30,11"
+                ]
+            }
+        },
+        {
+            "id": "b4-dec",
+            "group": "Depuis la base 4",
+            "label": "(3021)₄ = (?)₁₀",
+            "type": "text",
+            "answer": "201"
+        },
+        {
+            "id": "b4-hex",
+            "group": "Depuis la base 4",
+            "label": "(213)₄ = (?)₁₆",
+            "type": "text",
+            "answer": "27"
+        }
+    ]
+}

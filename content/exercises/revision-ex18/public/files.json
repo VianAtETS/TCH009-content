@@ -1,0 +1,10 @@
+{
+    "files": [
+        {
+            "name": "nuage.h"
+        },
+        {
+            "name": "nuage.c"
+        }
+    ]
+}

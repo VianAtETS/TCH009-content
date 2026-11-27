@@ -1,0 +1,116 @@
+{
+    "label": "Modules et compilation séparée",
+    "questions": [
+        {
+            "id": "ou-prototypes",
+            "group": "Modules",
+            "label": "Où placer le prototype de lire_capteur, défini dans capteur.c et appelé dans main.c ?",
+            "type": "choice",
+            "options": [
+                "dans capteur.h, inclus par main.c et capteur.c",
+                "dans main.c seulement",
+                "dans capteur.c seulement",
+                "nulle part : le compilateur le devine"
+            ],
+            "answer": "dans capteur.h, inclus par main.c et capteur.c"
+        },
+        {
+            "id": "oubli-c",
+            "group": "Modules",
+            "label": "On compile avec gcc main.c -o prog (sans capteur.c). Que se passe-t-il ?",
+            "type": "choice",
+            "options": [
+                "erreur à l'édition de liens : référence indéfinie à lire_capteur",
+                "erreur de compilation dans main.c",
+                "le programme compile mais plante à l'exécution",
+                "tout fonctionne"
+            ],
+            "answer": "erreur à l'édition de liens : référence indéfinie à lire_capteur"
+        },
+        {
+            "id": "definition-dans-h",
+            "group": "Modules",
+            "label": "capteur.h contient la DÉFINITION complète d'une fonction (avec son corps), et main.c et capteur.c l'incluent tous les deux. Que se passe-t-il ?",
+            "type": "choice",
+            "options": [
+                "erreur à l'édition de liens : définition multiple",
+                "rien : la garde d'inclusion l'empêche",
+                "erreur du préprocesseur",
+                "tout fonctionne"
+            ],
+            "answer": "erreur à l'édition de liens : définition multiple"
+        },
+        {
+            "id": "guillemets",
+            "group": "Modules",
+            "label": "Pourquoi écrit-on #include \"capteur.h\" mais #include <stdio.h> ?",
+            "type": "choice",
+            "options": [
+                "les guillemets cherchent d'abord dans le dossier du projet, les chevrons dans les en-têtes du système",
+                "les chevrons sont réservés aux fichiers .c",
+                "c'est équivalent, par simple convention",
+                "les guillemets copient le .c correspondant"
+            ],
+            "answer": "les guillemets cherchent d'abord dans le dossier du projet, les chevrons dans les en-têtes du système"
+        },
+        {
+            "id": "garde-role",
+            "group": "Modules",
+            "label": "À quoi sert la garde #ifndef CAPTEUR_H / #define CAPTEUR_H / #endif ?",
+            "type": "choice",
+            "options": [
+                "à ignorer le contenu de l'en-tête s'il a déjà été inclus dans le même fichier .c",
+                "à empêcher deux fichiers .c d'inclure le même en-tête",
+                "à rendre les fonctions privées",
+                "à accélérer l'exécution"
+            ],
+            "answer": "à ignorer le contenu de l'en-tête s'il a déjà été inclus dans le même fichier .c"
+        },
+        {
+            "id": "ordre-en-tete",
+            "group": "Modules",
+            "label": "Rangez les lignes de capteur.h dans l'ordre",
+            "type": "order",
+            "answer": [
+                "#ifndef CAPTEUR_H",
+                "#define CAPTEUR_H",
+                "#define NB_CAPTEURS 8",
+                "double lire_capteur(int numero);",
+                "#endif"
+            ]
+        },
+        {
+            "id": "define-visible",
+            "group": "Vrai ou faux",
+            "label": "Un #define placé dans capteur.h est utilisable dans tout fichier .c qui inclut capteur.h.",
+            "type": "bool",
+            "answer": true
+        },
+        {
+            "id": "h-compile",
+            "group": "Vrai ou faux",
+            "label": "On passe capteur.h à gcc sur la ligne de commande pour le compiler séparément.",
+            "type": "bool",
+            "answer": false
+        },
+        {
+            "id": "main-dans-module",
+            "group": "Vrai ou faux",
+            "label": "capteur.c peut contenir son propre main tant que main.c en a un aussi.",
+            "type": "bool",
+            "answer": false
+        },
+        {
+            "id": "commande",
+            "group": "Commande",
+            "label": "Écrivez la commande gcc qui produit l'exécutable prog à partir des deux fichiers source (main.c en premier)",
+            "type": "text",
+            "answer": {
+                "accept": [
+                    "gcc main.c capteur.c -o prog",
+                    "gcc -o prog main.c capteur.c"
+                ]
+            }
+        }
+    ]
+}

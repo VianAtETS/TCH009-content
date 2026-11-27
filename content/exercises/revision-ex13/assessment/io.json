@@ -1,0 +1,41 @@
+{
+    "note": "L'ecart est re-calcule dans le main ; une egalite doit donner le plus petit code.",
+    "cases": [
+        {
+            "stdin": "3 4\n101 -5 2 7 0\n205 10 11 9 12\n150 -20 -3 -8 -15\n",
+            "expect": [
+                150,
+                17
+            ]
+        },
+        {
+            "stdin": "3 3\n40 1 5 3\n77 2 2 2\n12 0 4 2\n",
+            "expect": [
+                12,
+                4
+            ]
+        },
+        {
+            "stdin": "2 3\n8 -30 -31 -32\n9 -1 -2 -10\n",
+            "expect": [
+                9,
+                9
+            ]
+        },
+        {
+            "stdin": "1 1\n7 -4\n",
+            "expect": [
+                7,
+                0
+            ]
+        },
+        {
+            "stdin": "60 3\n",
+            "contains": "invalide"
+        },
+        {
+            "stdin": "2 25\n",
+            "contains": "invalide"
+        }
+    ]
+}
