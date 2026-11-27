@@ -2,65 +2,79 @@
     "label": "Changements de base",
     "questions": [
         {
-            "id": "dec-b4",
-            "group": "Vers la base 4",
-            "label": "(2026)₁₀ = (?)₄",
+            "id": "dec-b5",
+            "group": "Divisions successives",
+            "label": "(2026)₁₀ = (?)₅",
             "type": "text",
-            "answer": "133222"
+            "answer": "31101"
         },
         {
-            "id": "bin-b4",
-            "group": "Vers la base 4",
-            "label": "(11011100101)₂ = (?)₄",
+            "id": "dec-b3",
+            "group": "Divisions successives",
+            "label": "(777)₁₀ = (?)₃",
             "type": "text",
-            "answer": "123211"
+            "answer": "1001210"
+        },
+        {
+            "id": "dec-b12",
+            "group": "Divisions successives",
+            "label": "(3000)₁₀ = (?)₁₂",
+            "type": "text",
+            "answer": "18A0"
+        },
+        {
+            "id": "b12-dec",
+            "group": "Somme des puissances",
+            "label": "(4B)₁₂ = (?)₁₀",
+            "type": "text",
+            "answer": "59"
+        },
+        {
+            "id": "bin-oct",
+            "group": "Groupement de bits",
+            "label": "(11011100101)₂ = (?)₈",
+            "type": "text",
+            "answer": "3345"
         },
         {
             "id": "hex-b4",
-            "group": "Vers la base 4",
+            "group": "Groupement de bits",
             "label": "(3F7)₁₆ = (?)₄",
             "type": "text",
             "answer": "33313"
         },
         {
-            "id": "oct-b4",
-            "group": "Vers la base 4",
-            "label": "(1527)₈ = (?)₄",
+            "id": "oct-hex",
+            "group": "Groupement de bits",
+            "label": "(1527)₈ = (?)₁₆",
             "type": "text",
-            "answer": "31113"
+            "answer": "357"
         },
         {
-            "id": "b3-b4",
-            "group": "Vers la base 4",
-            "label": "(1220)₃ = (?)₄",
+            "id": "b4-oct",
+            "group": "Groupement de bits",
+            "label": "(3021)₄ = (?)₈",
             "type": "text",
-            "answer": "303"
+            "answer": "311"
         },
         {
-            "id": "frac-b4",
-            "group": "Vers la base 4",
-            "label": "(12,3125)₁₀ = (?)₄",
-            "type": "text",
-            "answer": {
-                "accept": [
-                    "30.11",
-                    "30,11"
-                ]
-            }
-        },
-        {
-            "id": "b4-dec",
-            "group": "Depuis la base 4",
-            "label": "(3021)₄ = (?)₁₀",
+            "id": "b3-b5",
+            "group": "Par la base 10",
+            "label": "(1220)₃ = (?)₅",
             "type": "text",
             "answer": "201"
         },
         {
-            "id": "b4-hex",
-            "group": "Depuis la base 4",
-            "label": "(213)₄ = (?)₁₆",
+            "id": "frac-oct",
+            "group": "Partie fractionnaire",
+            "label": "(12,3125)₁₀ = (?)₈",
             "type": "text",
-            "answer": "27"
+            "answer": {
+                "accept": [
+                    "14.24",
+                    "14,24"
+                ]
+            }
         }
     ]
 }

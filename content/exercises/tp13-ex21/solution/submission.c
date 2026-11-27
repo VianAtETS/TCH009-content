@@ -12,11 +12,11 @@ int somme_chiffres(int n, int base)
 
 int main(void)
 {
-    int n_max, compte = 0, plus_grand = 0;
+    int n_max, base, compte = 0, plus_grand = 0;
 
-    scanf("%d", &n_max);
+    scanf("%d %d", &n_max, &base);
     for (int n = 1; n <= n_max; n++)
-        if (somme_chiffres(n, 4) == somme_chiffres(n, 10)) {
+        if (somme_chiffres(n, base) == somme_chiffres(n, 10)) {
             compte++;
             plus_grand = n;
         }
