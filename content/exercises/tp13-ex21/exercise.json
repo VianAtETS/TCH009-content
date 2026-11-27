@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex21",
+    "title": "Bonus : chiffres jumeaux en base 4 et en base 10",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "number-systems",
+        "while",
+        "for",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

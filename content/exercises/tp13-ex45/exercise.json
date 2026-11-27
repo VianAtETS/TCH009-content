@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex45",
+    "title": "Bonus : la k-ième apparition d'un motif",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "strings",
+        "pointers",
+        "for",
+        "return-values"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

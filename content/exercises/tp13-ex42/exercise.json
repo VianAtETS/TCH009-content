@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex42",
+    "title": "Bonus : chaque mot à l'envers",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "strings",
+        "while",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

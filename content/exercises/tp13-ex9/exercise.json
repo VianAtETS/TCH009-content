@@ -1,0 +1,20 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex9",
+    "title": "Ex.9 un main qui exerce le tri",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "scanf",
+        "printf",
+        "functions",
+        "for"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

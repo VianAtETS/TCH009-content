@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex34",
+    "title": "Bonus : fusionner deux tableaux triés",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-1d",
+        "while",
+        "return-values"
+    ],
+    "difficulty": "intermediate",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

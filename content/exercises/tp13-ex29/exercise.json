@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex29",
+    "title": "Bonus : le point chaud d'une caméra thermique",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "arrays-2d",
+        "pointers",
+        "for"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ],
+    "bonus": true
+}

@@ -1,0 +1,19 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex6",
+    "title": "Ex.6 orchestrer sans printf ni scanf",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "pointers",
+        "parameters",
+        "functions",
+        "while"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}

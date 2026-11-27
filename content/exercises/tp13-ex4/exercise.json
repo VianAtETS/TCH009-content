@@ -1,0 +1,18 @@
+{
+    "schema_version": 1,
+    "id": "tp13-ex4",
+    "title": "Ex.4 les champs d'un registre",
+    "release": {
+        "state": "scheduled",
+        "available_from": "2026-11-28T13:30:00-05:00"
+    },
+    "skills": [
+        "binary-hexadecimal",
+        "arithmetic-operators",
+        "functions"
+    ],
+    "difficulty": "advanced",
+    "contexts": [
+        "general-engineering"
+    ]
+}
