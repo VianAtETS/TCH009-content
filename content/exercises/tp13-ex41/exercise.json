@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp13-ex41",
-    "title": "Bonus : compresser par plages",
+    "title": "Ex.41 compresser par plages",
     "release": {
         "state": "scheduled",
         "available_from": "2026-11-28T13:30:00-05:00"
@@ -14,6 +14,5 @@
     "difficulty": "advanced",
     "contexts": [
         "general-engineering"
-    ],
-    "bonus": true
+    ]
 }

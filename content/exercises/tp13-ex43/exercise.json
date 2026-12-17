@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp13-ex43",
-    "title": "Bonus : lire un entier sans scanf",
+    "title": "Ex.43 lire un entier sans scanf",
     "release": {
         "state": "scheduled",
         "available_from": "2026-11-28T13:30:00-05:00"
@@ -15,6 +15,5 @@
     "difficulty": "advanced",
     "contexts": [
         "general-engineering"
-    ],
-    "bonus": true
+    ]
 }

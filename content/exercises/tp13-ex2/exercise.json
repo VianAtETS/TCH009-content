@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "id": "tp13-ex2",
-    "title": "Ex.2 IEEE 754 simple précision",
+    "title": "Bonus : IEEE 754 simple précision",
     "release": {
         "state": "scheduled",
         "available_from": "2026-11-28T13:30:00-05:00"
@@ -13,5 +13,6 @@
     "difficulty": "advanced",
     "contexts": [
         "general-engineering"
-    ]
+    ],
+    "bonus": true
 }
